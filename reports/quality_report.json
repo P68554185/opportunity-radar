@@ -3,14 +3,14 @@
   "classified_opportunities": 9733,
   "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5605,
-    "EARLY": 2490,
-    "HOT": 1638
+    "UPCOMING": 5609,
+    "HOT": 1644,
+    "EARLY": 2480
   },
   "project_types": [
     [
       "unclassified_project",
-      3633
+      3629
     ],
     [
       "school",
@@ -18,31 +18,31 @@
     ],
     [
       "rail",
-      749
+      756
     ],
     [
       "water_wastewater",
-      412
+      410
     ],
     [
       "bridge",
-      344
+      340
     ],
     [
       "civil_engineering",
-      331
+      334
     ],
     [
       "industrial",
-      310
+      312
+    ],
+    [
+      "sports_leisure",
+      302
     ],
     [
       "administration",
       298
-    ],
-    [
-      "sports_leisure",
-      296
     ],
     [
       "university_research",
@@ -50,137 +50,137 @@
     ],
     [
       "road",
-      278
+      275
     ],
     [
       "hospital",
-      242
+      236
     ],
     [
       "fire_station",
-      198
+      199
     ],
     [
       "kindergarten",
-      181
-    ],
-    [
-      "public_building",
       178
     ],
     [
+      "public_building",
+      174
+    ],
+    [
       "energy",
-      139
+      140
     ],
     [
       "public_space",
-      129
+      133
     ],
     [
       "residential",
-      120
+      119
     ],
     [
       "care_social",
-      84
+      83
     ],
     [
       "infrastructure",
-      62
+      64
     ],
     [
       "commercial",
-      45
+      47
     ]
   ],
   "trades": [
     [
       "structural",
-      1736
+      1743
     ],
     [
       "electrical",
-      1459
+      1447
     ],
     [
       "windows_doors",
-      1347
+      1344
     ],
     [
       "hvac",
-      997
+      992
     ],
     [
       "earthworks",
-      900
+      904
     ],
     [
       "railworks",
-      726
+      734
     ],
     [
       "flooring",
-      725
+      726
     ],
     [
       "painting",
-      659
+      662
     ],
     [
       "demolition",
-      653
+      650
     ],
     [
       "insulation",
-      517
+      522
     ],
     [
       "roof",
-      511
+      515
     ],
     [
       "roadworks",
-      443
+      439
     ],
     [
       "plumbing",
-      402
+      400
     ],
     [
       "facade",
-      370
+      372
     ],
     [
       "landscaping",
-      321
+      327
     ],
     [
       "drywall",
-      305
+      307
     ],
     [
       "fire_protection",
-      245
+      241
     ],
     [
       "plastering",
-      206
+      210
     ],
     [
       "elevator",
-      124
+      123
     ],
     [
       "finishing",
-      80
+      79
     ],
     [
       "sewer_pipe",
-      74
+      75
     ],
     [
       "fencing",
-      70
+      69
     ],
     [
       "solar_energy",
@@ -188,34 +188,34 @@
     ],
     [
       "building_services",
-      37
+      38
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 224
+      "count": 226
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2466
+      "count": 2450
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2406
+      "count": 2411
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4176
+      "count": 4181
     },
     {
       "from": 90,
       "to": 99,
-      "count": 295
+      "count": 299
     },
     {
       "from": 100,
@@ -224,10 +224,10 @@
     }
   ],
   "quality_flags": {
-    "project_type_only": 1059,
-    "trade_only": 3633,
-    "project_and_trade": 5041,
-    "opportunity_score_85_plus": 1638
+    "project_type_only": 1058,
+    "trade_only": 3629,
+    "project_and_trade": 5046,
+    "opportunity_score_85_plus": 1644
   },
   "sample_top": [
     {
@@ -265,41 +265,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/827252-2026"
     },
     {
-      "source_id": "TED-826077-2026",
-      "title": "Landschaftsbauarbeiten",
-      "authority": "Gemeindeverwaltung Haßloch",
-      "city": "Haßloch",
-      "project_type": "water_wastewater",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "structural",
-        "roadworks",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/826077-2026"
-    },
-    {
-      "source_id": "TED-825610-2026",
-      "title": "Auflassung BÜs durch Neubau SÜ in km 0,1+62, Strecke 5421, Gleisdreieck in Lindau – 2 Lose",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Lindau (Bodensee)",
-      "project_type": "rail",
-      "trades": [
-        "earthworks",
-        "roadworks",
-        "railworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/825610-2026"
-    },
-    {
       "source_id": "TED-827090-2026",
       "title": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall",
       "authority": "Landkreis Berchtesgadener Land",
@@ -320,6 +285,41 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/827090-2026"
     },
     {
+      "source_id": "TED-825610-2026",
+      "title": "Auflassung BÜs durch Neubau SÜ in km 0,1+62, Strecke 5421, Gleisdreieck in Lindau – 2 Lose",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Lindau (Bodensee)",
+      "project_type": "rail",
+      "trades": [
+        "earthworks",
+        "roadworks",
+        "railworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/825610-2026"
+    },
+    {
+      "source_id": "TED-826077-2026",
+      "title": "Landschaftsbauarbeiten",
+      "authority": "Gemeindeverwaltung Haßloch",
+      "city": "Haßloch",
+      "project_type": "water_wastewater",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "structural",
+        "roadworks",
+        "fencing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/826077-2026"
+    },
+    {
       "source_id": "TED-821824-2026",
       "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
       "authority": "Stadt Datteln",
@@ -335,6 +335,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/821824-2026"
+    },
+    {
+      "source_id": "TED-824090-2026",
+      "title": "messe- kongress- kulturforum saarbrücken - fassadenarbeiten",
+      "authority": "Congress-Centrum Saar GmbH",
+      "city": "Saarbrücken",
+      "project_type": "bridge",
+      "trades": [
+        "facade",
+        "painting",
+        "structural",
+        "windows_doors"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/824090-2026"
     },
     {
       "source_id": "TED-823038-2026",
@@ -354,23 +371,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/823038-2026"
-    },
-    {
-      "source_id": "TED-824090-2026",
-      "title": "messe- kongress- kulturforum saarbrücken - fassadenarbeiten",
-      "authority": "Congress-Centrum Saar GmbH",
-      "city": "Saarbrücken",
-      "project_type": "bridge",
-      "trades": [
-        "facade",
-        "painting",
-        "structural",
-        "windows_doors"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/824090-2026"
     },
     {
       "source_id": "TED-821010-2026",
