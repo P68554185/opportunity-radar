@@ -1,60 +1,60 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9733,
+  "classified_opportunities": 9732,
   "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5609,
-    "HOT": 1644,
-    "EARLY": 2480
+    "UPCOMING": 5605,
+    "EARLY": 2488,
+    "HOT": 1639
   },
   "project_types": [
     [
       "unclassified_project",
-      3629
+      3636
     ],
     [
       "school",
-      1426
+      1422
     ],
     [
       "rail",
-      756
+      752
     ],
     [
       "water_wastewater",
-      410
+      409
     ],
     [
       "bridge",
-      340
+      345
     ],
     [
       "civil_engineering",
-      334
+      332
     ],
     [
       "industrial",
-      312
-    ],
-    [
-      "sports_leisure",
-      302
+      311
     ],
     [
       "administration",
-      298
+      306
     ],
     [
-      "university_research",
-      278
+      "sports_leisure",
+      294
     ],
     [
       "road",
-      275
+      277
+    ],
+    [
+      "university_research",
+      267
     ],
     [
       "hospital",
-      236
+      246
     ],
     [
       "fire_station",
@@ -62,77 +62,77 @@
     ],
     [
       "kindergarten",
-      178
+      181
     ],
     [
       "public_building",
-      174
+      179
     ],
     [
       "energy",
-      140
+      139
     ],
     [
       "public_space",
-      133
+      127
     ],
     [
       "residential",
-      119
+      118
     ],
     [
       "care_social",
-      83
+      86
     ],
     [
       "infrastructure",
-      64
+      63
     ],
     [
       "commercial",
-      47
+      43
     ]
   ],
   "trades": [
     [
       "structural",
-      1743
+      1740
     ],
     [
       "electrical",
-      1447
+      1470
     ],
     [
       "windows_doors",
-      1344
+      1353
     ],
     [
       "hvac",
-      992
+      998
     ],
     [
       "earthworks",
-      904
+      894
     ],
     [
       "railworks",
-      734
+      728
     ],
     [
       "flooring",
-      726
+      715
     ],
     [
       "painting",
-      662
+      667
     ],
     [
       "demolition",
-      650
+      665
     ],
     [
       "insulation",
-      522
+      516
     ],
     [
       "roof",
@@ -140,43 +140,43 @@
     ],
     [
       "roadworks",
-      439
+      445
     ],
     [
       "plumbing",
-      400
+      405
     ],
     [
       "facade",
-      372
+      370
     ],
     [
       "landscaping",
-      327
+      316
     ],
     [
       "drywall",
-      307
+      302
     ],
     [
       "fire_protection",
-      241
+      245
     ],
     [
       "plastering",
-      210
+      206
     ],
     [
       "elevator",
-      123
+      127
     ],
     [
       "finishing",
-      79
+      84
     ],
     [
       "sewer_pipe",
-      75
+      73
     ],
     [
       "fencing",
@@ -184,7 +184,7 @@
     ],
     [
       "solar_energy",
-      66
+      68
     ],
     [
       "building_services",
@@ -195,41 +195,166 @@
     {
       "from": 50,
       "to": 59,
-      "count": 226
+      "count": 222
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2450
+      "count": 2465
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2411
+      "count": 2394
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4181
+      "count": 4184
     },
     {
       "from": 90,
       "to": 99,
-      "count": 299
+      "count": 300
     },
     {
       "from": 100,
       "to": 100,
-      "count": 166
+      "count": 167
     }
   ],
   "quality_flags": {
-    "project_type_only": 1058,
-    "trade_only": 3629,
-    "project_and_trade": 5046,
-    "opportunity_score_85_plus": 1644
+    "project_type_only": 1043,
+    "trade_only": 3636,
+    "project_and_trade": 5053,
+    "opportunity_score_85_plus": 1639
   },
   "sample_top": [
+    {
+      "source_id": "TED-829565-2026",
+      "title": "Kabeltiefbau ESTW, Neubau Gleis 5 inkl. OLA, Gleis- und Weichenerneuerung Schönefeld",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Schönefeld",
+      "project_type": "rail",
+      "trades": [
+        "earthworks",
+        "railworks",
+        "electrical",
+        "roof",
+        "plumbing",
+        "finishing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/829565-2026"
+    },
+    {
+      "source_id": "TED-831201-2026",
+      "title": "Los 313 Baumeister - Ensemble Goethe-Wohnhaus: Denkmalgerechte Instandsetzung",
+      "authority": "Klassik Stiftung Weimar Stiftung des öffentlichen Rechts",
+      "city": "Weimar",
+      "project_type": "public_building",
+      "trades": [
+        "demolition",
+        "roof",
+        "structural",
+        "windows_doors",
+        "earthworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/831201-2026"
+    },
+    {
+      "source_id": "TED-831568-2026",
+      "title": "Karl-Rehbein-Schule Dep. II, Abbruch Haus des Handwerks und Erweiterungsbau Karl-Rehbein-Schule, WDVS- und Fassadenarbeiten",
+      "authority": "Hanau Immobilien- und Baumanagement, Eigenbetrieb der Stadt Hanau",
+      "city": "Hanau",
+      "project_type": "school",
+      "trades": [
+        "facade",
+        "demolition",
+        "painting",
+        "insulation"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/831568-2026"
+    },
+    {
+      "source_id": "TED-829947-2026",
+      "title": "Nationales Hockey-Trainingszentrum Sportschule - Fassadenarbeiten und Aluprofilbau - VE3-06",
+      "authority": "EWMG – Entwicklungsgesellschaft der Stadt Mönchengladbach mbH",
+      "city": "Mönchengladbach",
+      "project_type": "school",
+      "trades": [
+        "facade",
+        "painting",
+        "windows_doors",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/829947-2026"
+    },
+    {
+      "source_id": "TED-830293-2026",
+      "title": "Einrichtung BE-Flächen und Wege und Aufbau und Betrieb Baubüros auf der Strecke 3825 km 0-46",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Sinntal",
+      "project_type": "civil_engineering",
+      "trades": [
+        "earthworks",
+        "demolition",
+        "roadworks",
+        "railworks",
+        "structural",
+        "electrical",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/830293-2026"
+    },
+    {
+      "source_id": "TED-829008-2026",
+      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
+      "authority": "Landkreis Göttingen",
+      "city": "Ebergötzen",
+      "project_type": "road",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "fencing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/829008-2026"
+    },
+    {
+      "source_id": "TED-827252-2026",
+      "title": "Knappschaft Kliniken Universitätsklinikum Bochum - Sanierung Bettenhochhaus - Betoninstandsetzung Fassade Haus A",
+      "authority": "Knappschaft Kliniken Universitätsklinikum Bochum GmbH",
+      "city": "Bochum",
+      "project_type": "hospital",
+      "trades": [
+        "facade",
+        "structural",
+        "finishing",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/827252-2026"
+    },
     {
       "source_id": "TED-826350-2026",
       "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
@@ -248,21 +373,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/826350-2026"
     },
     {
-      "source_id": "TED-827252-2026",
-      "title": "Knappschaft Kliniken Universitätsklinikum Bochum - Sanierung Bettenhochhaus - Betoninstandsetzung Fassade Haus A",
-      "authority": "Knappschaft Kliniken Universitätsklinikum Bochum GmbH",
-      "city": "Bochum",
-      "project_type": "hospital",
+      "source_id": "TED-825610-2026",
+      "title": "Auflassung BÜs durch Neubau SÜ in km 0,1+62, Strecke 5421, Gleisdreieck in Lindau – 2 Lose",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Lindau (Bodensee)",
+      "project_type": "rail",
       "trades": [
-        "facade",
-        "structural",
-        "finishing",
-        "painting"
+        "earthworks",
+        "roadworks",
+        "railworks",
+        "structural"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/827252-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/825610-2026"
     },
     {
       "source_id": "TED-827090-2026",
@@ -283,23 +408,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/827090-2026"
-    },
-    {
-      "source_id": "TED-825610-2026",
-      "title": "Auflassung BÜs durch Neubau SÜ in km 0,1+62, Strecke 5421, Gleisdreieck in Lindau – 2 Lose",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Lindau (Bodensee)",
-      "project_type": "rail",
-      "trades": [
-        "earthworks",
-        "roadworks",
-        "railworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/825610-2026"
     },
     {
       "source_id": "TED-826077-2026",
@@ -335,111 +443,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/821824-2026"
-    },
-    {
-      "source_id": "TED-824090-2026",
-      "title": "messe- kongress- kulturforum saarbrücken - fassadenarbeiten",
-      "authority": "Congress-Centrum Saar GmbH",
-      "city": "Saarbrücken",
-      "project_type": "bridge",
-      "trades": [
-        "facade",
-        "painting",
-        "structural",
-        "windows_doors"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/824090-2026"
-    },
-    {
-      "source_id": "TED-823038-2026",
-      "title": "Verbinder Halle 8 VE 02 Fassade",
-      "authority": "Messe Berlin GmbH",
-      "city": "Berlin",
-      "project_type": "industrial",
-      "trades": [
-        "facade",
-        "painting",
-        "insulation",
-        "windows_doors",
-        "finishing",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/823038-2026"
-    },
-    {
-      "source_id": "TED-821010-2026",
-      "title": "Albert Schweitzer Schule und KTS Dach-, Fenster- und Fassadensanierung, Malerarbeiten",
-      "authority": "Stadt Ludwigshafen, Bereich Gebäudewirtschaft",
-      "city": "Ludwigshafen am Rhein",
-      "project_type": "school",
-      "trades": [
-        "painting",
-        "roof",
-        "windows_doors",
-        "facade"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/821010-2026"
-    },
-    {
-      "source_id": "TED-818471-2026",
-      "title": "Oberer Brühl - Metallrahmeneinfassung für hinterlüftete Fassade",
-      "authority": "Stadt Villingen-Schwenningen",
-      "city": "Villingen-Schwenningen",
-      "project_type": "civil_engineering",
-      "trades": [
-        "facade",
-        "structural",
-        "roof",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/818471-2026"
-    },
-    {
-      "source_id": "TED-818061-2026",
-      "title": "Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Solnhofen",
-      "project_type": "bridge",
-      "trades": [
-        "demolition",
-        "earthworks",
-        "roadworks",
-        "railworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/818061-2026"
-    },
-    {
-      "source_id": "TED-815979-2026",
-      "title": "Neubau Sporthalle Zur Ahrensdorfer Heide 11 in Ludwigsfelde - Los 19 - Innenfassade - Glas",
-      "authority": "Stadt Ludwigsfelde",
-      "city": "Ludwigsfelde",
-      "project_type": "sports_leisure",
-      "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/815979-2026"
     }
   ]
 }
