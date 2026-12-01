@@ -1,106 +1,106 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9732,
-  "classification_rate_pct": 97.3,
+  "classified_opportunities": 9740,
+  "classification_rate_pct": 97.4,
   "bands": {
-    "UPCOMING": 5605,
-    "EARLY": 2488,
-    "HOT": 1639
+    "EARLY": 2481,
+    "UPCOMING": 5630,
+    "HOT": 1629
   },
   "project_types": [
     [
       "unclassified_project",
-      3636
+      3637
     ],
     [
       "school",
-      1422
+      1399
     ],
     [
       "rail",
-      752
+      792
     ],
     [
       "water_wastewater",
-      409
+      416
     ],
     [
       "bridge",
-      345
+      350
     ],
     [
       "civil_engineering",
-      332
+      323
     ],
     [
       "industrial",
-      311
+      322
     ],
     [
       "administration",
-      306
+      310
     ],
     [
       "sports_leisure",
-      294
+      290
     ],
     [
       "road",
-      277
+      283
     ],
     [
       "university_research",
-      267
+      256
     ],
     [
       "hospital",
-      246
+      239
     ],
     [
       "fire_station",
-      199
-    ],
-    [
-      "kindergarten",
-      181
+      194
     ],
     [
       "public_building",
-      179
+      186
+    ],
+    [
+      "kindergarten",
+      166
     ],
     [
       "energy",
-      139
+      140
     ],
     [
       "public_space",
-      127
+      137
     ],
     [
       "residential",
-      118
+      113
     ],
     [
       "care_social",
-      86
+      84
     ],
     [
       "infrastructure",
-      63
+      54
     ],
     [
       "commercial",
-      43
+      49
     ]
   ],
   "trades": [
     [
       "structural",
-      1740
+      1729
     ],
     [
       "electrical",
-      1470
+      1461
     ],
     [
       "windows_doors",
@@ -108,43 +108,43 @@
     ],
     [
       "hvac",
-      998
+      992
     ],
     [
       "earthworks",
-      894
+      903
     ],
     [
       "railworks",
-      728
+      783
     ],
     [
       "flooring",
-      715
+      704
     ],
     [
       "painting",
-      667
+      666
     ],
     [
       "demolition",
-      665
+      664
     ],
     [
       "insulation",
-      516
+      509
     ],
     [
       "roof",
-      515
+      508
     ],
     [
       "roadworks",
-      445
+      460
     ],
     [
       "plumbing",
-      405
+      399
     ],
     [
       "facade",
@@ -152,27 +152,27 @@
     ],
     [
       "landscaping",
-      316
+      322
     ],
     [
       "drywall",
-      302
+      301
     ],
     [
       "fire_protection",
-      245
+      239
     ],
     [
       "plastering",
-      206
+      194
     ],
     [
       "elevator",
-      127
+      125
     ],
     [
       "finishing",
-      84
+      77
     ],
     [
       "sewer_pipe",
@@ -184,38 +184,38 @@
     ],
     [
       "solar_energy",
-      68
+      69
     ],
     [
       "building_services",
-      38
+      33
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 222
+      "count": 225
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2465
+      "count": 2455
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2394
+      "count": 2416
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4184
+      "count": 4181
     },
     {
       "from": 90,
       "to": 99,
-      "count": 300
+      "count": 296
     },
     {
       "from": 100,
@@ -224,12 +224,172 @@
     }
   ],
   "quality_flags": {
-    "project_type_only": 1043,
-    "trade_only": 3636,
-    "project_and_trade": 5053,
-    "opportunity_score_85_plus": 1639
+    "project_type_only": 1052,
+    "trade_only": 3637,
+    "project_and_trade": 5051,
+    "opportunity_score_85_plus": 1629
   },
   "sample_top": [
+    {
+      "source_id": "TED-837726-2026",
+      "title": "GU-Gebäudehülle: erweiterte Fassadenarbeiten",
+      "authority": "Gewobag WB Wohnen in Berlin GmbH",
+      "city": "Berlin",
+      "project_type": "residential",
+      "trades": [
+        "facade",
+        "structural",
+        "painting",
+        "roof"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/837726-2026"
+    },
+    {
+      "source_id": "TED-838979-2026",
+      "title": "ILKO | 501 Außenanlagen",
+      "authority": "Gemeinde Ilvesheim",
+      "city": "Ilvesheim",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks",
+        "fencing",
+        "windows_doors"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/838979-2026"
+    },
+    {
+      "source_id": "TED-838180-2026",
+      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
+      "authority": "DB Netz AG (Bukr 16)",
+      "city": "Köln HBF",
+      "project_type": "industrial",
+      "trades": [
+        "earthworks",
+        "structural",
+        "railworks",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/838180-2026"
+    },
+    {
+      "source_id": "TED-836277-2026",
+      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
+      "authority": "DB Netz AG (Bukr 16)",
+      "city": "Köln HBF",
+      "project_type": "industrial",
+      "trades": [
+        "earthworks",
+        "structural",
+        "railworks",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/836277-2026"
+    },
+    {
+      "source_id": "TED-835602-2026",
+      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
+      "authority": "DB Netz AG (Bukr 16)",
+      "city": "Köln HBF",
+      "project_type": "industrial",
+      "trades": [
+        "earthworks",
+        "structural",
+        "railworks",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/835602-2026"
+    },
+    {
+      "source_id": "TED-837246-2026",
+      "title": "Ern. Krbw Scharnhorst (2132/10,825) & EÜ Flughafenstraße (2132/11,134)",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Dortmund",
+      "project_type": "industrial",
+      "trades": [
+        "demolition",
+        "railworks",
+        "structural",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/837246-2026"
+    },
+    {
+      "source_id": "TED-837925-2026",
+      "title": "BMPII Backnang Erneuerung Bahnsteig 2 + Aufzug Bahnsteig 3",
+      "authority": "DB Station&Service AG (Bukr 11)",
+      "city": "Backnang",
+      "project_type": "rail",
+      "trades": [
+        "elevator",
+        "railworks",
+        "earthworks",
+        "roadworks",
+        "roof",
+        "structural",
+        "electrical",
+        "plumbing",
+        "finishing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/837925-2026"
+    },
+    {
+      "source_id": "TED-834602-2026",
+      "title": "Zimmer- und Holzbauarbeiten",
+      "authority": "Landeshauptstadt Hannover - Fachbereich Gebäudemanagement",
+      "city": "Hannover",
+      "project_type": "public_building",
+      "trades": [
+        "structural",
+        "roof",
+        "windows_doors",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/834602-2026"
+    },
+    {
+      "source_id": "TED-835104-2026",
+      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
+      "authority": "DB Netz AG (Bukr 16)",
+      "city": "Köln HBF",
+      "project_type": "industrial",
+      "trades": [
+        "earthworks",
+        "structural",
+        "railworks",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/835104-2026"
+    },
     {
       "source_id": "TED-829565-2026",
       "title": "Kabeltiefbau ESTW, Neubau Gleis 5 inkl. OLA, Gleis- und Weichenerneuerung Schönefeld",
@@ -283,166 +443,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/831568-2026"
-    },
-    {
-      "source_id": "TED-829947-2026",
-      "title": "Nationales Hockey-Trainingszentrum Sportschule - Fassadenarbeiten und Aluprofilbau - VE3-06",
-      "authority": "EWMG – Entwicklungsgesellschaft der Stadt Mönchengladbach mbH",
-      "city": "Mönchengladbach",
-      "project_type": "school",
-      "trades": [
-        "facade",
-        "painting",
-        "windows_doors",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/829947-2026"
-    },
-    {
-      "source_id": "TED-830293-2026",
-      "title": "Einrichtung BE-Flächen und Wege und Aufbau und Betrieb Baubüros auf der Strecke 3825 km 0-46",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Sinntal",
-      "project_type": "civil_engineering",
-      "trades": [
-        "earthworks",
-        "demolition",
-        "roadworks",
-        "railworks",
-        "structural",
-        "electrical",
-        "plumbing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/830293-2026"
-    },
-    {
-      "source_id": "TED-829008-2026",
-      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
-      "authority": "Landkreis Göttingen",
-      "city": "Ebergötzen",
-      "project_type": "road",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/829008-2026"
-    },
-    {
-      "source_id": "TED-827252-2026",
-      "title": "Knappschaft Kliniken Universitätsklinikum Bochum - Sanierung Bettenhochhaus - Betoninstandsetzung Fassade Haus A",
-      "authority": "Knappschaft Kliniken Universitätsklinikum Bochum GmbH",
-      "city": "Bochum",
-      "project_type": "hospital",
-      "trades": [
-        "facade",
-        "structural",
-        "finishing",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/827252-2026"
-    },
-    {
-      "source_id": "TED-826350-2026",
-      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
-      "authority": "Landkreis Göttingen",
-      "city": "Ebergötzen",
-      "project_type": "road",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/826350-2026"
-    },
-    {
-      "source_id": "TED-825610-2026",
-      "title": "Auflassung BÜs durch Neubau SÜ in km 0,1+62, Strecke 5421, Gleisdreieck in Lindau – 2 Lose",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Lindau (Bodensee)",
-      "project_type": "rail",
-      "trades": [
-        "earthworks",
-        "roadworks",
-        "railworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/825610-2026"
-    },
-    {
-      "source_id": "TED-827090-2026",
-      "title": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall",
-      "authority": "Landkreis Berchtesgadener Land",
-      "city": "Bad Reichenhall",
-      "project_type": "school",
-      "trades": [
-        "electrical",
-        "hvac",
-        "insulation",
-        "structural",
-        "windows_doors",
-        "roof",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/827090-2026"
-    },
-    {
-      "source_id": "TED-826077-2026",
-      "title": "Landschaftsbauarbeiten",
-      "authority": "Gemeindeverwaltung Haßloch",
-      "city": "Haßloch",
-      "project_type": "water_wastewater",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "structural",
-        "roadworks",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/826077-2026"
-    },
-    {
-      "source_id": "TED-821824-2026",
-      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
-      "authority": "Stadt Datteln",
-      "city": "Datteln",
-      "project_type": "civil_engineering",
-      "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/821824-2026"
     }
   ]
 }
