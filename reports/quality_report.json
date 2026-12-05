@@ -1,40 +1,40 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9752,
+  "classified_opportunities": 9748,
   "classification_rate_pct": 97.5,
   "bands": {
-    "HOT": 1629,
-    "EARLY": 2478,
-    "UPCOMING": 5645
+    "UPCOMING": 5653,
+    "EARLY": 2473,
+    "HOT": 1622
   },
   "project_types": [
     [
       "unclassified_project",
-      3682
+      3678
     ],
     [
       "school",
-      1389
+      1387
     ],
     [
       "rail",
-      785
+      778
     ],
     [
       "water_wastewater",
-      407
+      406
     ],
     [
       "bridge",
-      359
+      357
     ],
     [
       "civil_engineering",
-      333
+      335
     ],
     [
       "industrial",
-      319
+      316
     ],
     [
       "administration",
@@ -42,11 +42,11 @@
     ],
     [
       "sports_leisure",
-      291
+      293
     ],
     [
       "road",
-      272
+      276
     ],
     [
       "university_research",
@@ -54,11 +54,11 @@
     ],
     [
       "hospital",
-      239
+      238
     ],
     [
       "public_building",
-      187
+      188
     ],
     [
       "fire_station",
@@ -70,11 +70,11 @@
     ],
     [
       "energy",
-      140
+      141
     ],
     [
       "public_space",
-      134
+      139
     ],
     [
       "residential",
@@ -82,25 +82,25 @@
     ],
     [
       "care_social",
-      80
+      83
     ],
     [
       "infrastructure",
-      60
+      59
     ],
     [
       "commercial",
-      50
+      49
     ]
   ],
   "trades": [
     [
       "structural",
-      1756
+      1745
     ],
     [
       "electrical",
-      1475
+      1472
     ],
     [
       "windows_doors",
@@ -108,55 +108,55 @@
     ],
     [
       "hvac",
-      1004
+      998
     ],
     [
       "earthworks",
-      889
+      888
     ],
     [
       "railworks",
-      776
+      768
     ],
     [
       "flooring",
-      704
+      707
     ],
     [
       "painting",
-      663
+      660
     ],
     [
       "demolition",
-      647
+      646
     ],
     [
       "insulation",
-      535
+      531
     ],
     [
       "roof",
-      507
+      500
     ],
     [
       "roadworks",
-      455
+      460
     ],
     [
       "plumbing",
-      399
+      401
     ],
     [
       "facade",
-      373
-    ],
-    [
-      "drywall",
-      322
+      372
     ],
     [
       "landscaping",
-      316
+      320
+    ],
+    [
+      "drywall",
+      319
     ],
     [
       "fire_protection",
@@ -164,7 +164,7 @@
     ],
     [
       "plastering",
-      203
+      201
     ],
     [
       "elevator",
@@ -172,7 +172,7 @@
     ],
     [
       "finishing",
-      77
+      82
     ],
     [
       "sewer_pipe",
@@ -180,22 +180,22 @@
     ],
     [
       "fencing",
-      73
+      74
     ],
     [
       "solar_energy",
-      69
+      68
     ],
     [
       "building_services",
-      37
+      36
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 218
+      "count": 213
     },
     {
       "from": 60,
@@ -205,29 +205,29 @@
     {
       "from": 70,
       "to": 79,
-      "count": 2470
+      "count": 2469
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4153
+      "count": 4161
     },
     {
       "from": 90,
       "to": 99,
-      "count": 296
+      "count": 293
     },
     {
       "from": 100,
       "to": 100,
-      "count": 167
+      "count": 164
     }
   ],
   "quality_flags": {
-    "project_type_only": 1039,
-    "trade_only": 3682,
-    "project_and_trade": 5031,
-    "opportunity_score_85_plus": 1629
+    "project_type_only": 1038,
+    "trade_only": 3678,
+    "project_and_trade": 5032,
+    "opportunity_score_85_plus": 1622
   },
   "sample_top": [
     {
@@ -431,21 +431,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/838979-2026"
     },
     {
-      "source_id": "TED-836277-2026",
-      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
-      "authority": "DB Netz AG (Bukr 16)",
-      "city": "Köln HBF",
+      "source_id": "TED-837246-2026",
+      "title": "Ern. Krbw Scharnhorst (2132/10,825) & EÜ Flughafenstraße (2132/11,134)",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Dortmund",
       "project_type": "industrial",
       "trades": [
-        "earthworks",
-        "structural",
+        "demolition",
         "railworks",
+        "structural",
         "electrical"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/836277-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/837246-2026"
     }
   ]
 }
