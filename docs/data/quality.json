@@ -1,11 +1,11 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9748,
+  "classified_opportunities": 9749,
   "classification_rate_pct": 97.5,
   "bands": {
-    "UPCOMING": 5653,
-    "EARLY": 2473,
-    "HOT": 1622
+    "UPCOMING": 5651,
+    "EARLY": 2469,
+    "HOT": 1629
   },
   "project_types": [
     [
@@ -14,43 +14,43 @@
     ],
     [
       "school",
-      1387
+      1393
     ],
     [
       "rail",
-      778
+      781
     ],
     [
       "water_wastewater",
-      406
+      407
     ],
     [
       "bridge",
-      357
+      356
     ],
     [
       "civil_engineering",
-      335
+      337
     ],
     [
       "industrial",
-      316
+      320
     ],
     [
       "administration",
-      306
+      304
     ],
     [
       "sports_leisure",
-      293
+      292
     ],
     [
       "road",
-      276
+      274
     ],
     [
       "university_research",
-      248
+      244
     ],
     [
       "hospital",
@@ -58,109 +58,109 @@
     ],
     [
       "public_building",
-      188
+      187
     ],
     [
       "fire_station",
-      185
+      184
     ],
     [
       "kindergarten",
-      169
+      172
     ],
     [
       "energy",
-      141
+      143
     ],
     [
       "public_space",
-      139
+      136
     ],
     [
       "residential",
-      117
+      116
     ],
     [
       "care_social",
-      83
+      82
     ],
     [
       "infrastructure",
-      59
+      57
     ],
     [
       "commercial",
-      49
+      48
     ]
   ],
   "trades": [
     [
       "structural",
-      1745
+      1759
     ],
     [
       "electrical",
-      1472
+      1475
     ],
     [
       "windows_doors",
-      1365
+      1379
     ],
     [
       "hvac",
-      998
+      994
     ],
     [
       "earthworks",
-      888
+      893
     ],
     [
       "railworks",
-      768
+      772
     ],
     [
       "flooring",
-      707
+      703
     ],
     [
       "painting",
-      660
+      664
     ],
     [
       "demolition",
-      646
+      645
     ],
     [
       "insulation",
-      531
+      527
     ],
     [
       "roof",
-      500
+      503
     ],
     [
       "roadworks",
-      460
+      456
     ],
     [
       "plumbing",
-      401
+      398
     ],
     [
       "facade",
-      372
+      378
     ],
     [
       "landscaping",
-      320
+      316
     ],
     [
       "drywall",
-      319
+      313
     ],
     [
       "fire_protection",
-      246
+      249
     ],
     [
       "plastering",
@@ -168,66 +168,66 @@
     ],
     [
       "elevator",
-      130
+      132
     ],
     [
       "finishing",
-      82
+      79
     ],
     [
       "sewer_pipe",
-      77
+      76
     ],
     [
       "fencing",
-      74
+      72
     ],
     [
       "solar_energy",
-      68
+      69
     ],
     [
       "building_services",
-      36
+      37
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 213
+      "count": 215
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2448
+      "count": 2444
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2469
+      "count": 2477
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4161
+      "count": 4149
     },
     {
       "from": 90,
       "to": 99,
-      "count": 293
+      "count": 298
     },
     {
       "from": 100,
       "to": 100,
-      "count": 164
+      "count": 166
     }
   ],
   "quality_flags": {
-    "project_type_only": 1038,
+    "project_type_only": 1037,
     "trade_only": 3678,
-    "project_and_trade": 5032,
-    "opportunity_score_85_plus": 1622
+    "project_and_trade": 5034,
+    "opportunity_score_85_plus": 1629
   },
   "sample_top": [
     {
@@ -298,23 +298,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/845304-2026"
-    },
-    {
-      "source_id": "TED-843437-2026",
-      "title": "Neubau Schule und Freianlagen \"Hand in Hand\", mit dem sonderpädagogischen Schwerpunkt \"geistige Entwicklung\" - Los 21 Heizung/Sanitär",
-      "authority": "Landkreis Oberspreewald-Lausitz",
-      "city": "Senftenberg",
-      "project_type": "school",
-      "trades": [
-        "hvac",
-        "landscaping",
-        "plumbing",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/843437-2026"
     },
     {
       "source_id": "TED-839906-2026",
@@ -429,6 +412,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/838979-2026"
+    },
+    {
+      "source_id": "TED-836277-2026",
+      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
+      "authority": "DB Netz AG (Bukr 16)",
+      "city": "Köln HBF",
+      "project_type": "industrial",
+      "trades": [
+        "earthworks",
+        "structural",
+        "railworks",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/836277-2026"
     },
     {
       "source_id": "TED-837246-2026",
