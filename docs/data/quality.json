@@ -1,72 +1,72 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9749,
+  "classified_opportunities": 9748,
   "classification_rate_pct": 97.5,
   "bands": {
-    "UPCOMING": 5651,
-    "EARLY": 2469,
-    "HOT": 1629
+    "UPCOMING": 5673,
+    "HOT": 1622,
+    "EARLY": 2453
   },
   "project_types": [
     [
       "unclassified_project",
-      3678
+      3685
     ],
     [
       "school",
-      1393
+      1399
     ],
     [
       "rail",
-      781
+      772
     ],
     [
       "water_wastewater",
-      407
+      410
     ],
     [
       "bridge",
-      356
+      362
     ],
     [
       "civil_engineering",
-      337
+      340
     ],
     [
       "industrial",
-      320
+      317
     ],
     [
       "administration",
-      304
-    ],
-    [
-      "sports_leisure",
-      292
+      306
     ],
     [
       "road",
-      274
+      279
+    ],
+    [
+      "sports_leisure",
+      276
     ],
     [
       "university_research",
-      244
+      243
     ],
     [
       "hospital",
-      238
+      239
     ],
     [
       "public_building",
-      187
+      191
     ],
     [
       "fire_station",
-      184
+      177
     ],
     [
       "kindergarten",
-      172
+      173
     ],
     [
       "energy",
@@ -74,81 +74,81 @@
     ],
     [
       "public_space",
-      136
+      134
     ],
     [
       "residential",
-      116
+      113
     ],
     [
       "care_social",
-      82
+      80
     ],
     [
       "infrastructure",
-      57
+      60
     ],
     [
       "commercial",
-      48
+      49
     ]
   ],
   "trades": [
     [
       "structural",
-      1759
+      1765
     ],
     [
       "electrical",
-      1475
+      1479
     ],
     [
       "windows_doors",
-      1379
+      1372
     ],
     [
       "hvac",
-      994
+      988
     ],
     [
       "earthworks",
-      893
+      886
     ],
     [
       "railworks",
-      772
+      768
     ],
     [
       "flooring",
-      703
+      705
     ],
     [
       "painting",
-      664
+      665
     ],
     [
       "demolition",
-      645
+      644
     ],
     [
       "insulation",
-      527
+      529
     ],
     [
       "roof",
-      503
+      506
     ],
     [
       "roadworks",
-      456
+      465
     ],
     [
       "plumbing",
-      398
+      403
     ],
     [
       "facade",
-      378
+      377
     ],
     [
       "landscaping",
@@ -156,31 +156,31 @@
     ],
     [
       "drywall",
-      313
+      312
     ],
     [
       "fire_protection",
-      249
+      255
     ],
     [
       "plastering",
-      201
+      208
     ],
     [
       "elevator",
-      132
+      129
     ],
     [
       "finishing",
-      79
+      83
     ],
     [
       "sewer_pipe",
-      76
+      78
     ],
     [
       "fencing",
-      72
+      74
     ],
     [
       "solar_energy",
@@ -188,48 +188,99 @@
     ],
     [
       "building_services",
-      37
+      36
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 215
+      "count": 216
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2444
+      "count": 2426
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2477
+      "count": 2497
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4149
+      "count": 4144
     },
     {
       "from": 90,
       "to": 99,
-      "count": 298
+      "count": 303
     },
     {
       "from": 100,
       "to": 100,
-      "count": 166
+      "count": 162
     }
   ],
   "quality_flags": {
-    "project_type_only": 1037,
-    "trade_only": 3678,
-    "project_and_trade": 5034,
-    "opportunity_score_85_plus": 1629
+    "project_type_only": 1045,
+    "trade_only": 3685,
+    "project_and_trade": 5018,
+    "opportunity_score_85_plus": 1622
   },
   "sample_top": [
+    {
+      "source_id": "TED-847933-2026",
+      "title": "Sanierung 3-fach Sporthalle Gescher - Metallbauarbeiten - Fassaden,- Fenster- und Sonnenschutzelemente",
+      "authority": "Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher",
+      "city": "Gescher",
+      "project_type": "sports_leisure",
+      "trades": [
+        "windows_doors",
+        "facade",
+        "structural",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/847933-2026"
+    },
+    {
+      "source_id": "TED-848132-2026",
+      "title": "HWK DO VE502 Ü1 Außenanlagen Haus 1B und 3",
+      "authority": "Handwerkskammer Dortmund",
+      "city": "Dortmund",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/848132-2026"
+    },
+    {
+      "source_id": "TED-847977-2026",
+      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
+      "authority": "Landkreis Göttingen",
+      "city": "Ebergötzen",
+      "project_type": "road",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "fencing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/847977-2026"
+    },
     {
       "source_id": "TED-843714-2026",
       "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
@@ -246,6 +297,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/843714-2026"
+    },
+    {
+      "source_id": "TED-845304-2026",
+      "title": "Ern. Krbw Scharnhorst (2132/10,825) & EÜ Flughafenstraße (2132/11,134)",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Dortmund",
+      "project_type": "industrial",
+      "trades": [
+        "demolition",
+        "railworks",
+        "structural",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/845304-2026"
     },
     {
       "source_id": "TED-844458-2026",
@@ -283,21 +351,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/844512-2026"
     },
     {
-      "source_id": "TED-845304-2026",
-      "title": "Ern. Krbw Scharnhorst (2132/10,825) & EÜ Flughafenstraße (2132/11,134)",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Dortmund",
-      "project_type": "industrial",
+      "source_id": "TED-843437-2026",
+      "title": "Neubau Schule und Freianlagen \"Hand in Hand\", mit dem sonderpädagogischen Schwerpunkt \"geistige Entwicklung\" - Los 21 Heizung/Sanitär",
+      "authority": "Landkreis Oberspreewald-Lausitz",
+      "city": "Senftenberg",
+      "project_type": "school",
       "trades": [
-        "demolition",
-        "railworks",
-        "structural",
+        "hvac",
+        "landscaping",
+        "plumbing",
         "electrical"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/845304-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/843437-2026"
     },
     {
       "source_id": "TED-839906-2026",
@@ -323,23 +391,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/839906-2026"
     },
     {
-      "source_id": "TED-842689-2026",
-      "title": "Neubau Panoramabad Pforzheim - Feuerlöschtechnik",
-      "authority": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb",
-      "city": "Pforzheim",
-      "project_type": "public_building",
-      "trades": [
-        "fire_protection",
-        "hvac",
-        "insulation",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/842689-2026"
-    },
-    {
       "source_id": "TED-841454-2026",
       "title": "Umbau der Verkehrsstation Bf Herborn & 50 Hz",
       "authority": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
@@ -361,6 +412,23 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/841454-2026"
     },
     {
+      "source_id": "TED-842689-2026",
+      "title": "Neubau Panoramabad Pforzheim - Feuerlöschtechnik",
+      "authority": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb",
+      "city": "Pforzheim",
+      "project_type": "public_building",
+      "trades": [
+        "fire_protection",
+        "hvac",
+        "insulation",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/842689-2026"
+    },
+    {
       "source_id": "TED-838180-2026",
       "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
       "authority": "DB Netz AG (Bukr 16)",
@@ -376,76 +444,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/838180-2026"
-    },
-    {
-      "source_id": "TED-837726-2026",
-      "title": "GU-Gebäudehülle: erweiterte Fassadenarbeiten",
-      "authority": "Gewobag WB Wohnen in Berlin GmbH",
-      "city": "Berlin",
-      "project_type": "residential",
-      "trades": [
-        "facade",
-        "structural",
-        "painting",
-        "roof"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/837726-2026"
-    },
-    {
-      "source_id": "TED-838979-2026",
-      "title": "ILKO | 501 Außenanlagen",
-      "authority": "Gemeinde Ilvesheim",
-      "city": "Ilvesheim",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "demolition",
-        "roadworks",
-        "fencing",
-        "windows_doors"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/838979-2026"
-    },
-    {
-      "source_id": "TED-836277-2026",
-      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
-      "authority": "DB Netz AG (Bukr 16)",
-      "city": "Köln HBF",
-      "project_type": "industrial",
-      "trades": [
-        "earthworks",
-        "structural",
-        "railworks",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/836277-2026"
-    },
-    {
-      "source_id": "TED-837246-2026",
-      "title": "Ern. Krbw Scharnhorst (2132/10,825) & EÜ Flughafenstraße (2132/11,134)",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Dortmund",
-      "project_type": "industrial",
-      "trades": [
-        "demolition",
-        "railworks",
-        "structural",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/837246-2026"
     }
   ]
 }

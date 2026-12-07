@@ -3,57 +3,9 @@
   "active_early_signals": 60,
   "active_master_projects": 60,
   "historical_signals": 3,
-  "qualified_procurement_records": 3151,
+  "qualified_procurement_records": 3131,
   "archived_confirmed_notices": 7,
   "links": [
-    {
-      "version": "2026-10-06-identity-v1",
-      "status": "candidate",
-      "evidence": {
-        "same_city": true,
-        "same_type": true,
-        "same_project_address": false,
-        "same_project_reference": false,
-        "shared_name_anchors": [
-          "grützmühlenweg"
-        ],
-        "same_authority": false
-      },
-      "blockers": [],
-      "source_ids": [
-        "EARLY-HH-SCHULBAU-20260818-04",
-        "TED-697874-2026"
-      ],
-      "publication_interval_days": 52,
-      "interval_endpoint": "tender",
-      "interpretation": "Source-publication interval to this notice; neither live detection lead nor first tender.",
-      "master_project_id": "PRJ-4DD0C805C5",
-      "retrospective": false
-    },
-    {
-      "version": "2026-10-06-identity-v1",
-      "status": "candidate",
-      "evidence": {
-        "same_city": true,
-        "same_type": true,
-        "same_project_address": false,
-        "same_project_reference": false,
-        "shared_name_anchors": [
-          "grützmühlenweg"
-        ],
-        "same_authority": false
-      },
-      "blockers": [],
-      "source_ids": [
-        "EARLY-HH-SCHULBAU-20260818-04",
-        "TED-698218-2026"
-      ],
-      "publication_interval_days": 52,
-      "interval_endpoint": "tender",
-      "interpretation": "Source-publication interval to this notice; neither live detection lead nor first tender.",
-      "master_project_id": "PRJ-4DD0C805C5",
-      "retrospective": false
-    },
     {
       "version": "2026-10-06-identity-v1",
       "status": "confirmed",
@@ -320,9 +272,9 @@
     }
   ],
   "confirmed_notice_links": 7,
-  "confirmed_current_notice_links": 1,
+  "confirmed_current_notice_links": 2,
   "confirmed_project_cases": 1,
-  "candidate_notice_links": 3,
+  "candidate_notice_links": 1,
   "live_observed_lead_days": [
     {
       "source_ids": [
