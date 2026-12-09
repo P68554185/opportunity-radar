@@ -1,92 +1,41 @@
 {
   "region": "Dresden",
-  "observed_at": "2026-12-08T16:36:15.123771+00:00",
+  "observed_at": "2026-12-09T18:53:26.935872+00:00",
   "sources": [
     {
       "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1061092",
-      "status": "verified",
-      "records": 1,
-      "content_sha256": "2cfd1593ad7d63357d88211f4187b06267e7ec1325f42cc90386432b153196ff",
-      "date_basis": "official_notice_date"
+      "status": "refresh_failed_retained",
+      "reason": "URLError",
+      "detail": "<urlopen error timed out>"
     },
     {
       "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1063128",
-      "status": "verified",
-      "records": 1,
-      "content_sha256": "e96fa1de4cfec58a848474ceb188409e9b789736cb634959337d5cd055d3c2b6",
-      "date_basis": "official_notice_date"
+      "status": "refresh_failed_retained",
+      "reason": "URLError",
+      "detail": "<urlopen error timed out>"
     },
     {
       "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1063071",
-      "status": "verified",
-      "records": 1,
-      "content_sha256": "8177fb97f026804195db4b484e4b254d4a5ab9a82d42606a237536db59ec2d37",
-      "date_basis": "official_notice_date"
+      "status": "refresh_failed_retained",
+      "reason": "URLError",
+      "detail": "<urlopen error timed out>"
     },
     {
       "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1064317",
-      "status": "verified",
-      "records": 1,
-      "content_sha256": "e466333a151c25f0ebe025b1312284c5b14faa600b00ae7568d7258539ebb23e",
-      "date_basis": "official_notice_date"
+      "status": "refresh_failed_retained",
+      "reason": "URLError",
+      "detail": "<urlopen error timed out>"
+    },
+    {
+      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen?format=Bauleitplan",
+      "status": "discovery_failed",
+      "reason": "URLError"
+    },
+    {
+      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen?format=Bauleitplan&status=BEENDETE",
+      "status": "discovery_failed",
+      "reason": "URLError"
     }
   ],
-  "review_queue": [
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1063685",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1064915",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1067223",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069869",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1065790",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1066647",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1066719",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069012",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069031",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069094",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069133",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069470",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069706",
-      "reason": "Needs dated project goal and exact plan reference review"
-    },
-    {
-      "source_url": "https://buergerbeteiligung.sachsen.de/portal/dresden/beteiligung/themen/1069756",
-      "reason": "Needs dated project goal and exact plan reference review"
-    }
-  ]
+  "review_queue": []
 }

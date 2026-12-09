@@ -1,28 +1,28 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9744,
+  "classified_opportunities": 9742,
   "classification_rate_pct": 97.4,
   "bands": {
-    "UPCOMING": 5678,
-    "EARLY": 2446,
-    "HOT": 1620
+    "EARLY": 2445,
+    "UPCOMING": 5681,
+    "HOT": 1616
   },
   "project_types": [
     [
       "unclassified_project",
-      3686
+      3704
     ],
     [
       "school",
-      1384
+      1392
     ],
     [
       "rail",
-      766
+      792
     ],
     [
       "water_wastewater",
-      409
+      411
     ],
     [
       "bridge",
@@ -30,206 +30,309 @@
     ],
     [
       "civil_engineering",
-      344
+      332
     ],
     [
       "industrial",
-      311
+      307
     ],
     [
       "administration",
-      306
+      296
     ],
     [
       "road",
-      284
+      275
     ],
     [
       "sports_leisure",
       272
     ],
     [
-      "hospital",
-      243
+      "university_research",
+      241
     ],
     [
-      "university_research",
-      240
+      "hospital",
+      235
     ],
     [
       "public_building",
-      187
-    ],
-    [
-      "fire_station",
-      178
+      185
     ],
     [
       "kindergarten",
-      176
+      175
+    ],
+    [
+      "fire_station",
+      171
     ],
     [
       "energy",
-      150
+      151
     ],
     [
       "public_space",
-      136
+      134
     ],
     [
       "residential",
-      115
+      110
     ],
     [
       "care_social",
-      79
+      81
     ],
     [
       "infrastructure",
-      62
+      63
     ],
     [
       "commercial",
-      52
+      51
     ]
   ],
   "trades": [
     [
       "structural",
-      1763
+      1768
     ],
     [
       "electrical",
-      1473
+      1464
     ],
     [
       "windows_doors",
-      1372
+      1368
     ],
     [
       "hvac",
-      989
+      1001
     ],
     [
       "earthworks",
-      898
+      888
     ],
     [
       "railworks",
-      768
+      794
     ],
     [
       "flooring",
-      712
+      713
     ],
     [
       "painting",
-      654
+      651
     ],
     [
       "demolition",
-      648
+      645
     ],
     [
       "insulation",
-      526
+      527
     ],
     [
       "roof",
-      494
+      512
     ],
     [
       "roadworks",
-      466
+      455
     ],
     [
       "plumbing",
-      388
+      396
     ],
     [
       "facade",
-      377
-    ],
-    [
-      "landscaping",
-      318
+      381
     ],
     [
       "drywall",
+      316
+    ],
+    [
+      "landscaping",
       310
     ],
     [
       "fire_protection",
-      258
+      254
     ],
     [
       "plastering",
-      201
+      203
     ],
     [
       "elevator",
-      128
+      122
     ],
     [
       "finishing",
-      84
+      87
     ],
     [
       "sewer_pipe",
       79
     ],
     [
-      "fencing",
-      73
+      "solar_energy",
+      75
     ],
     [
-      "solar_energy",
-      70
+      "fencing",
+      74
     ],
     [
       "building_services",
-      38
+      40
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 220
+      "count": 223
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2413
+      "count": 2419
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2516
+      "count": 2509
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4135
+      "count": 4142
     },
     {
       "from": 90,
       "to": 99,
-      "count": 302
+      "count": 288
     },
     {
       "from": 100,
       "to": 100,
-      "count": 158
+      "count": 161
     }
   ],
   "quality_flags": {
-    "project_type_only": 1056,
-    "trade_only": 3686,
-    "project_and_trade": 5002,
-    "opportunity_score_85_plus": 1620
+    "project_type_only": 1044,
+    "trade_only": 3704,
+    "project_and_trade": 4994,
+    "opportunity_score_85_plus": 1616
   },
   "sample_top": [
+    {
+      "source_id": "TED-856263-2026",
+      "title": "Grundschule Obernkirchen - Erweiterter Holzbau BA 1",
+      "authority": "Landkreis Schaumburg - Vergabestelle",
+      "city": "Obernkirchen",
+      "project_type": "school",
+      "trades": [
+        "structural",
+        "windows_doors",
+        "insulation",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/856263-2026"
+    },
+    {
+      "source_id": "TED-854737-2026",
+      "title": "Generalsanierung Höhenfreibad Wartberg - Holzbau und Fassade",
+      "authority": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb",
+      "city": "Pforzheim",
+      "project_type": "sports_leisure",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/854737-2026"
+    },
+    {
+      "source_id": "TED-855221-2026",
+      "title": "Neubau des Rathauses in Straelen - Fenster- und Fassadenarbeiten",
+      "authority": "Stadt Straelen",
+      "city": "Straelen",
+      "project_type": "administration",
+      "trades": [
+        "windows_doors",
+        "facade",
+        "structural",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/855221-2026"
+    },
+    {
+      "source_id": "TED-855232-2026",
+      "title": "Freianlagen",
+      "authority": "Neubau GS Spardorf mit Turnhalle",
+      "city": "Spardorf",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "fencing",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/855232-2026"
+    },
+    {
+      "source_id": "TED-854968-2026",
+      "title": "Landschaftsbauarbeiten",
+      "authority": "Evangelische Kirche von Westfalen, Das Landeskirchenamt",
+      "city": "Espelkamp",
+      "project_type": "water_wastewater",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "electrical",
+        "fencing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/854968-2026"
+    },
+    {
+      "source_id": "TED-855355-2026",
+      "title": "Neubau Sporthalle (SPH) Erw. Rohbauarbeiten",
+      "authority": "Stadt Salzgitter",
+      "city": "Salzgitter",
+      "project_type": "sports_leisure",
+      "trades": [
+        "structural",
+        "earthworks",
+        "roof",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/855355-2026"
+    },
     {
       "source_id": "TED-851136-2026",
       "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
@@ -305,23 +408,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/847933-2026"
     },
     {
-      "source_id": "TED-847977-2026",
-      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
-      "authority": "Landkreis Göttingen",
-      "city": "Ebergötzen",
-      "project_type": "road",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/847977-2026"
-    },
-    {
       "source_id": "TED-848132-2026",
       "title": "HWK DO VE502 Ü1 Außenanlagen Haus 1B und 3",
       "authority": "Handwerkskammer Dortmund",
@@ -339,7 +425,7 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/848132-2026"
     },
     {
-      "source_id": "TED-843714-2026",
+      "source_id": "TED-847977-2026",
       "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
       "authority": "Landkreis Göttingen",
       "city": "Ebergötzen",
@@ -353,99 +439,7 @@
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/843714-2026"
-    },
-    {
-      "source_id": "TED-844458-2026",
-      "title": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof",
-      "authority": "Landkreis Göttingen",
-      "city": "Duderstadt",
-      "project_type": "school",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/844458-2026"
-    },
-    {
-      "source_id": "TED-845304-2026",
-      "title": "Ern. Krbw Scharnhorst (2132/10,825) & EÜ Flughafenstraße (2132/11,134)",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Dortmund",
-      "project_type": "industrial",
-      "trades": [
-        "demolition",
-        "railworks",
-        "structural",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/845304-2026"
-    },
-    {
-      "source_id": "TED-844512-2026",
-      "title": "Treffpunkt Leimen - Rohbauarbeiten",
-      "authority": "Stadt Leimen",
-      "city": "Leimen",
-      "project_type": "water_wastewater",
-      "trades": [
-        "structural",
-        "demolition",
-        "electrical",
-        "roof",
-        "roadworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/844512-2026"
-    },
-    {
-      "source_id": "TED-843437-2026",
-      "title": "Neubau Schule und Freianlagen \"Hand in Hand\", mit dem sonderpädagogischen Schwerpunkt \"geistige Entwicklung\" - Los 21 Heizung/Sanitär",
-      "authority": "Landkreis Oberspreewald-Lausitz",
-      "city": "Senftenberg",
-      "project_type": "school",
-      "trades": [
-        "hvac",
-        "landscaping",
-        "plumbing",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/843437-2026"
-    },
-    {
-      "source_id": "TED-839906-2026",
-      "title": "TUK Feldkirchen Umbau und Anpassung Gebäude 12",
-      "authority": "Staatliches Bauamt Landshut",
-      "city": "Feldkirchen",
-      "project_type": "civil_engineering",
-      "trades": [
-        "structural",
-        "roof",
-        "plastering",
-        "painting",
-        "insulation",
-        "flooring",
-        "windows_doors",
-        "electrical",
-        "hvac",
-        "earthworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/839906-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/847977-2026"
     }
   ]
 }
