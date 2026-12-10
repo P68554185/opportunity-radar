@@ -1,92 +1,92 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9742,
+  "classified_opportunities": 9738,
   "classification_rate_pct": 97.4,
   "bands": {
-    "EARLY": 2445,
-    "UPCOMING": 5681,
-    "HOT": 1616
+    "UPCOMING": 5655,
+    "EARLY": 2457,
+    "HOT": 1626
   },
   "project_types": [
     [
       "unclassified_project",
-      3704
+      3696
     ],
     [
       "school",
-      1392
+      1403
     ],
     [
       "rail",
-      792
+      790
     ],
     [
       "water_wastewater",
-      411
+      420
     ],
     [
       "bridge",
-      364
+      370
     ],
     [
       "civil_engineering",
-      332
+      336
     ],
     [
       "industrial",
-      307
-    ],
-    [
-      "administration",
-      296
+      306
     ],
     [
       "road",
-      275
+      287
+    ],
+    [
+      "administration",
+      286
     ],
     [
       "sports_leisure",
-      272
+      251
     ],
     [
       "university_research",
-      241
+      240
     ],
     [
       "hospital",
-      235
+      230
     ],
     [
       "public_building",
-      185
-    ],
-    [
-      "kindergarten",
-      175
+      189
     ],
     [
       "fire_station",
-      171
+      173
+    ],
+    [
+      "kindergarten",
+      172
     ],
     [
       "energy",
-      151
+      154
     ],
     [
       "public_space",
-      134
+      131
     ],
     [
       "residential",
-      110
+      109
     ],
     [
       "care_social",
-      81
+      79
     ],
     [
       "infrastructure",
-      63
+      65
     ],
     [
       "commercial",
@@ -96,79 +96,79 @@
   "trades": [
     [
       "structural",
-      1768
+      1771
     ],
     [
       "electrical",
-      1464
+      1466
     ],
     [
       "windows_doors",
-      1368
+      1362
     ],
     [
       "hvac",
-      1001
+      1011
     ],
     [
       "earthworks",
-      888
+      881
     ],
     [
       "railworks",
-      794
+      789
     ],
     [
       "flooring",
-      713
-    ],
-    [
-      "painting",
-      651
+      701
     ],
     [
       "demolition",
-      645
+      650
+    ],
+    [
+      "painting",
+      634
     ],
     [
       "insulation",
-      527
+      536
     ],
     [
       "roof",
-      512
+      516
     ],
     [
       "roadworks",
-      455
+      472
     ],
     [
       "plumbing",
-      396
+      392
     ],
     [
       "facade",
-      381
+      376
     ],
     [
       "drywall",
-      316
+      322
     ],
     [
       "landscaping",
-      310
+      305
     ],
     [
       "fire_protection",
-      254
+      243
     ],
     [
       "plastering",
-      203
+      199
     ],
     [
       "elevator",
-      122
+      125
     ],
     [
       "finishing",
@@ -176,19 +176,19 @@
     ],
     [
       "sewer_pipe",
-      79
-    ],
-    [
-      "solar_energy",
-      75
+      80
     ],
     [
       "fencing",
+      78
+    ],
+    [
+      "solar_energy",
       74
     ],
     [
       "building_services",
-      40
+      37
     ]
   ],
   "score_buckets": [
@@ -200,36 +200,89 @@
     {
       "from": 60,
       "to": 69,
-      "count": 2419
+      "count": 2424
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2509
+      "count": 2499
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4142
+      "count": 4130
     },
     {
       "from": 90,
       "to": 99,
-      "count": 288
+      "count": 302
     },
     {
       "from": 100,
       "to": 100,
-      "count": 161
+      "count": 160
     }
   ],
   "quality_flags": {
-    "project_type_only": 1044,
-    "trade_only": 3704,
-    "project_and_trade": 4994,
-    "opportunity_score_85_plus": 1616
+    "project_type_only": 1049,
+    "trade_only": 3696,
+    "project_and_trade": 4993,
+    "opportunity_score_85_plus": 1626
   },
   "sample_top": [
+    {
+      "source_id": "TED-857861-2026",
+      "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
+      "authority": "Magistrat der Stadt Kassel",
+      "city": "Kassel",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "sewer_pipe",
+        "roadworks",
+        "earthworks",
+        "fencing",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/857861-2026"
+    },
+    {
+      "source_id": "TED-858749-2026",
+      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
+      "authority": "Landratsamt Ilm-Kreis",
+      "city": "Arnstadt",
+      "project_type": "sports_leisure",
+      "trades": [
+        "structural",
+        "electrical",
+        "roof",
+        "earthworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026"
+    },
+    {
+      "source_id": "TED-858640-2026",
+      "title": "Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau",
+      "authority": "Stadt Nürnberg - Servicebetrieb Öffentlicher Raum",
+      "city": "Nürnberg",
+      "project_type": "road",
+      "trades": [
+        "roadworks",
+        "demolition",
+        "earthworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026"
+    },
     {
       "source_id": "TED-856263-2026",
       "title": "Grundschule Obernkirchen - Erweiterter Holzbau BA 1",
@@ -353,23 +406,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/851136-2026"
     },
     {
-      "source_id": "TED-851403-2026",
-      "title": "Neubau S-Bahn Werk München-Langwied: Rückbau Verkehrsanlage, Hochbau, Tiefbau inkl. TGA (VE 2.2)",
-      "authority": "DB Regio AG (Bukr 12)",
-      "city": "München",
-      "project_type": "road",
-      "trades": [
-        "hvac",
-        "earthworks",
-        "demolition",
-        "finishing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/851403-2026"
-    },
-    {
       "source_id": "TED-853470-2026",
       "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
       "authority": "BG Klinikum Hamburg gGmbH",
@@ -391,55 +427,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/853470-2026"
     },
     {
-      "source_id": "TED-847933-2026",
-      "title": "Sanierung 3-fach Sporthalle Gescher - Metallbauarbeiten - Fassaden,- Fenster- und Sonnenschutzelemente",
-      "authority": "Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher",
-      "city": "Gescher",
-      "project_type": "sports_leisure",
-      "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/847933-2026"
-    },
-    {
-      "source_id": "TED-848132-2026",
-      "title": "HWK DO VE502 Ü1 Außenanlagen Haus 1B und 3",
-      "authority": "Handwerkskammer Dortmund",
-      "city": "Dortmund",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/848132-2026"
-    },
-    {
-      "source_id": "TED-847977-2026",
-      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
-      "authority": "Landkreis Göttingen",
-      "city": "Ebergötzen",
+      "source_id": "TED-851403-2026",
+      "title": "Neubau S-Bahn Werk München-Langwied: Rückbau Verkehrsanlage, Hochbau, Tiefbau inkl. TGA (VE 2.2)",
+      "authority": "DB Regio AG (Bukr 12)",
+      "city": "München",
       "project_type": "road",
       "trades": [
-        "landscaping",
+        "hvac",
         "earthworks",
-        "roadworks",
-        "fencing"
+        "demolition",
+        "finishing"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/847977-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/851403-2026"
     }
   ]
 }
