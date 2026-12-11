@@ -1,150 +1,150 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9738,
-  "classification_rate_pct": 97.4,
+  "classified_opportunities": 9733,
+  "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5655,
-    "EARLY": 2457,
-    "HOT": 1626
+    "UPCOMING": 5657,
+    "EARLY": 2447,
+    "HOT": 1629
   },
   "project_types": [
     [
       "unclassified_project",
-      3696
+      3672
     ],
     [
       "school",
-      1403
+      1416
     ],
     [
       "rail",
-      790
+      789
     ],
     [
       "water_wastewater",
-      420
+      423
     ],
     [
       "bridge",
-      370
+      369
     ],
     [
       "civil_engineering",
-      336
+      338
     ],
     [
       "industrial",
-      306
-    ],
-    [
-      "road",
-      287
+      309
     ],
     [
       "administration",
-      286
+      295
+    ],
+    [
+      "road",
+      294
     ],
     [
       "sports_leisure",
-      251
+      248
     ],
     [
       "university_research",
-      240
+      239
     ],
     [
       "hospital",
-      230
+      234
     ],
     [
       "public_building",
-      189
+      185
+    ],
+    [
+      "kindergarten",
+      179
     ],
     [
       "fire_station",
       173
     ],
     [
-      "kindergarten",
-      172
-    ],
-    [
       "energy",
-      154
+      152
     ],
     [
       "public_space",
-      131
+      128
     ],
     [
       "residential",
-      109
+      96
     ],
     [
       "care_social",
-      79
+      81
     ],
     [
       "infrastructure",
-      65
+      66
     ],
     [
       "commercial",
-      51
+      47
     ]
   ],
   "trades": [
     [
       "structural",
-      1771
+      1768
     ],
     [
       "electrical",
-      1466
+      1479
     ],
     [
       "windows_doors",
-      1362
+      1358
     ],
     [
       "hvac",
-      1011
+      1001
     ],
     [
       "earthworks",
-      881
+      871
     ],
     [
       "railworks",
-      789
+      788
     ],
     [
       "flooring",
-      701
+      698
     ],
     [
       "demolition",
-      650
+      645
     ],
     [
       "painting",
-      634
+      624
     ],
     [
       "insulation",
-      536
+      532
     ],
     [
       "roof",
-      516
+      526
     ],
     [
       "roadworks",
-      472
+      473
     ],
     [
       "plumbing",
-      392
+      391
     ],
     [
       "facade",
@@ -152,35 +152,35 @@
     ],
     [
       "drywall",
-      322
+      323
     ],
     [
       "landscaping",
-      305
+      303
     ],
     [
       "fire_protection",
-      243
+      240
     ],
     [
       "plastering",
-      199
+      205
     ],
     [
       "elevator",
-      125
+      126
     ],
     [
       "finishing",
-      87
+      84
     ],
     [
       "sewer_pipe",
-      80
+      82
     ],
     [
       "fencing",
-      78
+      75
     ],
     [
       "solar_energy",
@@ -188,48 +188,134 @@
     ],
     [
       "building_services",
-      37
+      40
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 223
+      "count": 232
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2424
+      "count": 2404
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2499
+      "count": 2485
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4130
+      "count": 4149
     },
     {
       "from": 90,
       "to": 99,
-      "count": 302
+      "count": 305
     },
     {
       "from": 100,
       "to": 100,
-      "count": 160
+      "count": 158
     }
   ],
   "quality_flags": {
-    "project_type_only": 1049,
-    "trade_only": 3696,
-    "project_and_trade": 4993,
-    "opportunity_score_85_plus": 1626
+    "project_type_only": 1046,
+    "trade_only": 3672,
+    "project_and_trade": 5015,
+    "opportunity_score_85_plus": 1629
   },
   "sample_top": [
+    {
+      "source_id": "TED-863512-2026",
+      "title": "Teilnahmewettbewerb für das Projekt ViDia Kliniken Karlsruhe Neubau 2. Bauabschnitt - Vergabepaket 6- Innenausbau",
+      "authority": "Vincentius-Diakonissen-Kliniken gAG (ViDia Kliniken)",
+      "city": "Karlsruhe",
+      "project_type": "hospital",
+      "trades": [
+        "insulation",
+        "windows_doors",
+        "flooring",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/863512-2026"
+    },
+    {
+      "source_id": "TED-861137-2026",
+      "title": "VE504 Herstellung der Freianlagen",
+      "authority": "Kreishandwerkschaft Hellweg-Lippe",
+      "city": "Soest",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/861137-2026"
+    },
+    {
+      "source_id": "TED-864008-2026",
+      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
+      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
+      "city": "Alsfeld",
+      "project_type": "hospital",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026"
+    },
+    {
+      "source_id": "TED-863873-2026",
+      "title": "26-0525 Kläranlage Wolfsburg-Stahlberg / Umbau Hauptgebäude und Neubau Betriebsgebäude - Los 11: Fliesenarbeiten / Los 12: Innenputzarbeiten / Los 13 Tischlerarbeiten / Los 14: Estricharbeiten / Los 1",
+      "authority": "Wolfsburger Entwässerungsbetriebe",
+      "city": "Wolfsburg",
+      "project_type": "industrial",
+      "trades": [
+        "flooring",
+        "plastering",
+        "windows_doors",
+        "painting",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/863873-2026"
+    },
+    {
+      "source_id": "TED-862369-2026",
+      "title": "Kirchwerder Hausdeich 341 - erw. Rohbau",
+      "authority": "SBH | Schulbau Hamburg",
+      "city": "Hamburg",
+      "project_type": "civil_engineering",
+      "trades": [
+        "structural",
+        "roof",
+        "plastering",
+        "windows_doors"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/862369-2026"
+    },
     {
       "source_id": "TED-857861-2026",
       "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
@@ -250,23 +336,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/857861-2026"
     },
     {
-      "source_id": "TED-858749-2026",
-      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
-      "authority": "Landratsamt Ilm-Kreis",
-      "city": "Arnstadt",
-      "project_type": "sports_leisure",
-      "trades": [
-        "structural",
-        "electrical",
-        "roof",
-        "earthworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026"
-    },
-    {
       "source_id": "TED-858640-2026",
       "title": "Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau",
       "authority": "Stadt Nürnberg - Servicebetrieb Öffentlicher Raum",
@@ -282,6 +351,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026"
+    },
+    {
+      "source_id": "TED-858749-2026",
+      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
+      "authority": "Landratsamt Ilm-Kreis",
+      "city": "Arnstadt",
+      "project_type": "sports_leisure",
+      "trades": [
+        "structural",
+        "electrical",
+        "roof",
+        "earthworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026"
     },
     {
       "source_id": "TED-856263-2026",
@@ -351,97 +437,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/855232-2026"
-    },
-    {
-      "source_id": "TED-854968-2026",
-      "title": "Landschaftsbauarbeiten",
-      "authority": "Evangelische Kirche von Westfalen, Das Landeskirchenamt",
-      "city": "Espelkamp",
-      "project_type": "water_wastewater",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "electrical",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/854968-2026"
-    },
-    {
-      "source_id": "TED-855355-2026",
-      "title": "Neubau Sporthalle (SPH) Erw. Rohbauarbeiten",
-      "authority": "Stadt Salzgitter",
-      "city": "Salzgitter",
-      "project_type": "sports_leisure",
-      "trades": [
-        "structural",
-        "earthworks",
-        "roof",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/855355-2026"
-    },
-    {
-      "source_id": "TED-851136-2026",
-      "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
-      "authority": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
-      "city": "Braunschweig",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "demolition",
-        "roadworks",
-        "structural",
-        "fencing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/851136-2026"
-    },
-    {
-      "source_id": "TED-853470-2026",
-      "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
-      "authority": "BG Klinikum Hamburg gGmbH",
-      "city": "Hamburg",
-      "project_type": "hospital",
-      "trades": [
-        "earthworks",
-        "landscaping",
-        "demolition",
-        "structural",
-        "painting",
-        "roof",
-        "roadworks",
-        "fire_protection"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/853470-2026"
-    },
-    {
-      "source_id": "TED-851403-2026",
-      "title": "Neubau S-Bahn Werk München-Langwied: Rückbau Verkehrsanlage, Hochbau, Tiefbau inkl. TGA (VE 2.2)",
-      "authority": "DB Regio AG (Bukr 12)",
-      "city": "München",
-      "project_type": "road",
-      "trades": [
-        "hvac",
-        "earthworks",
-        "demolition",
-        "finishing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/851403-2026"
     }
   ]
 }

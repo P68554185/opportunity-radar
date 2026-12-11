@@ -3,9 +3,360 @@
   "live_records": 10000,
   "enriched_records": 10000,
   "duplicate_source_records": 0,
-  "classified_opportunities": 9738,
+  "classified_opportunities": 9733,
   "lifecycle_candidates": 0,
   "opportunities": [
+    {
+      "source_id": "TED-863512-2026",
+      "notice_id": "863512-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/863512-2026",
+      "published": "2026-12-11+01:00",
+      "title": "Teilnahmewettbewerb für das Projekt ViDia Kliniken Karlsruhe Neubau 2. Bauabschnitt - Vergabepaket 6- Innenausbau",
+      "description": "Teilnahmewettbewerb für das Projekt ViDia Kliniken Karlsruhe Neubau 2. Bauabschnitt - Vergabepaket 6- Innenausbau Vincentius-Diakonissen-Kliniken gAG (ViDia Kliniken) ['DE122', 'DEU', 'DE122', 'DEU']",
+      "authority": "Vincentius-Diakonissen-Kliniken gAG (ViDia Kliniken)",
+      "city": "Karlsruhe",
+      "region": "",
+      "country": "DEU",
+      "project_type": "hospital",
+      "trades": [
+        "insulation",
+        "windows_doors",
+        "flooring",
+        "plumbing"
+      ],
+      "cpv": [
+        "45400000",
+        "45324000",
+        "45421141",
+        "45421146",
+        "45432130",
+        "45421131",
+        "45421148",
+        "45421151",
+        "45332400",
+        "45421153",
+        "45214631",
+        "45400000",
+        "45324000",
+        "45421141",
+        "45421146",
+        "45432130",
+        "45421131",
+        "45421148",
+        "45421151",
+        "45332400",
+        "45421153",
+        "45214631"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [],
+        "trade_cpv": [
+          "insulation",
+          "windows_doors",
+          "flooring",
+          "plumbing"
+        ],
+        "construction_cpv": [
+          "45400000",
+          "45324000",
+          "45421141",
+          "45421146",
+          "45432130",
+          "45421131",
+          "45421148",
+          "45421151",
+          "45332400",
+          "45421153",
+          "45214631",
+          "45400000",
+          "45324000",
+          "45421141",
+          "45421146",
+          "45432130",
+          "45421131",
+          "45421148",
+          "45421151",
+          "45332400",
+          "45421153",
+          "45214631"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-861137-2026",
+      "notice_id": "861137-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/861137-2026",
+      "published": "2026-12-11+01:00",
+      "title": "VE504 Herstellung der Freianlagen",
+      "description": "VE504 Herstellung der Freianlagen Kreishandwerkschaft Hellweg-Lippe ['DEA5B', 'DEU', 'DEA5B', 'DEU']",
+      "authority": "Kreishandwerkschaft Hellweg-Lippe",
+      "city": "Soest",
+      "region": "",
+      "country": "DEU",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks"
+      ],
+      "cpv": [
+        "45112700",
+        "45111200",
+        "45112200",
+        "45112400",
+        "45112410",
+        "45233222",
+        "45112700",
+        "45111200",
+        "45112200",
+        "45112400",
+        "45112410",
+        "45233222"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "landscaping"
+        ],
+        "trade_cpv": [
+          "earthworks",
+          "demolition",
+          "roadworks"
+        ],
+        "construction_cpv": [
+          "45112700",
+          "45111200",
+          "45112200",
+          "45112400",
+          "45112410",
+          "45233222",
+          "45112700",
+          "45111200",
+          "45112200",
+          "45112400",
+          "45112410",
+          "45233222"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-864008-2026",
+      "notice_id": "864008-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026",
+      "published": "2026-12-11+01:00",
+      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
+      "description": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH ['DE725', 'DEU', 'DE725', 'DEU']",
+      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
+      "city": "Alsfeld",
+      "region": "",
+      "country": "DEU",
+      "project_type": "hospital",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "cpv": [
+        "45262670",
+        "45421100",
+        "45421143",
+        "45441000",
+        "45262670",
+        "45421100",
+        "45421143",
+        "45441000"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": false,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "structural",
+          "windows_doors",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45262670",
+          "45421100",
+          "45421143",
+          "45441000",
+          "45262670",
+          "45421100",
+          "45421143",
+          "45441000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-863873-2026",
+      "notice_id": "863873-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/863873-2026",
+      "published": "2026-12-11+01:00",
+      "title": "26-0525 Kläranlage Wolfsburg-Stahlberg / Umbau Hauptgebäude und Neubau Betriebsgebäude - Los 11: Fliesenarbeiten / Los 12: Innenputzarbeiten / Los 13 Tischlerarbeiten / Los 14: Estricharbeiten / Los 1",
+      "description": "26-0525 Kläranlage Wolfsburg-Stahlberg / Umbau Hauptgebäude und Neubau Betriebsgebäude - Los 11: Fliesenarbeiten / Los 12: Innenputzarbeiten / Los 13 Tischlerarbeiten / Los 14: Estricharbeiten / Los 1 Wolfsburger Entwässerungsbetriebe ['DE913', 'DEU', 'DE913', 'DE913', 'DE913', 'DE913', 'DE913', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU']",
+      "authority": "Wolfsburger Entwässerungsbetriebe",
+      "city": "Wolfsburg",
+      "region": "",
+      "country": "DEU",
+      "project_type": "industrial",
+      "trades": [
+        "flooring",
+        "plastering",
+        "windows_doors",
+        "painting",
+        "structural"
+      ],
+      "cpv": [
+        "45431000",
+        "45431000",
+        "45431200",
+        "45432000",
+        "45410000",
+        "45430000",
+        "45421000",
+        "45422000",
+        "45442100",
+        "45442110",
+        "45442180",
+        "45431000",
+        "45410000",
+        "45422000",
+        "45262320",
+        "45442100"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.85,
+      "confidence": 0.85,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": false,
+        "trade_text": [
+          "flooring"
+        ],
+        "trade_cpv": [
+          "flooring",
+          "plastering",
+          "windows_doors",
+          "painting",
+          "structural"
+        ],
+        "construction_cpv": [
+          "45431000",
+          "45431000",
+          "45431200",
+          "45432000",
+          "45410000",
+          "45430000",
+          "45421000",
+          "45422000",
+          "45442100",
+          "45442110",
+          "45442180",
+          "45431000",
+          "45410000",
+          "45422000",
+          "45262320",
+          "45442100"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-862369-2026",
+      "notice_id": "862369-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/862369-2026",
+      "published": "2026-12-11+01:00",
+      "title": "Kirchwerder Hausdeich 341 - erw. Rohbau",
+      "description": "Kirchwerder Hausdeich 341 - erw. Rohbau SBH | Schulbau Hamburg ['DE600', 'DEU', 'DE600', 'DEU']",
+      "authority": "SBH | Schulbau Hamburg",
+      "city": "Hamburg",
+      "region": "",
+      "country": "DEU",
+      "project_type": "civil_engineering",
+      "trades": [
+        "structural",
+        "roof",
+        "plastering",
+        "windows_doors"
+      ],
+      "cpv": [
+        "45223220",
+        "44221000",
+        "45261410",
+        "45410000",
+        "45421000",
+        "45223220",
+        "44221000",
+        "45261410",
+        "45410000",
+        "45421000"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.55,
+      "confidence": 0.55,
+      "band": "HOT",
+      "evidence": {
+        "project_text": false,
+        "project_cpv": true,
+        "trade_text": [
+          "structural"
+        ],
+        "trade_cpv": [
+          "roof",
+          "plastering",
+          "windows_doors"
+        ],
+        "construction_cpv": [
+          "45223220",
+          "45261410",
+          "45410000",
+          "45421000",
+          "45223220",
+          "45261410",
+          "45410000",
+          "45421000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
     {
       "source_id": "TED-857861-2026",
       "notice_id": "857861-2026",
@@ -90,69 +441,6 @@
       }
     },
     {
-      "source_id": "TED-858749-2026",
-      "notice_id": "858749-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026",
-      "published": "2026-12-10+01:00",
-      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
-      "description": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt Landratsamt Ilm-Kreis ['DEG0T', 'DEU', 'DEG0T', 'DEU']",
-      "authority": "Landratsamt Ilm-Kreis",
-      "city": "Arnstadt",
-      "region": "",
-      "country": "DEU",
-      "project_type": "sports_leisure",
-      "trades": [
-        "structural",
-        "electrical",
-        "roof",
-        "earthworks"
-      ],
-      "cpv": [
-        "45223220",
-        "45223000",
-        "45312310",
-        "45261420",
-        "45112420",
-        "45223220",
-        "45223000",
-        "45312310",
-        "45261420",
-        "45112420"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "structural"
-        ],
-        "trade_cpv": [
-          "electrical",
-          "roof",
-          "earthworks"
-        ],
-        "construction_cpv": [
-          "45223220",
-          "45223000",
-          "45312310",
-          "45261420",
-          "45112420",
-          "45223220",
-          "45223000",
-          "45312310",
-          "45261420",
-          "45112420"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-858640-2026",
       "notice_id": "858640-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026",
@@ -223,6 +511,69 @@
           "45233120",
           "45233120",
           "45233120"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-858749-2026",
+      "notice_id": "858749-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026",
+      "published": "2026-12-10+01:00",
+      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
+      "description": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt Landratsamt Ilm-Kreis ['DEG0T', 'DEU', 'DEG0T', 'DEU']",
+      "authority": "Landratsamt Ilm-Kreis",
+      "city": "Arnstadt",
+      "region": "",
+      "country": "DEU",
+      "project_type": "sports_leisure",
+      "trades": [
+        "structural",
+        "electrical",
+        "roof",
+        "earthworks"
+      ],
+      "cpv": [
+        "45223220",
+        "45223000",
+        "45312310",
+        "45261420",
+        "45112420",
+        "45223220",
+        "45223000",
+        "45312310",
+        "45261420",
+        "45112420"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "structural"
+        ],
+        "trade_cpv": [
+          "electrical",
+          "roof",
+          "earthworks"
+        ],
+        "construction_cpv": [
+          "45223220",
+          "45223000",
+          "45312310",
+          "45261420",
+          "45112420",
+          "45223220",
+          "45223000",
+          "45312310",
+          "45261420",
+          "45112420"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -936,164 +1287,6 @@
       }
     },
     {
-      "source_id": "TED-848132-2026",
-      "notice_id": "848132-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/848132-2026",
-      "published": "2026-12-07+01:00",
-      "title": "HWK DO VE502 Ü1 Außenanlagen Haus 1B und 3",
-      "description": "HWK DO VE502 Ü1 Außenanlagen Haus 1B und 3 Handwerkskammer Dortmund ['DEA52', 'DEU', 'DEA52', 'DEU']",
-      "authority": "Handwerkskammer Dortmund",
-      "city": "Dortmund",
-      "region": "",
-      "country": "DEU",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "structural"
-      ],
-      "cpv": [
-        "45112000",
-        "45112700",
-        "45231000",
-        "45233200",
-        "45262620",
-        "45232410",
-        "45112500",
-        "45112000",
-        "45112700",
-        "45231000",
-        "45233200",
-        "45262620",
-        "45232410",
-        "45112500"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "landscaping"
-        ],
-        "trade_cpv": [
-          "earthworks",
-          "roadworks",
-          "structural"
-        ],
-        "construction_cpv": [
-          "45112000",
-          "45112700",
-          "45231000",
-          "45233200",
-          "45262620",
-          "45232410",
-          "45112500",
-          "45112000",
-          "45112700",
-          "45231000",
-          "45233200",
-          "45262620",
-          "45232410",
-          "45112500"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-847977-2026",
-      "notice_id": "847977-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/847977-2026",
-      "published": "2026-12-07+01:00",
-      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
-      "description": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
-      "authority": "Landkreis Göttingen",
-      "city": "Ebergötzen",
-      "region": "",
-      "country": "DEU",
-      "project_type": "road",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "fencing"
-      ],
-      "cpv": [
-        "45112700",
-        "45000000",
-        "45112500",
-        "45112700",
-        "45112710",
-        "45112730",
-        "45233222",
-        "45233250",
-        "45236000",
-        "45342000",
-        "77300000",
-        "77310000",
-        "45112700",
-        "45000000",
-        "45112500",
-        "45112700",
-        "45112710",
-        "45112730",
-        "45233222",
-        "45233250",
-        "45236000",
-        "45342000",
-        "77300000",
-        "77310000"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "landscaping"
-        ],
-        "trade_cpv": [
-          "earthworks",
-          "roadworks",
-          "fencing"
-        ],
-        "construction_cpv": [
-          "45112700",
-          "45000000",
-          "45112500",
-          "45112700",
-          "45112710",
-          "45112730",
-          "45233222",
-          "45233250",
-          "45236000",
-          "45342000",
-          "45112700",
-          "45000000",
-          "45112500",
-          "45112700",
-          "45112710",
-          "45112730",
-          "45233222",
-          "45233250",
-          "45236000",
-          "45342000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-843714-2026",
       "notice_id": "843714-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/843714-2026",
@@ -1175,6 +1368,65 @@
           "45233250",
           "45236000",
           "45342000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-844458-2026",
+      "notice_id": "844458-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/844458-2026",
+      "published": "2026-12-04+01:00",
+      "title": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof",
+      "description": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
+      "authority": "Landkreis Göttingen",
+      "city": "Duderstadt",
+      "region": "",
+      "country": "DEU",
+      "project_type": "school",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "structural"
+      ],
+      "cpv": [
+        "45112700",
+        "45221250",
+        "45233222",
+        "45262670",
+        "45112700",
+        "45221250",
+        "45233222",
+        "45262670"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "landscaping"
+        ],
+        "trade_cpv": [
+          "earthworks",
+          "roadworks",
+          "structural"
+        ],
+        "construction_cpv": [
+          "45112700",
+          "45221250",
+          "45233222",
+          "45262670",
+          "45112700",
+          "45221250",
+          "45233222",
+          "45262670"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -1412,65 +1664,6 @@
           "45316000",
           "45316100",
           "45317000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-844458-2026",
-      "notice_id": "844458-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/844458-2026",
-      "published": "2026-12-04+01:00",
-      "title": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof",
-      "description": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
-      "authority": "Landkreis Göttingen",
-      "city": "Duderstadt",
-      "region": "",
-      "country": "DEU",
-      "project_type": "school",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "structural"
-      ],
-      "cpv": [
-        "45112700",
-        "45221250",
-        "45233222",
-        "45262670",
-        "45112700",
-        "45221250",
-        "45233222",
-        "45262670"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "landscaping"
-        ],
-        "trade_cpv": [
-          "earthworks",
-          "roadworks",
-          "structural"
-        ],
-        "construction_cpv": [
-          "45112700",
-          "45221250",
-          "45233222",
-          "45262670",
-          "45112700",
-          "45221250",
-          "45233222",
-          "45262670"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -3900,82 +4093,6 @@
       }
     },
     {
-      "source_id": "TED-827090-2026",
-      "notice_id": "827090-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/827090-2026",
-      "published": "2026-11-27+01:00",
-      "title": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall",
-      "description": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall Landkreis Berchtesgadener Land ['DE215', 'DEU', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU']",
-      "authority": "Landkreis Berchtesgadener Land",
-      "city": "Bad Reichenhall",
-      "region": "",
-      "country": "DEU",
-      "project_type": "school",
-      "trades": [
-        "electrical",
-        "hvac",
-        "insulation",
-        "structural",
-        "windows_doors",
-        "roof",
-        "painting"
-      ],
-      "cpv": [
-        "45000000",
-        "45315100",
-        "45000000",
-        "45000000",
-        "45232460",
-        "45331000",
-        "45331000",
-        "45000000",
-        "45321000",
-        "45000000",
-        "45262100",
-        "45422000",
-        "45261210",
-        "45443000"
-      ],
-      "phase": "prior_information",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [],
-        "trade_cpv": [
-          "electrical",
-          "hvac",
-          "insulation",
-          "structural",
-          "windows_doors",
-          "roof",
-          "painting"
-        ],
-        "construction_cpv": [
-          "45000000",
-          "45315100",
-          "45000000",
-          "45000000",
-          "45232460",
-          "45331000",
-          "45331000",
-          "45000000",
-          "45321000",
-          "45000000",
-          "45262100",
-          "45422000",
-          "45261210",
-          "45443000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-825610-2026",
       "notice_id": "825610-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/825610-2026",
@@ -4052,6 +4169,82 @@
           "45233120",
           "45234116",
           "45234140"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-827090-2026",
+      "notice_id": "827090-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/827090-2026",
+      "published": "2026-11-27+01:00",
+      "title": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall",
+      "description": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall Landkreis Berchtesgadener Land ['DE215', 'DEU', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU']",
+      "authority": "Landkreis Berchtesgadener Land",
+      "city": "Bad Reichenhall",
+      "region": "",
+      "country": "DEU",
+      "project_type": "school",
+      "trades": [
+        "electrical",
+        "hvac",
+        "insulation",
+        "structural",
+        "windows_doors",
+        "roof",
+        "painting"
+      ],
+      "cpv": [
+        "45000000",
+        "45315100",
+        "45000000",
+        "45000000",
+        "45232460",
+        "45331000",
+        "45331000",
+        "45000000",
+        "45321000",
+        "45000000",
+        "45262100",
+        "45422000",
+        "45261210",
+        "45443000"
+      ],
+      "phase": "prior_information",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [],
+        "trade_cpv": [
+          "electrical",
+          "hvac",
+          "insulation",
+          "structural",
+          "windows_doors",
+          "roof",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45000000",
+          "45315100",
+          "45000000",
+          "45000000",
+          "45232460",
+          "45331000",
+          "45331000",
+          "45000000",
+          "45321000",
+          "45000000",
+          "45262100",
+          "45422000",
+          "45261210",
+          "45443000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -4377,198 +4570,6 @@
         "construction_cpv": [
           "45442100",
           "45442100"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-818061-2026",
-      "notice_id": "818061-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/818061-2026",
-      "published": "2026-11-25+01:00",
-      "title": "Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen",
-      "description": "Ern. EÜ km 127,218 ü. d. Altmühl, Str. 5501, München - Treuchtlingen, bei Solnhofen DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE25C', 'DEU', 'DE25C', 'DEU']",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Solnhofen",
-      "region": "",
-      "country": "DEU",
-      "project_type": "bridge",
-      "trades": [
-        "demolition",
-        "earthworks",
-        "roadworks",
-        "railworks",
-        "structural"
-      ],
-      "cpv": [
-        "45221112",
-        "44114210",
-        "45111230",
-        "45112000",
-        "45221115",
-        "45233120",
-        "45234116",
-        "45262310",
-        "45221112",
-        "44114210",
-        "45111230",
-        "45112000",
-        "45221115",
-        "45233120",
-        "45234116",
-        "45262310"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [],
-        "trade_cpv": [
-          "demolition",
-          "earthworks",
-          "roadworks",
-          "railworks",
-          "structural"
-        ],
-        "construction_cpv": [
-          "45221112",
-          "45111230",
-          "45112000",
-          "45221115",
-          "45233120",
-          "45234116",
-          "45262310",
-          "45221112",
-          "45111230",
-          "45112000",
-          "45221115",
-          "45233120",
-          "45234116",
-          "45262310"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-818471-2026",
-      "notice_id": "818471-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/818471-2026",
-      "published": "2026-11-25+01:00",
-      "title": "Oberer Brühl - Metallrahmeneinfassung für hinterlüftete Fassade",
-      "description": "Oberer Brühl - Metallrahmeneinfassung für hinterlüftete Fassade Stadt Villingen-Schwenningen ['DE136', 'DEU', 'DE136', 'DE136', 'DEU', 'DEU']",
-      "authority": "Stadt Villingen-Schwenningen",
-      "city": "Villingen-Schwenningen",
-      "region": "",
-      "country": "DEU",
-      "project_type": "civil_engineering",
-      "trades": [
-        "facade",
-        "structural",
-        "roof",
-        "painting"
-      ],
-      "cpv": [
-        "45223210",
-        "45262670",
-        "45261300",
-        "45443000",
-        "45223210",
-        "45262670",
-        "45261300",
-        "45443000"
-      ],
-      "phase": "award",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "roof",
-          "painting"
-        ],
-        "construction_cpv": [
-          "45223210",
-          "45262670",
-          "45261300",
-          "45443000",
-          "45223210",
-          "45262670",
-          "45261300",
-          "45443000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-815979-2026",
-      "notice_id": "815979-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/815979-2026",
-      "published": "2026-11-24+01:00",
-      "title": "Neubau Sporthalle Zur Ahrensdorfer Heide 11 in Ludwigsfelde - Los 19 - Innenfassade - Glas",
-      "description": "Neubau Sporthalle Zur Ahrensdorfer Heide 11 in Ludwigsfelde - Los 19 - Innenfassade - Glas Stadt Ludwigsfelde ['DE40H', 'DEU', 'DE40H', 'DEU']",
-      "authority": "Stadt Ludwigsfelde",
-      "city": "Ludwigsfelde",
-      "region": "",
-      "country": "DEU",
-      "project_type": "sports_leisure",
-      "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "cpv": [
-        "45262670",
-        "45420000",
-        "45421000",
-        "45441000",
-        "45262670",
-        "45420000",
-        "45421000",
-        "45441000"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": false,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "windows_doors",
-          "painting"
-        ],
-        "construction_cpv": [
-          "45262670",
-          "45420000",
-          "45421000",
-          "45441000",
-          "45262670",
-          "45420000",
-          "45421000",
-          "45441000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
