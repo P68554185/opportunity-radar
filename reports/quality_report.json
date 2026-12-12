@@ -1,52 +1,52 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9733,
+  "classified_opportunities": 9732,
   "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5657,
-    "EARLY": 2447,
-    "HOT": 1629
+    "UPCOMING": 5665,
+    "EARLY": 2439,
+    "HOT": 1628
   },
   "project_types": [
     [
       "unclassified_project",
-      3672
+      3675
     ],
     [
       "school",
-      1416
+      1412
     ],
     [
       "rail",
-      789
+      782
     ],
     [
       "water_wastewater",
-      423
+      426
     ],
     [
       "bridge",
-      369
+      370
     ],
     [
       "civil_engineering",
-      338
+      336
     ],
     [
       "industrial",
-      309
+      310
     ],
     [
       "administration",
-      295
+      299
     ],
     [
       "road",
-      294
+      289
     ],
     [
       "sports_leisure",
-      248
+      253
     ],
     [
       "university_research",
@@ -54,35 +54,35 @@
     ],
     [
       "hospital",
-      234
+      233
     ],
     [
       "public_building",
-      185
+      188
     ],
     [
       "kindergarten",
-      179
+      178
     ],
     [
       "fire_station",
-      173
+      171
     ],
     [
       "energy",
-      152
+      149
     ],
     [
       "public_space",
-      128
+      130
     ],
     [
       "residential",
-      96
+      101
     ],
     [
       "care_social",
-      81
+      80
     ],
     [
       "infrastructure",
@@ -90,25 +90,25 @@
     ],
     [
       "commercial",
-      47
+      45
     ]
   ],
   "trades": [
     [
       "structural",
-      1768
+      1767
     ],
     [
       "electrical",
-      1479
+      1471
     ],
     [
       "windows_doors",
-      1358
+      1367
     ],
     [
       "hvac",
-      1001
+      1003
     ],
     [
       "earthworks",
@@ -116,11 +116,11 @@
     ],
     [
       "railworks",
-      788
+      782
     ],
     [
       "flooring",
-      698
+      701
     ],
     [
       "demolition",
@@ -128,47 +128,47 @@
     ],
     [
       "painting",
-      624
+      633
     ],
     [
       "insulation",
-      532
+      537
     ],
     [
       "roof",
-      526
+      522
     ],
     [
       "roadworks",
-      473
+      467
     ],
     [
       "plumbing",
-      391
+      396
     ],
     [
       "facade",
-      376
+      378
     ],
     [
       "drywall",
-      323
+      327
     ],
     [
       "landscaping",
-      303
+      305
     ],
     [
       "fire_protection",
-      240
+      239
     ],
     [
       "plastering",
-      205
+      206
     ],
     [
       "elevator",
-      126
+      124
     ],
     [
       "finishing",
@@ -176,15 +176,15 @@
     ],
     [
       "sewer_pipe",
-      82
+      81
     ],
     [
       "fencing",
-      75
+      76
     ],
     [
       "solar_energy",
-      74
+      71
     ],
     [
       "building_services",
@@ -195,39 +195,39 @@
     {
       "from": 50,
       "to": 59,
-      "count": 232
+      "count": 231
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2404
+      "count": 2398
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2485
+      "count": 2499
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4149
+      "count": 4141
     },
     {
       "from": 90,
       "to": 99,
-      "count": 305
+      "count": 304
     },
     {
       "from": 100,
       "to": 100,
-      "count": 158
+      "count": 159
     }
   ],
   "quality_flags": {
-    "project_type_only": 1046,
-    "trade_only": 3672,
-    "project_and_trade": 5015,
-    "opportunity_score_85_plus": 1629
+    "project_type_only": 1049,
+    "trade_only": 3675,
+    "project_and_trade": 5008,
+    "opportunity_score_85_plus": 1628
   },
   "sample_top": [
     {
@@ -265,23 +265,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/861137-2026"
     },
     {
-      "source_id": "TED-864008-2026",
-      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
-      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
-      "city": "Alsfeld",
-      "project_type": "hospital",
-      "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026"
-    },
-    {
       "source_id": "TED-863873-2026",
       "title": "26-0525 Kläranlage Wolfsburg-Stahlberg / Umbau Hauptgebäude und Neubau Betriebsgebäude - Los 11: Fliesenarbeiten / Los 12: Innenputzarbeiten / Los 13 Tischlerarbeiten / Los 14: Estricharbeiten / Los 1",
       "authority": "Wolfsburger Entwässerungsbetriebe",
@@ -298,6 +281,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/863873-2026"
+    },
+    {
+      "source_id": "TED-864008-2026",
+      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
+      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
+      "city": "Alsfeld",
+      "project_type": "hospital",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026"
     },
     {
       "source_id": "TED-862369-2026",
