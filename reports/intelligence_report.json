@@ -4330,74 +4330,6 @@
       }
     },
     {
-      "source_id": "TED-821824-2026",
-      "notice_id": "821824-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/821824-2026",
-      "published": "2026-11-26+01:00",
-      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
-      "description": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9) Stadt Datteln ['DEA36', 'DEU', 'DEA36', 'DEA36', 'DEA36', 'DEA36', 'DEU', 'DEU', 'DEU', 'DEU']",
-      "authority": "Stadt Datteln",
-      "city": "Datteln",
-      "region": "",
-      "country": "DEU",
-      "project_type": "civil_engineering",
-      "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
-      ],
-      "cpv": [
-        "45000000",
-        "45262100",
-        "45223800",
-        "45443000",
-        "45421100",
-        "44212317",
-        "44212310",
-        "45262110",
-        "45262120",
-        "45443000",
-        "45262670",
-        "45421131",
-        "45421132"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "windows_doors",
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "painting",
-          "windows_doors"
-        ],
-        "construction_cpv": [
-          "45000000",
-          "45262100",
-          "45223800",
-          "45443000",
-          "45421100",
-          "45262110",
-          "45262120",
-          "45443000",
-          "45262670",
-          "45421131",
-          "45421132"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-824090-2026",
       "notice_id": "824090-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/824090-2026",
@@ -4570,6 +4502,65 @@
         "construction_cpv": [
           "45442100",
           "45442100"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-818471-2026",
+      "notice_id": "818471-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/818471-2026",
+      "published": "2026-11-25+01:00",
+      "title": "Oberer Brühl - Metallrahmeneinfassung für hinterlüftete Fassade",
+      "description": "Oberer Brühl - Metallrahmeneinfassung für hinterlüftete Fassade Stadt Villingen-Schwenningen ['DE136', 'DEU', 'DE136', 'DE136', 'DEU', 'DEU']",
+      "authority": "Stadt Villingen-Schwenningen",
+      "city": "Villingen-Schwenningen",
+      "region": "",
+      "country": "DEU",
+      "project_type": "civil_engineering",
+      "trades": [
+        "facade",
+        "structural",
+        "roof",
+        "painting"
+      ],
+      "cpv": [
+        "45223210",
+        "45262670",
+        "45261300",
+        "45443000",
+        "45223210",
+        "45262670",
+        "45261300",
+        "45443000"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.55,
+      "confidence": 0.55,
+      "band": "HOT",
+      "evidence": {
+        "project_text": false,
+        "project_cpv": true,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "structural",
+          "roof",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45223210",
+          "45262670",
+          "45261300",
+          "45443000",
+          "45223210",
+          "45262670",
+          "45261300",
+          "45443000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
