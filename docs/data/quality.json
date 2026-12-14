@@ -1,118 +1,118 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9732,
-  "classification_rate_pct": 97.3,
+  "classified_opportunities": 9739,
+  "classification_rate_pct": 97.4,
   "bands": {
-    "HOT": 1624,
-    "UPCOMING": 5655,
-    "EARLY": 2453
+    "UPCOMING": 5660,
+    "HOT": 1643,
+    "EARLY": 2436
   },
   "project_types": [
     [
       "unclassified_project",
-      3696
+      3657
     ],
     [
       "school",
-      1407
+      1429
     ],
     [
       "rail",
-      780
+      785
     ],
     [
       "water_wastewater",
-      423
+      426
     ],
     [
       "bridge",
-      369
+      362
     ],
     [
       "civil_engineering",
-      337
+      336
     ],
     [
       "industrial",
-      311
-    ],
-    [
-      "administration",
-      296
+      309
     ],
     [
       "road",
-      287
+      298
+    ],
+    [
+      "administration",
+      289
     ],
     [
       "sports_leisure",
-      254
+      268
     ],
     [
       "university_research",
-      237
+      232
     ],
     [
       "hospital",
-      231
+      228
     ],
     [
       "public_building",
-      186
+      191
     ],
     [
       "kindergarten",
-      175
+      187
     ],
     [
       "fire_station",
-      166
+      176
     ],
     [
       "energy",
-      148
+      143
     ],
     [
       "public_space",
-      131
+      136
     ],
     [
       "residential",
-      103
+      95
     ],
     [
       "care_social",
-      82
+      81
     ],
     [
       "infrastructure",
-      67
+      64
     ],
     [
       "commercial",
-      46
+      47
     ]
   ],
   "trades": [
     [
       "structural",
-      1768
+      1769
     ],
     [
       "electrical",
-      1460
+      1499
     ],
     [
       "windows_doors",
-      1361
+      1347
     ],
     [
       "hvac",
-      1009
+      1006
     ],
     [
       "earthworks",
-      878
+      861
     ],
     [
       "railworks",
@@ -120,27 +120,27 @@
     ],
     [
       "flooring",
-      697
+      696
     ],
     [
       "demolition",
-      650
+      642
     ],
     [
       "painting",
-      634
+      627
     ],
     [
       "insulation",
-      541
+      531
     ],
     [
       "roof",
-      530
+      527
     ],
     [
       "roadworks",
-      466
+      473
     ],
     [
       "plumbing",
@@ -152,11 +152,11 @@
     ],
     [
       "drywall",
-      326
+      323
     ],
     [
       "landscaping",
-      304
+      300
     ],
     [
       "fire_protection",
@@ -164,53 +164,53 @@
     ],
     [
       "plastering",
-      210
+      209
     ],
     [
       "elevator",
-      125
+      127
     ],
     [
       "finishing",
-      85
+      86
     ],
     [
       "sewer_pipe",
-      80
+      81
     ],
     [
       "fencing",
-      75
+      78
     ],
     [
       "solar_energy",
-      71
+      74
     ],
     [
       "building_services",
-      39
+      41
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 237
+      "count": 229
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2409
+      "count": 2394
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2507
+      "count": 2477
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4112
+      "count": 4176
     },
     {
       "from": 90,
@@ -220,16 +220,50 @@
     {
       "from": 100,
       "to": 100,
-      "count": 160
+      "count": 156
     }
   ],
   "quality_flags": {
-    "project_type_only": 1053,
-    "trade_only": 3696,
-    "project_and_trade": 4983,
-    "opportunity_score_85_plus": 1624
+    "project_type_only": 1040,
+    "trade_only": 3657,
+    "project_and_trade": 5042,
+    "opportunity_score_85_plus": 1643
   },
   "sample_top": [
+    {
+      "source_id": "TED-866034-2026",
+      "title": "PR Innenfassade",
+      "authority": "Handwerkskammer Niederbayern-Oberpfalz",
+      "city": "Landshut",
+      "project_type": "civil_engineering",
+      "trades": [
+        "facade",
+        "structural",
+        "painting",
+        "windows_doors"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/866034-2026"
+    },
+    {
+      "source_id": "TED-866796-2026",
+      "title": "Putzarbeiten, Wärmedämmverbundsystem",
+      "authority": "Landeshauptstadt München, Baureferat",
+      "city": "München",
+      "project_type": "industrial",
+      "trades": [
+        "insulation",
+        "facade",
+        "plastering",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/866796-2026"
+    },
     {
       "source_id": "TED-863512-2026",
       "title": "Teilnahmewettbewerb für das Projekt ViDia Kliniken Karlsruhe Neubau 2. Bauabschnitt - Vergabepaket 6- Innenausbau",
@@ -336,23 +370,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/857861-2026"
     },
     {
-      "source_id": "TED-858640-2026",
-      "title": "Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau",
-      "authority": "Stadt Nürnberg - Servicebetrieb Öffentlicher Raum",
-      "city": "Nürnberg",
-      "project_type": "road",
-      "trades": [
-        "roadworks",
-        "demolition",
-        "earthworks",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026"
-    },
-    {
       "source_id": "TED-858749-2026",
       "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
       "authority": "Landratsamt Ilm-Kreis",
@@ -368,6 +385,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026"
+    },
+    {
+      "source_id": "TED-858640-2026",
+      "title": "Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau",
+      "authority": "Stadt Nürnberg - Servicebetrieb Öffentlicher Raum",
+      "city": "Nürnberg",
+      "project_type": "road",
+      "trades": [
+        "roadworks",
+        "demolition",
+        "earthworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026"
     },
     {
       "source_id": "TED-856263-2026",
@@ -402,41 +436,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/854737-2026"
-    },
-    {
-      "source_id": "TED-855221-2026",
-      "title": "Neubau des Rathauses in Straelen - Fenster- und Fassadenarbeiten",
-      "authority": "Stadt Straelen",
-      "city": "Straelen",
-      "project_type": "administration",
-      "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/855221-2026"
-    },
-    {
-      "source_id": "TED-855232-2026",
-      "title": "Freianlagen",
-      "authority": "Neubau GS Spardorf mit Turnhalle",
-      "city": "Spardorf",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "fencing",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/855232-2026"
     }
   ]
 }
