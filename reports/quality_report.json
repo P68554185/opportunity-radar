@@ -1,441 +1,446 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9739,
-  "classification_rate_pct": 97.4,
+  "classified_opportunities": 9732,
+  "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5660,
-    "HOT": 1643,
-    "EARLY": 2436
+    "UPCOMING": 5669,
+    "EARLY": 2400,
+    "HOT": 1663
   },
   "project_types": [
     [
       "unclassified_project",
-      3657
+      3617
     ],
     [
       "school",
-      1429
+      1422
     ],
     [
       "rail",
-      785
+      780
     ],
     [
       "water_wastewater",
-      426
+      429
     ],
     [
       "bridge",
-      362
+      380
     ],
     [
       "civil_engineering",
-      336
+      330
     ],
     [
       "industrial",
-      309
+      315
     ],
     [
       "road",
-      298
+      295
     ],
     [
       "administration",
-      289
+      290
     ],
     [
       "sports_leisure",
-      268
+      259
     ],
     [
       "university_research",
-      232
+      235
     ],
     [
       "hospital",
-      228
+      227
     ],
     [
       "public_building",
-      191
+      196
     ],
     [
       "kindergarten",
-      187
+      196
     ],
     [
       "fire_station",
-      176
+      170
     ],
     [
       "energy",
-      143
+      148
     ],
     [
       "public_space",
-      136
+      141
     ],
     [
       "residential",
-      95
+      101
     ],
     [
       "care_social",
-      81
+      86
     ],
     [
       "infrastructure",
-      64
+      66
     ],
     [
       "commercial",
-      47
+      49
     ]
   ],
   "trades": [
     [
       "structural",
-      1769
+      1746
     ],
     [
       "electrical",
-      1499
+      1522
     ],
     [
       "windows_doors",
-      1347
+      1342
     ],
     [
       "hvac",
-      1006
+      1015
     ],
     [
       "earthworks",
-      861
+      869
     ],
     [
       "railworks",
-      782
+      779
     ],
     [
       "flooring",
-      696
+      690
     ],
     [
       "demolition",
-      642
+      623
     ],
     [
       "painting",
-      627
-    ],
-    [
-      "insulation",
-      531
+      620
     ],
     [
       "roof",
-      527
+      525
+    ],
+    [
+      "insulation",
+      519
     ],
     [
       "roadworks",
-      473
+      474
     ],
     [
       "plumbing",
-      396
+      417
     ],
     [
       "facade",
-      378
+      384
     ],
     [
       "drywall",
-      323
+      316
     ],
     [
       "landscaping",
-      300
+      301
     ],
     [
       "fire_protection",
-      238
+      234
     ],
     [
       "plastering",
-      209
+      208
     ],
     [
       "elevator",
-      127
+      128
     ],
     [
       "finishing",
-      86
-    ],
-    [
-      "sewer_pipe",
-      81
+      85
     ],
     [
       "fencing",
-      78
+      84
+    ],
+    [
+      "sewer_pipe",
+      82
     ],
     [
       "solar_energy",
-      74
+      75
     ],
     [
       "building_services",
-      41
+      42
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 229
+      "count": 232
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2394
+      "count": 2350
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2477
+      "count": 2505
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4176
+      "count": 4162
     },
     {
       "from": 90,
       "to": 99,
-      "count": 307
+      "count": 320
     },
     {
       "from": 100,
       "to": 100,
-      "count": 156
+      "count": 163
     }
   ],
   "quality_flags": {
-    "project_type_only": 1040,
-    "trade_only": 3657,
-    "project_and_trade": 5042,
-    "opportunity_score_85_plus": 1643
+    "project_type_only": 1072,
+    "trade_only": 3617,
+    "project_and_trade": 5043,
+    "opportunity_score_85_plus": 1663
   },
   "sample_top": [
     {
-      "source_id": "TED-866034-2026",
-      "title": "PR Innenfassade",
-      "authority": "Handwerkskammer Niederbayern-Oberpfalz",
-      "city": "Landshut",
-      "project_type": "civil_engineering",
-      "trades": [
-        "facade",
-        "structural",
-        "painting",
-        "windows_doors"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/866034-2026"
-    },
-    {
-      "source_id": "TED-866796-2026",
-      "title": "Putzarbeiten, Wärmedämmverbundsystem",
-      "authority": "Landeshauptstadt München, Baureferat",
-      "city": "München",
+      "source_id": "TED-872074-2026",
+      "title": "Dachdeckungs u Dachabdichtungsarbeiten 2",
+      "authority": "Staatliches Bauamt München 2",
+      "city": "München, Schillerstrasse 42",
       "project_type": "industrial",
       "trades": [
+        "roof",
         "insulation",
-        "facade",
-        "plastering",
-        "structural"
+        "earthworks",
+        "painting"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/866796-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/872074-2026"
     },
     {
-      "source_id": "TED-863512-2026",
-      "title": "Teilnahmewettbewerb für das Projekt ViDia Kliniken Karlsruhe Neubau 2. Bauabschnitt - Vergabepaket 6- Innenausbau",
-      "authority": "Vincentius-Diakonissen-Kliniken gAG (ViDia Kliniken)",
-      "city": "Karlsruhe",
-      "project_type": "hospital",
-      "trades": [
-        "insulation",
-        "windows_doors",
-        "flooring",
-        "plumbing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/863512-2026"
-    },
-    {
-      "source_id": "TED-861137-2026",
-      "title": "VE504 Herstellung der Freianlagen",
-      "authority": "Kreishandwerkschaft Hellweg-Lippe",
-      "city": "Soest",
-      "project_type": "public_space",
+      "source_id": "TED-870951-2026",
+      "title": "Neubau Zentralbau II, Pflasterarbeiten und Beläge",
+      "authority": "Klinikum St. Georg gGmbH",
+      "city": "Leipzig",
+      "project_type": "road",
       "trades": [
         "landscaping",
-        "earthworks",
-        "demolition",
+        "roof",
+        "insulation",
+        "structural",
         "roadworks"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/861137-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/870951-2026"
     },
     {
-      "source_id": "TED-863873-2026",
-      "title": "26-0525 Kläranlage Wolfsburg-Stahlberg / Umbau Hauptgebäude und Neubau Betriebsgebäude - Los 11: Fliesenarbeiten / Los 12: Innenputzarbeiten / Los 13 Tischlerarbeiten / Los 14: Estricharbeiten / Los 1",
-      "authority": "Wolfsburger Entwässerungsbetriebe",
-      "city": "Wolfsburg",
-      "project_type": "industrial",
+      "source_id": "TED-871221-2026",
+      "title": "Ersatzneubau Hallenbad Heißen - Vorhangfassade NT01+02",
+      "authority": "Mülheim an der Ruhr - ImmobilienService",
+      "city": "Mülheim an der Ruhr",
+      "project_type": "sports_leisure",
       "trades": [
-        "flooring",
-        "plastering",
-        "windows_doors",
+        "facade",
+        "finishing",
         "painting",
-        "structural"
+        "insulation"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/863873-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871221-2026"
     },
     {
-      "source_id": "TED-864008-2026",
-      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
-      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
-      "city": "Alsfeld",
-      "project_type": "hospital",
+      "source_id": "TED-871609-2026",
+      "title": "338-1 Vorgehängte Faserzementfassaden",
+      "authority": "Stadt Geretsried",
+      "city": "Geretsried",
+      "project_type": "university_research",
+      "trades": [
+        "facade",
+        "painting",
+        "structural",
+        "insulation"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871609-2026"
+    },
+    {
+      "source_id": "TED-873964-2026",
+      "title": "Sanierung Stadtbahnhof Tuttlingen - Putz- und Stuckarbeiten sowie WDVS",
+      "authority": "Stadt Tuttlingen",
+      "city": "Tuttlingen",
+      "project_type": "rail",
+      "trades": [
+        "facade",
+        "finishing",
+        "plastering",
+        "insulation"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/873964-2026"
+    },
+    {
+      "source_id": "TED-874588-2026",
+      "title": "Will: KA Merzhausen",
+      "authority": "Gemeinde Willingshausen",
+      "city": "Willingshausen OT Merzhausen",
+      "project_type": "energy",
+      "trades": [
+        "building_services",
+        "electrical",
+        "hvac",
+        "structural",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/874588-2026"
+    },
+    {
+      "source_id": "TED-872866-2026",
+      "title": "332-1 Pfosten-Riegel-Fassaden",
+      "authority": "Stadt Geretsried",
+      "city": "Geretsried",
+      "project_type": "university_research",
       "trades": [
         "facade",
         "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026"
-    },
-    {
-      "source_id": "TED-862369-2026",
-      "title": "Kirchwerder Hausdeich 341 - erw. Rohbau",
-      "authority": "SBH | Schulbau Hamburg",
-      "city": "Hamburg",
-      "project_type": "civil_engineering",
-      "trades": [
-        "structural",
-        "roof",
-        "plastering",
+        "painting",
         "windows_doors"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/862369-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/872866-2026"
     },
     {
-      "source_id": "TED-857861-2026",
-      "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
-      "authority": "Magistrat der Stadt Kassel",
-      "city": "Kassel",
-      "project_type": "public_space",
+      "source_id": "TED-871136-2026",
+      "title": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade)",
+      "authority": "Grundschulverband Huglfing",
+      "city": "Huglfing",
+      "project_type": "school",
       "trades": [
-        "landscaping",
-        "sewer_pipe",
-        "roadworks",
-        "earthworks",
-        "fencing",
-        "electrical"
+        "roof",
+        "facade",
+        "windows_doors",
+        "painting"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/857861-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871136-2026"
     },
     {
-      "source_id": "TED-858749-2026",
-      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
-      "authority": "Landratsamt Ilm-Kreis",
-      "city": "Arnstadt",
-      "project_type": "sports_leisure",
+      "source_id": "TED-871432-2026",
+      "title": "Neubau Feuerwehr Obernwöhren - Gebäudearbeiten",
+      "authority": "Stadt Stadthagen",
+      "city": "Stadthagen",
+      "project_type": "industrial",
+      "trades": [
+        "roof",
+        "electrical",
+        "hvac",
+        "plumbing",
+        "windows_doors"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871432-2026"
+    },
+    {
+      "source_id": "TED-871439-2026",
+      "title": "Umbau und Sanierungsarbeiten des Gebäudebestandes - Gesamtschule Münster-West in Roxel",
+      "authority": "Stadt Münster - Zentrale Rechtsdienstleistungen und Vergabemanagement",
+      "city": "Münster-Roxel",
+      "project_type": "school",
       "trades": [
         "structural",
+        "plastering",
+        "windows_doors",
+        "earthworks",
         "electrical",
-        "roof",
-        "earthworks"
+        "hvac",
+        "flooring",
+        "painting",
+        "roof"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871439-2026"
     },
     {
-      "source_id": "TED-858640-2026",
-      "title": "Kreuzungsfreier Ausbau Frankenschnellweg, Abschnitt West: Bauleistungen, Straßen- & Ingenieurbau",
-      "authority": "Stadt Nürnberg - Servicebetrieb Öffentlicher Raum",
-      "city": "Nürnberg",
-      "project_type": "road",
+      "source_id": "TED-874283-2026",
+      "title": "Busbeschleunigung Metrobuslinie 3, Haltestellen Rothenburgsort Hst. Zollvereinsstraße, Hamburg",
+      "authority": "Landesbetrieb Straßen, Brücken und Gewässer",
+      "city": "Hamburg",
+      "project_type": "water_wastewater",
       "trades": [
-        "roadworks",
         "demolition",
         "earthworks",
+        "roadworks",
         "structural"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/874283-2026"
     },
     {
-      "source_id": "TED-856263-2026",
-      "title": "Grundschule Obernkirchen - Erweiterter Holzbau BA 1",
-      "authority": "Landkreis Schaumburg - Vergabestelle",
-      "city": "Obernkirchen",
-      "project_type": "school",
+      "source_id": "TED-874833-2026",
+      "title": "Hauptmaßnahme Ingenieurbau, Freianlagen - Neubau CPC, Geb. 9997, Hermann-Blenk-Straße, 38108 Braunschweig",
+      "authority": "Technische Universität Braunschweig, Geschäftsbereich 3 - Gebäudemanagement",
+      "city": "Braunschweig",
+      "project_type": "public_space",
       "trades": [
-        "structural",
-        "windows_doors",
-        "insulation",
-        "painting"
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "plumbing"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/856263-2026"
-    },
-    {
-      "source_id": "TED-854737-2026",
-      "title": "Generalsanierung Höhenfreibad Wartberg - Holzbau und Fassade",
-      "authority": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb",
-      "city": "Pforzheim",
-      "project_type": "sports_leisure",
-      "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/854737-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/874833-2026"
     }
   ]
 }

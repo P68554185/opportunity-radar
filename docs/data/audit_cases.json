@@ -4,18 +4,23 @@
   "cases": [
     {
       "audit_id": 1,
-      "notice_id": "858076-2026",
-      "title": "Metallbau- und Schlosserarbeiten - GNUE Neubau eines Labor- und Verwaltungsgebäudes für das Landesamt für Verbraucherschutz Halle, An der Fliederwegkaserne 20, 06130 Halle (Saale) (SLB-2026-0474)",
-      "description": "Metallbau- und Schlosserarbeiten - GNUE Neubau eines Labor- und Verwaltungsgebäudes für das Landesamt für Verbraucherschutz Halle, An der Fliederwegkaserne 20, 06130 Halle (Saale) (SLB-2026-0474) Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe ['DEE02', 'DEU', 'DEE02', 'DEU']",
-      "original_title": "Metallbau- und Schlosserarbeiten - GNUE Neubau eines Labor- und Verwaltungsgebäudes für das Landesamt für Verbraucherschutz Halle, An der Fliederwegkaserne 20, 06130 Halle (Saale) (SLB-2026-0474)",
-      "original_description": "Metallbau- und Schlosserarbeiten - GNUE Neubau eines Labor- und Verwaltungsgebäudes für das Landesamt für Verbraucherschutz Halle, An der Fliederwegkaserne 20, 06130 Halle (Saale) (SLB-2026-0474) Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe ['DEE02', 'DEU', 'DEE02', 'DEU']",
+      "notice_id": "842944-2026",
+      "title": "Auftragsänderung 3: Bürgercampus Stadt Ahlen, Neugestaltung Außenanlagen Stadthaus und Bürgerforum",
+      "description": "Auftragsänderung 3: Bürgercampus Stadt Ahlen, Neugestaltung Außenanlagen Stadthaus und Bürgerforum Stadt Ahlen, Der Bürgermeister ['DEA38', 'DEU', 'DEA38', 'DEU']",
+      "original_title": "Auftragsänderung 3: Bürgercampus Stadt Ahlen, Neugestaltung Außenanlagen Stadthaus und Bürgerforum",
+      "original_description": "Auftragsänderung 3: Bürgercampus Stadt Ahlen, Neugestaltung Außenanlagen Stadthaus und Bürgerforum Stadt Ahlen, Der Bürgermeister ['DEA38', 'DEU', 'DEA38', 'DEU']",
       "cpv": [
-        "45262670",
-        "45262670"
+        "45223000",
+        "45112700",
+        "45247110",
+        "45223000",
+        "45112700",
+        "45247110"
       ],
-      "project_type_predicted": "administration",
+      "project_type_predicted": "public_space",
       "trades_predicted": [
-        "structural"
+        "landscaping",
+        "earthworks"
       ],
       "confidence": 0.75,
       "quality_status": "CONFIDENT",
@@ -29,57 +34,23 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe",
-      "published": "2026-12-10+01:00",
-      "city": "Halle (Saale)",
+      "authority": "Stadt Ahlen, Der Bürgermeister",
+      "published": "2026-12-04+01:00",
+      "city": "Ahlen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858076-2026",
-      "phase": "tender"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/842944-2026",
+      "phase": "award"
     },
     {
       "audit_id": 2,
-      "notice_id": "772140-2026",
-      "title": "Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg, Los 3.13 - Fliesenarbeiten",
-      "description": "Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg, Los 3.13 - Fliesenarbeiten Landeshauptstadt Magdeburg, Die Oberbürgermeisterin ['DEE03', 'DEU', 'DEE03', 'DEU']",
-      "original_title": "Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg, Los 3.13 - Fliesenarbeiten",
-      "original_description": "Neubau Rettungswache Olvenstedt und Neubau Wohngruppe Olvenstedt, Birkenallee 41/43, 39130 Magdeburg, Los 3.13 - Fliesenarbeiten Landeshauptstadt Magdeburg, Die Oberbürgermeisterin ['DEE03', 'DEU', 'DEE03', 'DEU']",
+      "notice_id": "740826-2026",
+      "title": "Ersatzneubau Schönhauser-Allee-Brücke, Verkehrssicherung",
+      "description": "Ersatzneubau Schönhauser-Allee-Brücke, Verkehrssicherung Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt ['DE300', 'DEU', 'DE300', 'DEU']",
+      "original_title": "Ersatzneubau Schönhauser-Allee-Brücke, Verkehrssicherung",
+      "original_description": "Ersatzneubau Schönhauser-Allee-Brücke, Verkehrssicherung Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt ['DE300', 'DEU', 'DE300', 'DEU']",
       "cpv": [
-        "45431000",
-        "45431000"
-      ],
-      "project_type_predicted": "fire_station",
-      "trades_predicted": [
-        "flooring"
-      ],
-      "confidence": 0.85,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.85,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Landeshauptstadt Magdeburg, Die Oberbürgermeisterin",
-      "published": "2026-11-06+01:00",
-      "city": "Magdeburg",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/772140-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 3,
-      "notice_id": "796970-2026",
-      "title": "A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW",
-      "description": "A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH ['DEF0D', 'DEU', 'DEF0D', 'DEU']",
-      "original_title": "A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW",
-      "original_description": "A20, BL2.2 Gieselteichbrücke BW5.12 inkl. StW DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH ['DEF0D', 'DEU', 'DEF0D', 'DEU']",
-      "cpv": [
-        "45233124",
-        "45233124"
+        "45233292",
+        "45233292"
       ],
       "project_type_predicted": "bridge",
       "trades_predicted": [
@@ -97,20 +68,54 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH",
-      "published": "2026-11-17+01:00",
+      "authority": "Land Berlin, Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt",
+      "published": "2026-10-26+01:00",
       "city": "Berlin",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/796970-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/740826-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 3,
+      "notice_id": "826695-2026",
+      "title": "Sicherheitstechnische Anlagen - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau \"Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion\" (InFonaL) (OLB-2026-0454)",
+      "description": "Sicherheitstechnische Anlagen - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau \"Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion\" (InFonaL) (OLB-2026-0454) Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe ['DEE05', 'DEU', 'DEE05', 'DEU']",
+      "original_title": "Sicherheitstechnische Anlagen - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau \"Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion\" (InFonaL) (OLB-2026-0454)",
+      "original_description": "Sicherheitstechnische Anlagen - GNUE Hochschule Anhalt, Standort Köthen - Forschungsbau \"Interdisziplinares Forschungszentrum für eine nachhaltige Lebensmittelproduktion\" (InFonaL) (OLB-2026-0454) Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe ['DEE05', 'DEU', 'DEE05', 'DEU']",
+      "cpv": [
+        "45312000",
+        "45312000"
+      ],
+      "project_type_predicted": "university_research",
+      "trades_predicted": [
+        "electrical"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Amt für Immobilien- und Baumanagement MD (AIB Magdeburg), Zentraleinheit Vergabe",
+      "published": "2026-11-27+01:00",
+      "city": "Köthen (Anhalt)",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/826695-2026",
       "phase": "tender"
     },
     {
       "audit_id": 4,
-      "notice_id": "732238-2026",
-      "title": "Schwellenwechsel und Gleiswiederherstellung auf der Eisenbahnstrecke Düren-Kreuzau",
-      "description": "Schwellenwechsel und Gleiswiederherstellung auf der Eisenbahnstrecke Düren-Kreuzau Beteiligungsgesellschaft Kreis Düren mbH ['DEA26', 'DEU', 'DEA26', 'DEU']",
-      "original_title": "Schwellenwechsel und Gleiswiederherstellung auf der Eisenbahnstrecke Düren-Kreuzau",
-      "original_description": "Schwellenwechsel und Gleiswiederherstellung auf der Eisenbahnstrecke Düren-Kreuzau Beteiligungsgesellschaft Kreis Düren mbH ['DEA26', 'DEU', 'DEA26', 'DEU']",
+      "notice_id": "853951-2026",
+      "title": "ABS Berlin - Frankfurt/Oder - Grenze D/PL, PA 16, Bahnhof Köpenick inkl. S3 Ost",
+      "description": "ABS Berlin - Frankfurt/Oder - Grenze D/PL, PA 16, Bahnhof Köpenick inkl. S3 Ost DB Netz AG (Bukr 16) ['DE300', 'DEU', 'DE300', 'DEU']",
+      "original_title": "ABS Berlin - Frankfurt/Oder - Grenze D/PL, PA 16, Bahnhof Köpenick inkl. S3 Ost",
+      "original_description": "ABS Berlin - Frankfurt/Oder - Grenze D/PL, PA 16, Bahnhof Köpenick inkl. S3 Ost DB Netz AG (Bukr 16) ['DE300', 'DEU', 'DE300', 'DEU']",
       "cpv": [
         "45234100",
         "45234100"
@@ -131,22 +136,303 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Beteiligungsgesellschaft Kreis Düren mbH",
-      "published": "2026-10-22+02:00",
-      "city": "Düren",
+      "authority": "DB Netz AG (Bukr 16)",
+      "published": "2026-12-09+01:00",
+      "city": "Berlin Köpenick",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/732238-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/853951-2026",
       "phase": "award"
     },
     {
       "audit_id": 5,
-      "notice_id": "725435-2026",
-      "title": "Erweiterung der Grundschule Rinkerode - Tiefbaumaßnahmen",
-      "description": "Erweiterung der Grundschule Rinkerode - Tiefbaumaßnahmen Stadt Drensteinfurt ['DEA38', 'DEU', 'DEA38', 'DEU']",
-      "original_title": "Erweiterung der Grundschule Rinkerode - Tiefbaumaßnahmen",
-      "original_description": "Erweiterung der Grundschule Rinkerode - Tiefbaumaßnahmen Stadt Drensteinfurt ['DEA38', 'DEU', 'DEA38', 'DEU']",
+      "notice_id": "756948-2026",
+      "title": "FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Sportboden",
+      "description": "FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Sportboden Stadt Nürnberg vertreten durch WBG KOMMUNAL GmbH ['DE259', 'DEU', 'DE259', 'DEU']",
+      "original_title": "FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Sportboden",
+      "original_description": "FIB - Neubau 3-grp. Hort, 1-fach Sporthalle und Fachraumerweiterung Grundschule - Sportboden Stadt Nürnberg vertreten durch WBG KOMMUNAL GmbH ['DE259', 'DEU', 'DE259', 'DEU']",
       "cpv": [
+        "45432000",
+        "45430000",
+        "45432000",
+        "45430000"
+      ],
+      "project_type_predicted": "school",
+      "trades_predicted": [
+        "flooring"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Stadt Nürnberg vertreten durch WBG KOMMUNAL GmbH",
+      "published": "2026-11-02+01:00",
+      "city": "Nürnberg",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/756948-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 6,
+      "notice_id": "827090-2026",
+      "title": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall",
+      "description": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall Landkreis Berchtesgadener Land ['DE215', 'DEU', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU']",
+      "original_title": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall",
+      "original_description": "Erweiterungsbau an den Fachtrakt des Karlsgymnasium Bad Reichenhall Landkreis Berchtesgadener Land ['DE215', 'DEU', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DE215', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU', 'DEU']",
+      "cpv": [
+        "45000000",
+        "45315100",
+        "45000000",
+        "45000000",
+        "45232460",
+        "45331000",
+        "45331000",
+        "45000000",
+        "45321000",
+        "45000000",
+        "45262100",
+        "45422000",
+        "45261210",
+        "45443000"
+      ],
+      "project_type_predicted": "school",
+      "trades_predicted": [
+        "electrical",
+        "hvac",
+        "insulation",
+        "structural",
+        "windows_doors",
+        "roof",
+        "painting"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Landkreis Berchtesgadener Land",
+      "published": "2026-11-27+01:00",
+      "city": "Bad Reichenhall",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/827090-2026",
+      "phase": "prior_information"
+    },
+    {
+      "audit_id": 7,
+      "notice_id": "739333-2026",
+      "title": "Kabeltiefbau ESTW, Neubau Gleis 5 inkl. OLA, Gleis- und Weichenerneuerung Schönefeld",
+      "description": "Kabeltiefbau ESTW, Neubau Gleis 5 inkl. OLA, Gleis- und Weichenerneuerung Schönefeld DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE406', 'DEU', 'DE406', 'DE406', 'DE406', 'DEU', 'DEU', 'DEU']",
+      "original_title": "Kabeltiefbau ESTW, Neubau Gleis 5 inkl. OLA, Gleis- und Weichenerneuerung Schönefeld",
+      "original_description": "Kabeltiefbau ESTW, Neubau Gleis 5 inkl. OLA, Gleis- und Weichenerneuerung Schönefeld DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE406', 'DEU', 'DE406', 'DE406', 'DE406', 'DEU', 'DEU', 'DEU']",
+      "cpv": [
+        "45234100",
+        "34944000",
+        "45000000",
         "45200000",
+        "45221250",
+        "45234116",
+        "45234160",
+        "45311000",
+        "45314300",
+        "45314310",
+        "45234100",
+        "45234100",
+        "45234100",
+        "34944000",
+        "45000000",
+        "45112700",
+        "45200000",
+        "45210000",
+        "45213321",
+        "45220000",
+        "45221112",
+        "45221200",
+        "45221243",
+        "45221250",
+        "45223000",
+        "45223200",
+        "45223220",
+        "45234116",
+        "45234160",
+        "45259900",
+        "45261213",
+        "45311000",
+        "45314300",
+        "45314310",
+        "45332400",
+        "45453100",
+        "34944000",
+        "45000000",
+        "45112700",
+        "45200000",
+        "45210000",
+        "45213321",
+        "45220000",
+        "45221112",
+        "45221200",
+        "45221243",
+        "45221250",
+        "45223000",
+        "45223200",
+        "45223220",
+        "45234116",
+        "45234160",
+        "45259900",
+        "45261213",
+        "45311000",
+        "45314300",
+        "45314310",
+        "45332400",
+        "45453100",
+        "34944000",
+        "45000000",
+        "45112700",
+        "45200000",
+        "45210000",
+        "45213321",
+        "45220000",
+        "45221112",
+        "45221200",
+        "45221243",
+        "45221250",
+        "45223000",
+        "45223200",
+        "45223220",
+        "45234116",
+        "45234160",
+        "45259900",
+        "45261213",
+        "45311000",
+        "45314300",
+        "45314310",
+        "45332400",
+        "45453100"
+      ],
+      "project_type_predicted": "rail",
+      "trades_predicted": [
+        "earthworks",
+        "railworks",
+        "electrical",
+        "roof",
+        "plumbing",
+        "finishing"
+      ],
+      "confidence": 0.85,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.85,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "published": "2026-10-26+01:00",
+      "city": "Schönefeld",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/739333-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 8,
+      "notice_id": "823591-2026",
+      "title": "Trockenbauarbeiten, Erweiterung Ganztag JFK+Saalburgschule",
+      "description": "Trockenbauarbeiten, Erweiterung Ganztag JFK+Saalburgschule Wetteraukreis ['DE71E', 'DEU', 'DE71E', 'DEU']",
+      "original_title": "Trockenbauarbeiten, Erweiterung Ganztag JFK+Saalburgschule",
+      "original_description": "Trockenbauarbeiten, Erweiterung Ganztag JFK+Saalburgschule Wetteraukreis ['DE71E', 'DEU', 'DE71E', 'DEU']",
+      "cpv": [
+        "45432210",
+        "45262800",
+        "45432210",
+        "45262800"
+      ],
+      "project_type_predicted": "school",
+      "trades_predicted": [
+        "drywall",
+        "flooring",
+        "structural"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Wetteraukreis",
+      "published": "2026-11-26+01:00",
+      "city": "Bad Vilbel",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/823591-2026",
+      "phase": "award"
+    },
+    {
+      "audit_id": 9,
+      "notice_id": "868887-2026",
+      "title": "Stadion Cham mit Sportkinderhaus",
+      "description": "Stadion Cham mit Sportkinderhaus Stadt Cham, Marktplatz 2, 93413 Cham ['DE235', 'DEU', 'DE235', 'DEU']",
+      "original_title": "Stadion Cham mit Sportkinderhaus",
+      "original_description": "Stadion Cham mit Sportkinderhaus Stadt Cham, Marktplatz 2, 93413 Cham ['DE235', 'DEU', 'DE235', 'DEU']",
+      "cpv": [
+        "45313100",
+        "45313100"
+      ],
+      "project_type_predicted": "kindergarten",
+      "trades_predicted": [
+        "electrical"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Stadt Cham, Marktplatz 2, 93413 Cham",
+      "published": "2026-12-15+01:00",
+      "city": "Cham",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/868887-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 10,
+      "notice_id": "866378-2026",
+      "title": "Frida-Levy-Gesamtschule, Varnhorstraße 2, 45127 Essen, Interim Baureifmachung",
+      "description": "Frida-Levy-Gesamtschule, Varnhorstraße 2, 45127 Essen, Interim Baureifmachung Stadt Essen - Immobilienwirtschaft ['DEA13', 'DEU', 'DEA13', 'DEU']",
+      "original_title": "Frida-Levy-Gesamtschule, Varnhorstraße 2, 45127 Essen, Interim Baureifmachung",
+      "original_description": "Frida-Levy-Gesamtschule, Varnhorstraße 2, 45127 Essen, Interim Baureifmachung Stadt Essen - Immobilienwirtschaft ['DEA13', 'DEU', 'DEA13', 'DEU']",
+      "cpv": [
+        "45112400",
+        "45200000",
+        "45112400",
         "45200000"
       ],
       "project_type_predicted": "school",
@@ -165,41 +451,33 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Drensteinfurt",
-      "published": "2026-10-20+02:00",
-      "city": "Drensteinfurt",
+      "authority": "Stadt Essen - Immobilienwirtschaft",
+      "published": "2026-12-14+01:00",
+      "city": "Essen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/725435-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/866378-2026",
       "phase": "award"
     },
     {
-      "audit_id": 6,
-      "notice_id": "763241-2026",
-      "title": "Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr)- Schadstoffsanierung",
-      "description": "Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr)- Schadstoffsanierung Stadt Wetter (Ruhr) ['DEA56', 'DEU', 'DEA56', 'DEU']",
-      "original_title": "Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr)- Schadstoffsanierung",
-      "original_description": "Sanierung Geschwister-Scholl-Gymnasium Stadt Wetter (Ruhr)- Schadstoffsanierung Stadt Wetter (Ruhr) ['DEA56', 'DEU', 'DEA56', 'DEU']",
+      "audit_id": 11,
+      "notice_id": "754870-2026",
+      "title": "Rückbau Sporthalle BA II VE 084-R1",
+      "description": "Rückbau Sporthalle BA II VE 084-R1 Stadt Fürth ['DE253', 'DEU', 'DE253', 'DEU']",
+      "original_title": "Rückbau Sporthalle BA II VE 084-R1",
+      "original_description": "Rückbau Sporthalle BA II VE 084-R1 Stadt Fürth ['DE253', 'DEU', 'DE253', 'DEU']",
       "cpv": [
-        "45453100",
-        "45453000",
         "45000000",
-        "45262660",
         "45111000",
-        "45111100",
-        "45453100",
-        "45453000",
+        "90740000",
         "45000000",
-        "45262660",
         "45111000",
-        "45111100"
+        "90740000"
       ],
-      "project_type_predicted": "school",
+      "project_type_predicted": "sports_leisure",
       "trades_predicted": [
-        "finishing",
-        "structural",
         "demolition"
       ],
-      "confidence": 0.75,
+      "confidence": 0.85,
       "quality_status": "CONFIDENT",
       "evidence": {
         "project_type": true,
@@ -208,34 +486,39 @@
         "textual_evidence": 1,
         "source": true,
         "country": true,
-        "confidence": 0.75,
+        "confidence": 0.85,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Wetter (Ruhr)",
-      "published": "2026-11-03+01:00",
-      "city": "Wetter (Ruhr)",
+      "authority": "Stadt Fürth",
+      "published": "2026-10-30+01:00",
+      "city": "Fürth",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/763241-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/754870-2026",
       "phase": "award"
     },
     {
-      "audit_id": 7,
-      "notice_id": "738718-2026",
-      "title": "Karl-Rehbein-Schule Dep. II, Abbruch Haus des Handwerks und Erweiterungsbau Karl-Rehbein-Schule - Metallbau & Schlosser",
-      "description": "Karl-Rehbein-Schule Dep. II, Abbruch Haus des Handwerks und Erweiterungsbau Karl-Rehbein-Schule - Metallbau & Schlosser Hanau Immobilien- und Baumanagement, Eigenbetrieb der Stadt Hanau ['DE719', 'DEU', 'DE719', 'DEU']",
-      "original_title": "Karl-Rehbein-Schule Dep. II, Abbruch Haus des Handwerks und Erweiterungsbau Karl-Rehbein-Schule - Metallbau & Schlosser",
-      "original_description": "Karl-Rehbein-Schule Dep. II, Abbruch Haus des Handwerks und Erweiterungsbau Karl-Rehbein-Schule - Metallbau & Schlosser Hanau Immobilien- und Baumanagement, Eigenbetrieb der Stadt Hanau ['DE719', 'DEU', 'DE719', 'DEU']",
+      "audit_id": 12,
+      "notice_id": "871136-2026",
+      "title": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade)",
+      "description": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade) Grundschulverband Huglfing ['DE21N', 'DEU', 'DE21N', 'DEU']",
+      "original_title": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade)",
+      "original_description": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade) Grundschulverband Huglfing ['DE21N', 'DEU', 'DE21N', 'DEU']",
       "cpv": [
-        "45262670",
-        "03111400",
-        "45262670"
+        "45422000",
+        "45443000",
+        "45261300",
+        "45422000",
+        "45443000",
+        "45261300"
       ],
       "project_type_predicted": "school",
       "trades_predicted": [
-        "demolition",
-        "structural"
+        "roof",
+        "facade",
+        "windows_doors",
+        "painting"
       ],
-      "confidence": 0.75,
+      "confidence": 0.85,
       "quality_status": "CONFIDENT",
       "evidence": {
         "project_type": true,
@@ -244,28 +527,66 @@
         "textual_evidence": 1,
         "source": true,
         "country": true,
-        "confidence": 0.75,
+        "confidence": 0.85,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Hanau Immobilien- und Baumanagement, Eigenbetrieb der Stadt Hanau",
-      "published": "2026-10-26+01:00",
-      "city": "Hanau",
+      "authority": "Grundschulverband Huglfing",
+      "published": "2026-12-16+01:00",
+      "city": "Huglfing",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/738718-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871136-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 8,
-      "notice_id": "853003-2026",
-      "title": "B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße",
-      "description": "B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße Thüringer Landesamt für Bau und Verkehr, Referat 43 - Region Nord ['DEG07', 'DEU', 'DEG07', 'DEU']",
-      "original_title": "B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße",
-      "original_description": "B 243n Ortsumfahrung Günzerode; Neubau Bundesstraße Thüringer Landesamt für Bau und Verkehr, Referat 43 - Region Nord ['DEG07', 'DEU', 'DEG07', 'DEU']",
+      "audit_id": 13,
+      "notice_id": "834729-2026",
+      "title": "Neue Jahnschule Dachabdichtung",
+      "description": "Neue Jahnschule Dachabdichtung Stadt Bergkamen, Zentrale Vergabestelle ['DEA5C', 'DEU', 'DEA5C', 'DEU']",
+      "original_title": "Neue Jahnschule Dachabdichtung",
+      "original_description": "Neue Jahnschule Dachabdichtung Stadt Bergkamen, Zentrale Vergabestelle ['DEA5C', 'DEU', 'DEA5C', 'DEU']",
       "cpv": [
-        "45233100",
-        "45233100"
+        "45261410",
+        "45261410"
       ],
-      "project_type_predicted": "road",
+      "project_type_predicted": "school",
+      "trades_predicted": [
+        "roof"
+      ],
+      "confidence": 0.85,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.85,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Stadt Bergkamen, Zentrale Vergabestelle",
+      "published": "2026-12-01+01:00",
+      "city": "Bergkamen",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/834729-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 14,
+      "notice_id": "750246-2026",
+      "title": "Brücke",
+      "description": "Brücke Die Autobahn GmbH des Bundes - NL Westfalen ['DE94E', 'DEU', 'DE94E', 'DEU']",
+      "original_title": "VE 1: Brücke",
+      "original_description": "VE 1: Brücke Die Autobahn GmbH des Bundes - NL Westfalen ['DE94E', 'DEU', 'DE94E', 'DEU']",
+      "cpv": [
+        "45221111",
+        "45000000",
+        "45233124",
+        "45221111",
+        "45000000",
+        "45233124"
+      ],
+      "project_type_predicted": "bridge",
       "trades_predicted": [
         "roadworks"
       ],
@@ -281,35 +602,28 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Thüringer Landesamt für Bau und Verkehr, Referat 43 - Region Nord",
-      "published": "2026-12-08+01:00",
-      "city": "",
+      "authority": "Die Autobahn GmbH des Bundes - NL Westfalen",
+      "published": "2026-10-29+01:00",
+      "city": "Melle",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/853003-2026",
-      "phase": "prior_information"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/750246-2026",
+      "phase": "award"
     },
     {
-      "audit_id": 9,
-      "notice_id": "813902-2026",
-      "title": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof",
-      "description": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
-      "original_title": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof",
-      "original_description": "Eichsfeld Gymnasium Duderstadt, Neubau Erweiterungsbau - Außenanlagen Schulhof und Wirtschaftshof Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
+      "audit_id": 15,
+      "notice_id": "858666-2026",
+      "title": "BAU - VOB - LV42 Schlosserarbeiten II - Schule HUM",
+      "description": "BAU - VOB - LV42 Schlosserarbeiten II - Schule HUM BBS Bau- und Betriebsservice GmbH ['DE126', 'DEU', 'DE126', 'DE126', 'DEU', 'DEU']",
+      "original_title": "BAU - VOB - LV42 Schlosserarbeiten II - Schule HUM",
+      "original_description": "BAU - VOB - LV42 Schlosserarbeiten II - Schule HUM BBS Bau- und Betriebsservice GmbH ['DE126', 'DEU', 'DE126', 'DE126', 'DEU', 'DEU']",
       "cpv": [
-        "45112700",
-        "45221250",
-        "45233222",
         "45262670",
-        "45112700",
-        "45221250",
-        "45233222",
-        "45262670"
+        "45262680",
+        "45262670",
+        "45262680"
       ],
       "project_type_predicted": "school",
       "trades_predicted": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
         "structural"
       ],
       "confidence": 0.75,
@@ -324,155 +638,29 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Landkreis Göttingen",
-      "published": "2026-11-23+01:00",
-      "city": "Duderstadt",
+      "authority": "BBS Bau- und Betriebsservice GmbH",
+      "published": "2026-12-10+01:00",
+      "city": "Mannheim",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/813902-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858666-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 10,
-      "notice_id": "779862-2026",
-      "title": "Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten",
-      "description": "Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten Stadt Lüdinghausen ['DEA35', 'DEU', 'DEA35', 'DEU']",
-      "original_title": "Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten",
-      "original_description": "Erweiterung OGS Mensa Ostwallschule in Lüdinghausen - Rohbauarbeiten Stadt Lüdinghausen ['DEA35', 'DEU', 'DEA35', 'DEU']",
+      "audit_id": 16,
+      "notice_id": "872511-2026",
+      "title": "Gesamtschule Nord+, Stark- und Schwachstrom",
+      "description": "Gesamtschule Nord+, Stark- und Schwachstrom Stadt Kassel Immobilien GmbH & Co. KG ['DE731', 'DEU', 'DE731', 'DEU']",
+      "original_title": "Gesamtschule Nord+, Stark- und Schwachstrom",
+      "original_description": "Gesamtschule Nord+, Stark- und Schwachstrom Stadt Kassel Immobilien GmbH & Co. KG ['DE731', 'DEU', 'DE731', 'DEU']",
       "cpv": [
-        "45000000",
-        "45214210",
-        "45223220",
-        "45112000",
-        "45231300",
-        "45262500",
-        "45261420",
-        "45262521",
-        "45262310",
-        "45262100",
-        "45000000"
-      ],
-      "project_type_predicted": "school",
-      "trades_predicted": [
-        "structural",
-        "earthworks",
-        "roof"
-      ],
-      "confidence": 0.85,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.85,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Stadt Lüdinghausen",
-      "published": "2026-11-10+01:00",
-      "city": "Lüdinghausen",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/779862-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 11,
-      "notice_id": "747593-2026",
-      "title": "Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen - VE309 - Trockenbauarbeiten",
-      "description": "Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen - VE309 - Trockenbauarbeiten Landratsamt München - Zentrale Vergabestelle und Einkauf ['DE212', 'DEU', 'DE212', 'DEU']",
-      "original_title": "Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen - VE309 - Trockenbauarbeiten",
-      "original_description": "Erweiterung der Berufsschule München Land mit Neubau einer Sporthalle und Wohnungen - VE309 - Trockenbauarbeiten Landratsamt München - Zentrale Vergabestelle und Einkauf ['DE212', 'DEU', 'DE212', 'DEU']",
-      "cpv": [
-        "45324000",
-        "45421146",
-        "44112310",
-        "45324000",
-        "45421146",
-        "44112310"
-      ],
-      "project_type_predicted": "school",
-      "trades_predicted": [
-        "drywall",
-        "insulation",
-        "windows_doors"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Landratsamt München - Zentrale Vergabestelle und Einkauf",
-      "published": "2026-10-28+01:00",
-      "city": "München",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/747593-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 12,
-      "notice_id": "867290-2026",
-      "title": "Erw. Gymnasium G9 - Verl; Elektroinstallation Stark- und Schwachstrom",
-      "description": "Erw. Gymnasium G9 - Verl; Elektroinstallation Stark- und Schwachstrom Zentrale Vergabestelle der Städte Rietberg, Verl und der Gemeinde Langenberg ['DEA42', 'DEU', 'DEA42', 'DEA42', 'DEU', 'DEU']",
-      "original_title": "Erw. Gymnasium G9 - Verl; Elektroinstallation Stark- und Schwachstrom",
-      "original_description": "Erw. Gymnasium G9 - Verl; Elektroinstallation Stark- und Schwachstrom Zentrale Vergabestelle der Städte Rietberg, Verl und der Gemeinde Langenberg ['DEA42', 'DEU', 'DEA42', 'DEA42', 'DEU', 'DEU']",
-      "cpv": [
-        "45311200",
-        "45311200",
-        "45311200"
-      ],
-      "project_type_predicted": "school",
-      "trades_predicted": [
-        "electrical"
-      ],
-      "confidence": 0.85,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.85,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Zentrale Vergabestelle der Städte Rietberg, Verl und der Gemeinde Langenberg",
-      "published": "2026-12-14+01:00",
-      "city": "",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/867290-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 13,
-      "notice_id": "857017-2026",
-      "title": "Gewerk 9 - Photovoltaik",
-      "description": "Gewerk 9 - Photovoltaik Emschergenossenschaft ['DEA1F', 'DEU', 'DEA1F', 'DEU']",
-      "original_title": "Gewerk 9 - Photovoltaik",
-      "original_description": "Gewerk 9 - Photovoltaik Emschergenossenschaft ['DEA1F', 'DEU', 'DEA1F', 'DEU']",
-      "cpv": [
-        "45261215",
-        "45315300",
         "45311000",
-        "45261215",
-        "45315300",
         "45311000"
       ],
-      "project_type_predicted": "energy",
+      "project_type_predicted": "school",
       "trades_predicted": [
-        "solar_energy",
-        "roof",
         "electrical"
       ],
-      "confidence": 0.75,
+      "confidence": 0.85,
       "quality_status": "CONFIDENT",
       "evidence": {
         "project_type": true,
@@ -481,67 +669,28 @@
         "textual_evidence": 1,
         "source": true,
         "country": true,
-        "confidence": 0.75,
+        "confidence": 0.85,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Emschergenossenschaft",
-      "published": "2026-12-09+01:00",
-      "city": "Dinslaken",
+      "authority": "Stadt Kassel Immobilien GmbH & Co. KG",
+      "published": "2026-12-16+01:00",
+      "city": "",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/857017-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/872511-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 14,
-      "notice_id": "782940-2026",
-      "title": "Neubau Kita Spiel und Spaß - Los 50 Außenanlagen",
-      "description": "Neubau Kita Spiel und Spaß - Los 50 Außenanlagen Stadt Lübbenau/Spreewald ['DE40B', 'DEU', 'DE40B', 'DEU']",
-      "original_title": "Neubau Kita Spiel und Spaß - Los 50 Außenanlagen",
-      "original_description": "Neubau Kita Spiel und Spaß - Los 50 Außenanlagen Stadt Lübbenau/Spreewald ['DE40B', 'DEU', 'DE40B', 'DEU']",
+      "audit_id": 17,
+      "notice_id": "826011-2026",
+      "title": "Neubau Rathausergänzungsgebäude und Umbau Bestandsgebäude; Gewerk: Bodenbelagarbeiten Parkett",
+      "description": "Neubau Rathausergänzungsgebäude und Umbau Bestandsgebäude; Gewerk: Bodenbelagarbeiten Parkett Stadt Pfullingen ['DE141', 'DEU', 'DE141', 'DE141', 'DEU', 'DEU']",
+      "original_title": "Neubau Rathausergänzungsgebäude und Umbau Bestandsgebäude; Gewerk: Bodenbelagarbeiten Parkett",
+      "original_description": "Neubau Rathausergänzungsgebäude und Umbau Bestandsgebäude; Gewerk: Bodenbelagarbeiten Parkett Stadt Pfullingen ['DE141', 'DEU', 'DE141', 'DE141', 'DEU', 'DEU']",
       "cpv": [
-        "45000000",
-        "45112710",
-        "45112720",
-        "45000000",
-        "45112710",
-        "45112720"
+        "45432113",
+        "45432113"
       ],
-      "project_type_predicted": "kindergarten",
-      "trades_predicted": [
-        "landscaping",
-        "earthworks"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Stadt Lübbenau/Spreewald",
-      "published": "2026-11-11+01:00",
-      "city": "Lübbenau/Spreewald",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/782940-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 15,
-      "notice_id": "855017-2026",
-      "title": "Neubau eines Doppelfeuerwehrhauses für die Feuerwehren Pastetten und Reithofen/Harthofen; Bodenbelagsarbeiten",
-      "description": "Neubau eines Doppelfeuerwehrhauses für die Feuerwehren Pastetten und Reithofen/Harthofen; Bodenbelagsarbeiten Gemeinde Pastetten ['DE21A', 'DEU', 'DE21A', 'DEU']",
-      "original_title": "Neubau eines Doppelfeuerwehrhauses für die Feuerwehren Pastetten und Reithofen/Harthofen; Bodenbelagsarbeiten",
-      "original_description": "Neubau eines Doppelfeuerwehrhauses für die Feuerwehren Pastetten und Reithofen/Harthofen; Bodenbelagsarbeiten Gemeinde Pastetten ['DE21A', 'DEU', 'DE21A', 'DEU']",
-      "cpv": [
-        "45432130",
-        "45432130"
-      ],
-      "project_type_predicted": "fire_station",
+      "project_type_predicted": "administration",
       "trades_predicted": [
         "flooring"
       ],
@@ -557,71 +706,29 @@
         "confidence": 0.85,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Gemeinde Pastetten",
-      "published": "2026-12-09+01:00",
-      "city": "Pastetten",
+      "authority": "Stadt Pfullingen",
+      "published": "2026-11-27+01:00",
+      "city": "Pfullingen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/855017-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/826011-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 16,
-      "notice_id": "866665-2026",
-      "title": "Neubau einer Grundschule mit Einfeld-Sporthalle in Leubsdorf",
-      "description": "Neubau einer Grundschule mit Einfeld-Sporthalle in Leubsdorf Verbandsgemeindeverwaltung Linz am Rhein ['DEB18', 'DEU', 'DEB18', 'DEU']",
-      "original_title": "Neubau einer Grundschule mit Einfeld-Sporthalle in Leubsdorf",
-      "original_description": "Neubau einer Grundschule mit Einfeld-Sporthalle in Leubsdorf Verbandsgemeindeverwaltung Linz am Rhein ['DEB18', 'DEU', 'DEB18', 'DEU']",
+      "audit_id": 18,
+      "notice_id": "853770-2026",
+      "title": "Sanierung Turnhalle Franz-Marc-Schule Geretsried 404 - ELT",
+      "description": "Sanierung Turnhalle Franz-Marc-Schule Geretsried 404 - ELT Landratsamt Bad Tölz - Wolfratshausen ['DE216', 'DEU', 'DE216', 'DEU']",
+      "original_title": "Sanierung Turnhalle Franz-Marc-Schule Geretsried 404 - ELT",
+      "original_description": "Sanierung Turnhalle Franz-Marc-Schule Geretsried 404 - ELT Landratsamt Bad Tölz - Wolfratshausen ['DE216', 'DEU', 'DE216', 'DEU']",
       "cpv": [
-        "45422000",
-        "45422000"
+        "45311000",
+        "45212222",
+        "45311000",
+        "45212222"
       ],
       "project_type_predicted": "school",
       "trades_predicted": [
-        "windows_doors"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Verbandsgemeindeverwaltung Linz am Rhein",
-      "published": "2026-12-14+01:00",
-      "city": "",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/866665-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 17,
-      "notice_id": "798027-2026",
-      "title": "Sanierung und Umbau des Hauptgebäudes A sowie Neubau einer Turnhalleneinheit mit sechs Klassenräumen - P4-41 Prallwände / Abhangdecken",
-      "description": "Sanierung und Umbau des Hauptgebäudes A sowie Neubau einer Turnhalleneinheit mit sechs Klassenräumen - P4-41 Prallwände / Abhangdecken Landratsamt Bad Tölz - Wolfratshausen ['DE216', 'DEU', 'DE216', 'DEU']",
-      "original_title": "Sanierung und Umbau des Hauptgebäudes A sowie Neubau einer Turnhalleneinheit mit sechs Klassenräumen - P4-41 Prallwände / Abhangdecken",
-      "original_description": "Sanierung und Umbau des Hauptgebäudes A sowie Neubau einer Turnhalleneinheit mit sechs Klassenräumen - P4-41 Prallwände / Abhangdecken Landratsamt Bad Tölz - Wolfratshausen ['DE216', 'DEU', 'DE216', 'DEU']",
-      "cpv": [
-        "45432210",
-        "45212225",
-        "45422100",
-        "45212222",
-        "45214220",
-        "45432210",
-        "45212225",
-        "45422100",
-        "45212222",
-        "45214220"
-      ],
-      "project_type_predicted": "sports_leisure",
-      "trades_predicted": [
-        "drywall",
-        "flooring",
-        "windows_doors"
+        "electrical"
       ],
       "confidence": 0.75,
       "quality_status": "CONFIDENT",
@@ -636,61 +743,26 @@
         "policy_version": "2026-10-05-evidence-v1"
       },
       "authority": "Landratsamt Bad Tölz - Wolfratshausen",
-      "published": "2026-11-17+01:00",
-      "city": "Wolfratshausen",
+      "published": "2026-12-08+01:00",
+      "city": "Geretsried",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/798027-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 18,
-      "notice_id": "749484-2026",
-      "title": "Neubau Sporthalle - Karl-Gärtner-Schule, Wiesbaden",
-      "description": "Neubau Sporthalle - Karl-Gärtner-Schule, Wiesbaden SEG Stadtentwicklungsgesellschaft Wiesbaden mbH ['DE714', 'DEU', 'DE714', 'DEU']",
-      "original_title": "Neubau Sporthalle - Karl-Gärtner-Schule, Wiesbaden",
-      "original_description": "Neubau Sporthalle - Karl-Gärtner-Schule, Wiesbaden SEG Stadtentwicklungsgesellschaft Wiesbaden mbH ['DE714', 'DEU', 'DE714', 'DEU']",
-      "cpv": [
-        "45422000",
-        "45422000"
-      ],
-      "project_type_predicted": "school",
-      "trades_predicted": [
-        "windows_doors"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "SEG Stadtentwicklungsgesellschaft Wiesbaden mbH",
-      "published": "2026-10-29+01:00",
-      "city": "Wiesbaden",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/749484-2026",
-      "phase": "tender"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/853770-2026",
+      "phase": "award"
     },
     {
       "audit_id": 19,
-      "notice_id": "738938-2026",
-      "title": "Außenanlagen KITA Gothaer Straße",
-      "description": "Außenanlagen KITA Gothaer Straße Stadt Ratingen, Der Bürgermeister, Rechtsamt, Zentrale Vergabestelle ['DEA1C', 'DEU', 'DEA1C', 'DEU']",
-      "original_title": "Außenanlagen KITA Gothaer Straße",
-      "original_description": "Außenanlagen KITA Gothaer Straße Stadt Ratingen, Der Bürgermeister, Rechtsamt, Zentrale Vergabestelle ['DEA1C', 'DEU', 'DEA1C', 'DEU']",
+      "notice_id": "863734-2026",
+      "title": "VE18 Trockenabu - Grundschule Barendorf",
+      "description": "VE18 Trockenabu - Grundschule Barendorf Samtgemeinde Ostheide ['DE935', 'DEU', 'DE935', 'DEU']",
+      "original_title": "VE18 Trockenabu - Grundschule Barendorf",
+      "original_description": "VE18 Trockenabu - Grundschule Barendorf Samtgemeinde Ostheide ['DE935', 'DEU', 'DE935', 'DEU']",
       "cpv": [
-        "45112720",
-        "45112720"
+        "45324000",
+        "45324000"
       ],
-      "project_type_predicted": "kindergarten",
+      "project_type_predicted": "school",
       "trades_predicted": [
-        "landscaping",
-        "earthworks"
+        "insulation"
       ],
       "confidence": 0.75,
       "quality_status": "CONFIDENT",
@@ -704,25 +776,127 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Ratingen, Der Bürgermeister, Rechtsamt, Zentrale Vergabestelle",
-      "published": "2026-10-26+01:00",
-      "city": "Ratingen",
+      "authority": "Samtgemeinde Ostheide",
+      "published": "2026-12-11+01:00",
+      "city": "Barendorf",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/738938-2026",
-      "phase": "tender"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/863734-2026",
+      "phase": "award"
     },
     {
       "audit_id": 20,
-      "notice_id": "774635-2026",
-      "title": "Sanierung Dreifeldsporthalle Kreisgymnasium St. Ursula in Haselünne: Fassadenarbeiten",
-      "description": "Sanierung Dreifeldsporthalle Kreisgymnasium St. Ursula in Haselünne: Fassadenarbeiten Landkreis Emsland ['DE949', 'DEU', 'DE949', 'DEU']",
-      "original_title": "Sanierung Dreifeldsporthalle Kreisgymnasium St. Ursula in Haselünne: Fassadenarbeiten",
-      "original_description": "Sanierung Dreifeldsporthalle Kreisgymnasium St. Ursula in Haselünne: Fassadenarbeiten Landkreis Emsland ['DE949', 'DEU', 'DE949', 'DEU']",
+      "notice_id": "823831-2026",
+      "title": "Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Baulogistik",
+      "description": "Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Baulogistik DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11) ['DE300', 'DEU', 'DE300', 'DEU']",
+      "original_title": "Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Baulogistik",
+      "original_description": "Bahnhof Berlin Zool. Garten - Brandschutztechnische Ertüchtigung (BA 5) Baulogistik DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11) ['DE300', 'DEU', 'DE300', 'DEU']",
+      "cpv": [
+        "45210000",
+        "45210000"
+      ],
+      "project_type_predicted": "rail",
+      "trades_predicted": [
+        "fire_protection"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
+      "published": "2026-11-26+01:00",
+      "city": "Berlin",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/823831-2026",
+      "phase": "award"
+    },
+    {
+      "audit_id": 21,
+      "notice_id": "861130-2026",
+      "title": "A 62-26 Talbrücke km 23,620 Langenbrand Gleisbau",
+      "description": "A 62-26 Talbrücke km 23,620 Langenbrand Gleisbau Albtal-Verkehrs-Gesellschaft mbH ['DE124', 'DEU', 'DE124', 'DEU']",
+      "original_title": "A 62-26 Talbrücke km 23,620 Langenbrand Gleisbau",
+      "original_description": "A 62-26 Talbrücke km 23,620 Langenbrand Gleisbau Albtal-Verkehrs-Gesellschaft mbH ['DE124', 'DEU', 'DE124', 'DEU']",
+      "cpv": [
+        "45234116",
+        "45234116"
+      ],
+      "project_type_predicted": "bridge",
+      "trades_predicted": [
+        "railworks"
+      ],
+      "confidence": 0.85,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.85,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Albtal-Verkehrs-Gesellschaft mbH",
+      "published": "2026-12-11+01:00",
+      "city": "Langenbrand",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/861130-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 22,
+      "notice_id": "761247-2026",
+      "title": "Los 25.1 - Druckrohrleitungen in Außenanlagen",
+      "description": "Los 25.1 - Druckrohrleitungen in Außenanlagen Thüringer Landesamt für Bau und Verkehr ['DEG0J', 'DEU', 'DEG0J', 'DEU']",
+      "original_title": "Los 25.1 - Druckrohrleitungen in Außenanlagen",
+      "original_description": "Los 25.1 - Druckrohrleitungen in Außenanlagen Thüringer Landesamt für Bau und Verkehr ['DEG0J', 'DEU', 'DEG0J', 'DEU']",
+      "cpv": [
+        "45214500",
+        "45214500",
+        "45231100"
+      ],
+      "project_type_predicted": "public_space",
+      "trades_predicted": [
+        "landscaping",
+        "plumbing"
+      ],
+      "confidence": 0.75,
+      "quality_status": "CONFIDENT",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.75,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Thüringer Landesamt für Bau und Verkehr",
+      "published": "2026-11-03+01:00",
+      "city": "Crossen an der Elster",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/761247-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 23,
+      "notice_id": "822298-2026",
+      "title": "Vorgehängte hinterlüftete Fassade, Grundschule Am Castrum, Gehrden",
+      "description": "Vorgehängte hinterlüftete Fassade, Grundschule Am Castrum, Gehrden Stadt Gehrden ['DE929', 'DEU', 'DE929', 'DEU']",
+      "original_title": "Vorgehängte hinterlüftete Fassade, Grundschule Am Castrum, Gehrden",
+      "original_description": "Vorgehängte hinterlüftete Fassade, Grundschule Am Castrum, Gehrden Stadt Gehrden ['DE929', 'DEU', 'DE929', 'DEU']",
       "cpv": [
         "45443000",
-        "45440000",
-        "45443000",
-        "45440000"
+        "45443000"
       ],
       "project_type_predicted": "school",
       "trades_predicted": [
@@ -741,60 +915,25 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Landkreis Emsland",
-      "published": "2026-11-06+01:00",
-      "city": "Haselünne",
+      "authority": "Stadt Gehrden",
+      "published": "2026-11-26+01:00",
+      "city": "Gehrden",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/774635-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/822298-2026",
       "phase": "award"
     },
     {
-      "audit_id": 21,
-      "notice_id": "808436-2026",
-      "title": "Samtgemeinde Lüchow (Wendland) - Neubau Grundschule in Wustrow_Los 22 Pflanzarbeiten",
-      "description": "Samtgemeinde Lüchow (Wendland) - Neubau Grundschule in Wustrow_Los 22 Pflanzarbeiten Samtgemeinde Lüchow (Wendland) ['DE934', 'DEU', 'DE934', 'DEU']",
-      "original_title": "Samtgemeinde Lüchow (Wendland) - Neubau Grundschule in Wustrow_Los 22 Pflanzarbeiten",
-      "original_description": "Samtgemeinde Lüchow (Wendland) - Neubau Grundschule in Wustrow_Los 22 Pflanzarbeiten Samtgemeinde Lüchow (Wendland) ['DE934', 'DEU', 'DE934', 'DEU']",
+      "audit_id": 24,
+      "notice_id": "847075-2026",
+      "title": "1 Aufzugsanlage für Bürogebäude in Saarbrücken",
+      "description": "1 Aufzugsanlage für Bürogebäude in Saarbrücken DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11) ['DEC01', 'DEU', 'DEC01', 'DEU']",
+      "original_title": "1 Aufzugsanlage für Bürogebäude in Saarbrücken",
+      "original_description": "1 Aufzugsanlage für Bürogebäude in Saarbrücken DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11) ['DEC01', 'DEU', 'DEC01', 'DEU']",
       "cpv": [
-        "45112710",
-        "45112710"
-      ],
-      "project_type_predicted": "school",
-      "trades_predicted": [
-        "earthworks"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Samtgemeinde Lüchow (Wendland)",
-      "published": "2026-11-20+01:00",
-      "city": "Wustrow (Wendland)",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/808436-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 22,
-      "notice_id": "741132-2026",
-      "title": "Klinik Dr. Hancken GmbH, Stade, Neubau der bildgebenden Diagnostik und Pflege: Aufzugsanlagen",
-      "description": "Klinik Dr. Hancken GmbH, Stade, Neubau der bildgebenden Diagnostik und Pflege: Aufzugsanlagen Klinik Dr. Hancken GmbH ['DE939', 'DEU', 'DE939', 'DE939', 'DEU', 'DEU']",
-      "original_title": "Klinik Dr. Hancken GmbH, Stade, Neubau der bildgebenden Diagnostik und Pflege: Aufzugsanlagen",
-      "original_description": "Klinik Dr. Hancken GmbH, Stade, Neubau der bildgebenden Diagnostik und Pflege: Aufzugsanlagen Klinik Dr. Hancken GmbH ['DE939', 'DEU', 'DE939', 'DE939', 'DEU', 'DEU']",
-      "cpv": [
-        "45215130",
         "45313100",
         "45313100"
       ],
-      "project_type_predicted": "hospital",
+      "project_type_predicted": "bridge",
       "trades_predicted": [
         "elevator",
         "electrical"
@@ -811,97 +950,27 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Klinik Dr. Hancken GmbH",
-      "published": "2026-10-26+01:00",
-      "city": "Stade",
+      "authority": "DB InfraGO AG – Geschäftsbereich Personenbahnhöfe (Bukr 11)",
+      "published": "2026-12-07+01:00",
+      "city": "Saarbrücken",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/741132-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/847075-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 23,
-      "notice_id": "814107-2026",
-      "title": "Neubau Infrastruktur (Verkehrsanlagen, Elektro, Nahwärme) DIN 18299 u.a.",
-      "description": "Neubau Infrastruktur (Verkehrsanlagen, Elektro, Nahwärme) DIN 18299 u.a. Staatliches Hochbauamt Heidelberg ['DE125', 'DEU', 'DE125', 'DE126', 'DEU', 'DEU']",
-      "original_title": "Neubau Infrastruktur (Verkehrsanlagen, Elektro, Nahwärme) DIN 18299 u.a.",
-      "original_description": "Neubau Infrastruktur (Verkehrsanlagen, Elektro, Nahwärme) DIN 18299 u.a. Staatliches Hochbauamt Heidelberg ['DE125', 'DEU', 'DE125', 'DE126', 'DEU', 'DEU']",
-      "cpv": [
-        "45230000",
-        "45216200",
-        "45230000",
-        "45216200"
-      ],
-      "project_type_predicted": "road",
-      "trades_predicted": [
-        "electrical"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Staatliches Hochbauamt Heidelberg",
-      "published": "2026-11-23+01:00",
-      "city": "Mannheim",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/814107-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 24,
-      "notice_id": "861428-2026",
-      "title": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 408 Gebäudeautomation",
-      "description": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 408 Gebäudeautomation Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock ['DE803', 'DEU', 'DE803', 'DEU']",
-      "original_title": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 408 Gebäudeautomation",
-      "original_description": "Neubau Hortgebäude, St.-Jantzen-Ring 3-6, 18106 Rostock - Los 408 Gebäudeautomation Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock ['DE803', 'DEU', 'DE803', 'DEU']",
-      "cpv": [
-        "45315700",
-        "45315700"
-      ],
-      "project_type_predicted": "kindergarten",
-      "trades_predicted": [
-        "electrical"
-      ],
-      "confidence": 0.75,
-      "quality_status": "CONFIDENT",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.75,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Eigenbetrieb Kommunale Objektbewirtschaftung und -entwicklung der Hanse- und Universitätsstadt Rostock",
-      "published": "2026-12-11+01:00",
-      "city": "Rostock",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/861428-2026",
-      "phase": "award"
-    },
-    {
       "audit_id": 25,
-      "notice_id": "759232-2026",
-      "title": "Neubau Feuerwehrhaus Möglingen - HLT_4101 Sanitär",
-      "description": "Neubau Feuerwehrhaus Möglingen - HLT_4101 Sanitär Gemeindeverwaltung Möglingen ['DE115', 'DEU', 'DE115', 'DEU']",
-      "original_title": "Neubau Feuerwehrhaus Möglingen - HLT_4101 Sanitär",
-      "original_description": "Neubau Feuerwehrhaus Möglingen - HLT_4101 Sanitär Gemeindeverwaltung Möglingen ['DE115', 'DEU', 'DE115', 'DEU']",
+      "notice_id": "784985-2026",
+      "title": "Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Alter Steinbacher Weg 28, 35394 Gießen - 2. BA",
+      "description": "Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Alter Steinbacher Weg 28, 35394 Gießen - 2. BA Magistrat der Universitätsstadt Gießen - Hochbauamt - ['DE721', 'DEU', 'DE721', 'DEU']",
+      "original_title": "Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Alter Steinbacher Weg 28, 35394 Gießen - 2. BA",
+      "original_description": "Neustrukturierung, Sanierung und Erweiterung der Gesamtschule Gießen Ost, Alter Steinbacher Weg 28, 35394 Gießen - 2. BA Magistrat der Universitätsstadt Gießen - Hochbauamt - ['DE721', 'DEU', 'DE721', 'DEU']",
       "cpv": [
-        "45216121",
-        "45216121"
+        "45311200",
+        "45311200"
       ],
-      "project_type_predicted": "fire_station",
+      "project_type_predicted": "school",
       "trades_predicted": [
-        "plumbing"
+        "electrical"
       ],
       "confidence": 0.75,
       "quality_status": "CONFIDENT",
@@ -915,95 +984,25 @@
         "confidence": 0.75,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Gemeindeverwaltung Möglingen",
-      "published": "2026-11-02+01:00",
-      "city": "Möglingen",
+      "authority": "Magistrat der Universitätsstadt Gießen - Hochbauamt -",
+      "published": "2026-11-11+01:00",
+      "city": "Gießen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/759232-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/784985-2026",
       "phase": "tender"
     },
     {
       "audit_id": 26,
-      "notice_id": "814147-2026",
-      "title": "17595 4871 FR, Justizzentrum, Holzmarkt, 2. BA Sanierung 4440 Elektro-, Sicherheits- und Informationstechnische Anlagen (Gebäudeteil C)",
-      "description": "17595 4871 FR, Justizzentrum, Holzmarkt, 2. BA Sanierung 4440 Elektro-, Sicherheits- und Informationstechnische Anlagen (Gebäudeteil C) Vermögen und Bau Baden-Württemberg, Amt Freiburg ['DE131', 'DEU', 'DE131', 'DEU']",
-      "original_title": "17595 4871 FR, Justizzentrum, Holzmarkt, 2. BA Sanierung 4440 Elektro-, Sicherheits- und Informationstechnische Anlagen (Gebäudeteil C)",
-      "original_description": "17595 4871 FR, Justizzentrum, Holzmarkt, 2. BA Sanierung 4440 Elektro-, Sicherheits- und Informationstechnische Anlagen (Gebäudeteil C) Vermögen und Bau Baden-Württemberg, Amt Freiburg ['DE131', 'DEU', 'DE131', 'DEU']",
-      "cpv": [
-        "45300000",
-        "45300000"
-      ],
-      "project_type_predicted": "",
-      "trades_predicted": [
-        "electrical"
-      ],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": false,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Vermögen und Bau Baden-Württemberg, Amt Freiburg",
-      "published": "2026-11-23+01:00",
-      "city": "Freiburg",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/814147-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 27,
-      "notice_id": "809166-2026",
-      "title": "Bürgercampus Stadt Ahlen, Sanierung der Stadtbücherei, Rohbauarbeiten",
-      "description": "Bürgercampus Stadt Ahlen, Sanierung der Stadtbücherei, Rohbauarbeiten Stadt Ahlen, Der Bürgermeister ['DEA38', 'DEU', 'DEA38', 'DEU']",
-      "original_title": "Bürgercampus Stadt Ahlen, Sanierung der Stadtbücherei, Rohbauarbeiten",
-      "original_description": "Bürgercampus Stadt Ahlen, Sanierung der Stadtbücherei, Rohbauarbeiten Stadt Ahlen, Der Bürgermeister ['DEA38', 'DEU', 'DEA38', 'DEU']",
+      "notice_id": "792773-2026",
+      "title": "Baumeister",
+      "description": "Baumeister LA-Regio Kliniken gKU AdöR des Landkreises und der Stadt Landshut Standort Klinik Landshut-Achdorf ['DE227', 'DEU', 'DE227', 'DEU']",
+      "original_title": "Baumeister",
+      "original_description": "Baumeister LA-Regio Kliniken gKU AdöR des Landkreises und der Stadt Landshut Standort Klinik Landshut-Achdorf ['DE227', 'DEU', 'DE227', 'DEU']",
       "cpv": [
         "45223220",
         "45223220"
       ],
       "project_type_predicted": "civil_engineering",
-      "trades_predicted": [
-        "structural"
-      ],
-      "confidence": 0.55,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.55,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Stadt Ahlen, Der Bürgermeister",
-      "published": "2026-11-20+01:00",
-      "city": "Ahlen",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/809166-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 28,
-      "notice_id": "770259-2026",
-      "title": "Rahmenvertrag für die Wartung, Kontrolle, Inspektion, Reparatur von Pumpwerken Stadt Seelze",
-      "description": "Rahmenvertrag für die Wartung, Kontrolle, Inspektion, Reparatur von Pumpwerken Stadt Seelze Stadt Seelze - 21.1 Innere Verwaltung - Zentrale Vergabestelle ['DE929', 'DEU', 'DE929', 'DEU']",
-      "original_title": "Rahmenvertrag für die Wartung, Kontrolle, Inspektion, Reparatur von Pumpwerken Stadt Seelze",
-      "original_description": "Rahmenvertrag für die Wartung, Kontrolle, Inspektion, Reparatur von Pumpwerken Stadt Seelze Stadt Seelze - 21.1 Innere Verwaltung - Zentrale Vergabestelle ['DE929', 'DEU', 'DE929', 'DEU']",
-      "cpv": [
-        "50511100",
-        "45232431",
-        "50511100",
-        "45232431"
-      ],
-      "project_type_predicted": "water_wastewater",
       "trades_predicted": [],
       "confidence": 0.35,
       "quality_status": "REVIEW",
@@ -1017,128 +1016,20 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Seelze - 21.1 Innere Verwaltung - Zentrale Vergabestelle",
-      "published": "2026-11-05+01:00",
-      "city": "30926 Seelze",
+      "authority": "LA-Regio Kliniken gKU AdöR des Landkreises und der Stadt Landshut Standort Klinik Landshut-Achdorf",
+      "published": "2026-11-13+01:00",
+      "city": "Landshut",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/770259-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/792773-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 29,
-      "notice_id": "794388-2026",
-      "title": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 23: Aufzuganlagen",
-      "description": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 23: Aufzuganlagen Jenaer Bäder und Freizeit GmbH ['DEG03', 'DEU', 'DEG03', 'DEU']",
-      "original_title": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 23: Aufzuganlagen",
-      "original_description": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 23: Aufzuganlagen Jenaer Bäder und Freizeit GmbH ['DEG03', 'DEU', 'DEG03', 'DEU']",
-      "cpv": [
-        "45212212",
-        "45313100",
-        "42416130",
-        "42419510",
-        "50750000"
-      ],
-      "project_type_predicted": "public_building",
-      "trades_predicted": [
-        "elevator",
-        "electrical"
-      ],
-      "confidence": 0.55,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.55,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Jenaer Bäder und Freizeit GmbH",
-      "published": "2026-11-16+01:00",
-      "city": "",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/794388-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 30,
-      "notice_id": "751158-2026",
-      "title": "2025-1004615_Flughafen München_ Generalübernehmerleistungen Atrium Hotel Hilton",
-      "description": "2025-1004615_Flughafen München_ Generalübernehmerleistungen Atrium Hotel Hilton Allresto Flughafen München Hotel und Gaststätten GmbH ['DE21B', 'DEU', 'DE21B', 'DEU']",
-      "original_title": "2025-1004615_Flughafen München_ Generalübernehmerleistungen Atrium Hotel Hilton",
-      "original_description": "2025-1004615_Flughafen München_ Generalübernehmerleistungen Atrium Hotel Hilton Allresto Flughafen München Hotel und Gaststätten GmbH ['DE21B', 'DEU', 'DE21B', 'DEU']",
-      "cpv": [
-        "45210000",
-        "71240000",
-        "71320000",
-        "45210000",
-        "71240000",
-        "71320000"
-      ],
-      "project_type_predicted": "industrial",
-      "trades_predicted": [],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": true,
-        "trade": false,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Allresto Flughafen München Hotel und Gaststätten GmbH",
-      "published": "2026-10-29+01:00",
-      "city": "München",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/751158-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 31,
-      "notice_id": "814840-2026",
-      "title": "Amt Ruhland / Ersatzneubau Mehrzweckhalle Ruhland, Los 04 Rohbau, Holz",
-      "description": "Amt Ruhland / Ersatzneubau Mehrzweckhalle Ruhland, Los 04 Rohbau, Holz Amt Ruhland ['DE40B', 'DEU', 'DE40B', 'DEU']",
-      "original_title": "Amt Ruhland / Ersatzneubau Mehrzweckhalle Ruhland, Los 04 Rohbau, Holz",
-      "original_description": "Amt Ruhland / Ersatzneubau Mehrzweckhalle Ruhland, Los 04 Rohbau, Holz Amt Ruhland ['DE40B', 'DEU', 'DE40B', 'DEU']",
-      "cpv": [
-        "45000000",
-        "45000000"
-      ],
-      "project_type_predicted": "",
-      "trades_predicted": [
-        "structural"
-      ],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": false,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Amt Ruhland",
-      "published": "2026-11-24+01:00",
-      "city": "",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/814840-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 32,
-      "notice_id": "840629-2026",
-      "title": "414 Neubau Straßenmeisterei Grande, Los 21 Materialboxen",
-      "description": "414 Neubau Straßenmeisterei Grande, Los 21 Materialboxen Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein - Standort Rendsburg ['DEF0F', 'DEU', 'DEF0F', 'DEU']",
-      "original_title": "414 Neubau Straßenmeisterei Grande, Los 21 Materialboxen",
-      "original_description": "414 Neubau Straßenmeisterei Grande, Los 21 Materialboxen Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein - Standort Rendsburg ['DEF0F', 'DEU', 'DEF0F', 'DEU']",
+      "audit_id": 27,
+      "notice_id": "835713-2026",
+      "title": "ZI,Verkehrspol.dir,Steinhäuslebühl(N) Metallbauarbeiten (Zimm.Verk.)",
+      "description": "ZI,Verkehrspol.dir,Steinhäuslebühl(N) Metallbauarbeiten (Zimm.Verk.) Vermögen und Bau Baden-Württemberg, Amt Konstanz ['DE138', 'DEU', 'DE138', 'DEU']",
+      "original_title": "ZI,Verkehrspol.dir,Steinhäuslebühl(N) Metallbauarbeiten (Zimm.Verk.)",
+      "original_description": "ZI,Verkehrspol.dir,Steinhäuslebühl(N) Metallbauarbeiten (Zimm.Verk.) Vermögen und Bau Baden-Württemberg, Amt Konstanz ['DE138', 'DEU', 'DE138', 'DEU']",
       "cpv": [
         "45210000",
         "45210000"
@@ -1157,29 +1048,113 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Landesbetrieb Straßenbau und Verkehr Schleswig-Holstein - Standort Rendsburg",
-      "published": "2026-12-03+01:00",
-      "city": "Grande",
+      "authority": "Vermögen und Bau Baden-Württemberg, Amt Konstanz",
+      "published": "2026-12-02+01:00",
+      "city": "Zimmern ob Rottweil",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/840629-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/835713-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 28,
+      "notice_id": "735299-2026",
+      "title": "Schiebetüranlagen - Berufskolleg-Campus Ahaus",
+      "description": "Schiebetüranlagen - Berufskolleg-Campus Ahaus Kreis Borken, Zentrale Vergabestelle ['DEA34', 'DEU', 'DEA34', 'DEU']",
+      "original_title": "Schiebetüranlagen - Berufskolleg-Campus Ahaus",
+      "original_description": "Schiebetüranlagen - Berufskolleg-Campus Ahaus Kreis Borken, Zentrale Vergabestelle ['DEA34', 'DEU', 'DEA34', 'DEU']",
+      "cpv": [
+        "45421131",
+        "45421131",
+        "45262670",
+        "45421131",
+        "45421131",
+        "45262670"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [
+        "windows_doors",
+        "structural"
+      ],
+      "confidence": 0.35,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": false,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.35,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Kreis Borken, Zentrale Vergabestelle",
+      "published": "2026-10-23+02:00",
+      "city": "Ahaus",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/735299-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 29,
+      "notice_id": "760871-2026",
+      "title": "Bildungszentrum West - Holztüren - Bauabschnitt 1",
+      "description": "Bildungszentrum West - Holztüren - Bauabschnitt 1 Stadt Ludwigsburg ['DE115', 'DEU', 'DE115', 'DEU']",
+      "original_title": "Bildungszentrum West - Holztüren - Bauabschnitt 1",
+      "original_description": "Bildungszentrum West - Holztüren - Bauabschnitt 1 Stadt Ludwigsburg ['DE115', 'DEU', 'DE115', 'DEU']",
+      "cpv": [
+        "45421131",
+        "44221200",
+        "44221220",
+        "45421131",
+        "44221200",
+        "44221220"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [
+        "windows_doors"
+      ],
+      "confidence": 0.35,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": false,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.35,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Stadt Ludwigsburg",
+      "published": "2026-11-03+01:00",
+      "city": "Ludwigsburg",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/760871-2026",
       "phase": "award"
     },
     {
-      "audit_id": 33,
-      "notice_id": "845412-2026",
-      "title": "Sportplatzbauarbeiten DIN 18035 und Ballfangzäune DIN 18320",
-      "description": "Sportplatzbauarbeiten DIN 18035 und Ballfangzäune DIN 18320 Stadt Rosenheim ['DE213', 'DEU', 'DE213', 'DEU']",
-      "original_title": "Sportplatzbauarbeiten DIN 18035 und Ballfangzäune DIN 18320",
-      "original_description": "Sportplatzbauarbeiten DIN 18035 und Ballfangzäune DIN 18320 Stadt Rosenheim ['DE213', 'DEU', 'DE213', 'DEU']",
+      "audit_id": 30,
+      "notice_id": "815277-2026",
+      "title": "H8VER VE 04 Schlosserarbeiten",
+      "description": "H8VER VE 04 Schlosserarbeiten Messe Berlin GmbH ['DE300', 'DEU', 'DE300', 'DE300', 'DEU', 'DEU']",
+      "original_title": "H8VER VE 04 Schlosserarbeiten",
+      "original_description": "H8VER VE 04 Schlosserarbeiten Messe Berlin GmbH ['DE300', 'DEU', 'DE300', 'DE300', 'DEU', 'DEU']",
       "cpv": [
-        "45212221",
-        "45342000",
-        "45212221",
-        "45342000"
+        "45210000",
+        "45262670",
+        "45223210",
+        "45262680",
+        "45442200",
+        "45210000",
+        "45262670",
+        "45223210",
+        "45262680",
+        "45442200"
       ],
-      "project_type_predicted": "public_building",
+      "project_type_predicted": "industrial",
       "trades_predicted": [
-        "fencing"
+        "structural",
+        "painting"
       ],
       "confidence": 0.55,
       "quality_status": "REVIEW",
@@ -1193,20 +1168,20 @@
         "confidence": 0.55,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Rosenheim",
-      "published": "2026-12-04+01:00",
-      "city": "Rosenheim",
+      "authority": "Messe Berlin GmbH",
+      "published": "2026-11-24+01:00",
+      "city": "Berlin",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/845412-2026",
-      "phase": "award"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/815277-2026",
+      "phase": "tender"
     },
     {
-      "audit_id": 34,
-      "notice_id": "852461-2026",
-      "title": "Gerüstbauarbeiten",
-      "description": "Gerüstbauarbeiten Stadtverwaltung Schifferstadt ['DEB3I', 'DEU', 'DEB3I', 'DEU']",
-      "original_title": "Gerüstbauarbeiten",
-      "original_description": "Gerüstbauarbeiten Stadtverwaltung Schifferstadt ['DEB3I', 'DEU', 'DEB3I', 'DEU']",
+      "audit_id": 31,
+      "notice_id": "779700-2026",
+      "title": "Erweiterung Stadtbad Plauen",
+      "description": "Erweiterung Stadtbad Plauen Stadt Plauen, Vergabestelle ['DED44', 'DEU', 'DED44', 'DEU']",
+      "original_title": "Erweiterung Stadtbad Plauen",
+      "original_description": "Erweiterung Stadtbad Plauen Stadt Plauen, Vergabestelle ['DED44', 'DEU', 'DED44', 'DEU']",
       "cpv": [
         "45262100",
         "45262100"
@@ -1227,66 +1202,30 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadtverwaltung Schifferstadt",
-      "published": "2026-12-08+01:00",
-      "city": "Schifferstadt",
+      "authority": "Stadt Plauen, Vergabestelle",
+      "published": "2026-11-10+01:00",
+      "city": "Plauen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/852461-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/779700-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 35,
-      "notice_id": "829713-2026",
-      "title": "Los 100: Oberbau Nord",
-      "description": "Los 100: Oberbau Nord DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DEA2C', 'DEU', 'DEA2C', 'DEU']",
-      "original_title": "Los 100: Oberbau Nord",
-      "original_description": "Los 100: Oberbau Nord DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DEA2C', 'DEU', 'DEA2C', 'DEU']",
+      "audit_id": 32,
+      "notice_id": "796755-2026",
+      "title": "Dachabdichtungs- und Klempnerarbeiten mit Dachbegrünung - Neubau Zooterrassen",
+      "description": "Dachabdichtungs- und Klempnerarbeiten mit Dachbegrünung - Neubau Zooterrassen DEG Duisburger Einkaufsgesellschaft mbH ['DEA12', 'DEU', 'DEA12', 'DEU']",
+      "original_title": "Dachabdichtungs- und Klempnerarbeiten mit Dachbegrünung - Neubau Zooterrassen",
+      "original_description": "Dachabdichtungs- und Klempnerarbeiten mit Dachbegrünung - Neubau Zooterrassen DEG Duisburger Einkaufsgesellschaft mbH ['DEA12', 'DEU', 'DEA12', 'DEU']",
       "cpv": [
-        "45236000",
-        "45236000"
-      ],
-      "project_type_predicted": "infrastructure",
-      "trades_predicted": [
-        "railworks"
-      ],
-      "confidence": 0.55,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.55,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "published": "2026-11-30+01:00",
-      "city": "Troisdorf",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/829713-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 36,
-      "notice_id": "729128-2026",
-      "title": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026",
-      "description": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026 Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben ['DE300', 'DEU', 'DE300', 'DEU']",
-      "original_title": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026",
-      "original_description": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit - Erweiterungsbau - Raumlufttechnische Anlagen - Vergabe 1827/2026 Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben ['DE300', 'DEU', 'DE300', 'DEU']",
-      "cpv": [
-        "45000000",
-        "45000000",
-        "45331000",
-        "45320000",
-        "45343000"
+        "45261410",
+        "45112713",
+        "45261410",
+        "45112713"
       ],
       "project_type_predicted": "",
       "trades_predicted": [
-        "hvac",
-        "insulation",
-        "fire_protection"
+        "roof",
+        "earthworks"
       ],
       "confidence": 0.35,
       "quality_status": "REVIEW",
@@ -1300,32 +1239,35 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben",
-      "published": "2026-10-21+02:00",
-      "city": "Berlin",
+      "authority": "DEG Duisburger Einkaufsgesellschaft mbH",
+      "published": "2026-11-17+01:00",
+      "city": "Duisburg",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/729128-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/796755-2026",
       "phase": "tender"
     },
     {
-      "audit_id": 37,
-      "notice_id": "837505-2026",
-      "title": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 20: Trockenbau",
-      "description": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 20: Trockenbau Jenaer Bäder und Freizeit GmbH ['DEG03', 'DEU', 'DEG03', 'DEU']",
-      "original_title": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 20: Trockenbau",
-      "original_description": "Freizeitbad GalaxSea Jena - Energetische Sanierung - Los 20: Trockenbau Jenaer Bäder und Freizeit GmbH ['DEG03', 'DEU', 'DEG03', 'DEU']",
+      "audit_id": 33,
+      "notice_id": "870671-2026",
+      "title": "BMP Überbauerneuerung BW 29 und BW 30 A95",
+      "description": "BMP Überbauerneuerung BW 29 und BW 30 A95 Die Autobahn GmbH des Bundes - NL Südbayern ['DE216', 'DEU', 'DE216', 'DEU']",
+      "original_title": "BMP Überbauerneuerung BW 29 und BW 30 A95",
+      "original_description": "BMP Überbauerneuerung BW 29 und BW 30 A95 Die Autobahn GmbH des Bundes - NL Südbayern ['DE216', 'DEU', 'DE216', 'DEU']",
       "cpv": [
-        "45212212",
-        "45421141",
-        "45421152",
-        "45421146",
-        "45324000"
+        "45221100",
+        "45233100",
+        "45221111",
+        "45233110",
+        "45233130",
+        "45221100",
+        "45233100",
+        "45221111",
+        "45233110",
+        "45233130"
       ],
-      "project_type_predicted": "public_building",
+      "project_type_predicted": "bridge",
       "trades_predicted": [
-        "drywall",
-        "windows_doors",
-        "insulation"
+        "roadworks"
       ],
       "confidence": 0.55,
       "quality_status": "REVIEW",
@@ -1339,23 +1281,135 @@
         "confidence": 0.55,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Jenaer Bäder und Freizeit GmbH",
-      "published": "2026-12-02+01:00",
-      "city": "",
+      "authority": "Die Autobahn GmbH des Bundes - NL Südbayern",
+      "published": "2026-12-16+01:00",
+      "city": "Icking/Walchstadt",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/837505-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/870671-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 34,
+      "notice_id": "736022-2026",
+      "title": "37_STF-LAN: FL 06 - Fassade",
+      "description": "37_STF-LAN: FL 06 - Fassade Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Zentrales Vergabebüro ['DED21', 'DEU', 'DED21', 'DEU']",
+      "original_title": "37_STF-LAN: FL 06 - Fassade",
+      "original_description": "37_STF-LAN: FL 06 - Fassade Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Zentrales Vergabebüro ['DED21', 'DEU', 'DED21', 'DEU']",
+      "cpv": [
+        "45000000",
+        "45216121",
+        "45000000",
+        "45216121"
+      ],
+      "project_type_predicted": "industrial",
+      "trades_predicted": [
+        "facade"
+      ],
+      "confidence": 0.55,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.55,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Landeshauptstadt Dresden, GB Wirtschaft, Digitales, Personal und Sicherheit, Zentrales Vergabebüro",
+      "published": "2026-10-23+02:00",
+      "city": "Dresden",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/736022-2026",
       "phase": "award"
     },
     {
-      "audit_id": 38,
-      "notice_id": "764525-2026",
-      "title": "Modernisierung und Erweiterung der Silber-Therme im Heilbad Warmbad_Los 303_Baustelleneinrichtung",
-      "description": "Modernisierung und Erweiterung der Silber-Therme im Heilbad Warmbad_Los 303_Baustelleneinrichtung Stadt Wolkenstein ['DED42', 'DEU', 'DED42', 'DEU']",
-      "original_title": "Modernisierung und Erweiterung der Silber-Therme im Heilbad Warmbad_Los 303_Baustelleneinrichtung",
-      "original_description": "Modernisierung und Erweiterung der Silber-Therme im Heilbad Warmbad_Los 303_Baustelleneinrichtung Stadt Wolkenstein ['DED42', 'DEU', 'DED42', 'DEU']",
+      "audit_id": 35,
+      "notice_id": "780781-2026",
+      "title": "BBST_LMT_Cloppenburg_Fassadenbauarbeiten",
+      "description": "BBST_LMT_Cloppenburg_Fassadenbauarbeiten Landkreis Cloppenburg ['DE948', 'DEU', 'DE948', 'DEU']",
+      "original_title": "BBST_LMT_Cloppenburg_Fassadenbauarbeiten",
+      "original_description": "BBST_LMT_Cloppenburg_Fassadenbauarbeiten Landkreis Cloppenburg ['DE948', 'DEU', 'DE948', 'DEU']",
+      "cpv": [
+        "45443000",
+        "45262670",
+        "45443000",
+        "45262670"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [
+        "facade",
+        "painting",
+        "structural"
+      ],
+      "confidence": 0.35,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": false,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.35,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Landkreis Cloppenburg",
+      "published": "2026-11-10+01:00",
+      "city": "Cloppenburg",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/780781-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 36,
+      "notice_id": "842903-2026",
+      "title": "A14, Los 2.4 - vorgezogene Bauwerke 8Ü, 10Ü und 13A",
+      "description": "A14, Los 2.4 - vorgezogene Bauwerke 8Ü, 10Ü und 13A DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH ['DEE07', 'DEU', 'DEE07', 'DEU']",
+      "original_title": "A14, Los 2.4 - vorgezogene Bauwerke 8Ü, 10Ü und 13A",
+      "original_description": "A14, Los 2.4 - vorgezogene Bauwerke 8Ü, 10Ü und 13A DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH ['DEE07', 'DEU', 'DEE07', 'DEU']",
+      "cpv": [
+        "45221100",
+        "45233124",
+        "45221100",
+        "45233124"
+      ],
+      "project_type_predicted": "bridge",
+      "trades_predicted": [
+        "roadworks"
+      ],
+      "confidence": 0.55,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.55,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "DEGES Deutsche Einheit Fernstraßenplanungs- und -bau GmbH",
+      "published": "2026-12-03+01:00",
+      "city": "Berlin",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/842903-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 37,
+      "notice_id": "870387-2026",
+      "title": "ABS Hanau-Gelnhausen_PFA 5.14_Bodenerkundungen Rodenbacher Seen",
+      "description": "ABS Hanau-Gelnhausen_PFA 5.14_Bodenerkundungen Rodenbacher Seen DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE719', 'DEU', 'DE719', 'DEU']",
+      "original_title": "ABS Hanau-Gelnhausen_PFA 5.14_Bodenerkundungen Rodenbacher Seen",
+      "original_description": "ABS Hanau-Gelnhausen_PFA 5.14_Bodenerkundungen Rodenbacher Seen DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE719', 'DEU', 'DE719', 'DEU']",
       "cpv": [
         "45113000",
-        "45113000"
+        "71350000",
+        "45113000",
+        "71350000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [
@@ -1373,27 +1427,62 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Wolkenstein",
-      "published": "2026-11-04+01:00",
-      "city": "Heilbad Warmbad (Wolkenstein)",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "published": "2026-12-15+01:00",
+      "city": "Rodenbach",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/764525-2026",
-      "phase": "tender"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/870387-2026",
+      "phase": "award"
+    },
+    {
+      "audit_id": 38,
+      "notice_id": "803556-2026",
+      "title": "Aufzugsanlage",
+      "description": "Aufzugsanlage Staatliches Bauamt Würzburg ['DE268', 'DEU', 'DE268', 'DEU']",
+      "original_title": "Aufzugsanlage",
+      "original_description": "Aufzugsanlage Staatliches Bauamt Würzburg ['DE268', 'DEU', 'DE268', 'DEU']",
+      "cpv": [
+        "45313100",
+        "45313100"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [
+        "elevator",
+        "electrical"
+      ],
+      "confidence": 0.35,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": false,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.35,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Staatliches Bauamt Würzburg",
+      "published": "2026-11-18+01:00",
+      "city": "Kitzingen",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/803556-2026",
+      "phase": "award"
     },
     {
       "audit_id": 39,
-      "notice_id": "831943-2026",
-      "title": "Umweltbundesamt - Bismarckplatz - Metallbauarbeiten (Gitterroste + Stahltüren) nach DIN 18111, 18065, 18360, 24537-1 - 1466/2026",
-      "description": "Umweltbundesamt - Bismarckplatz - Metallbauarbeiten (Gitterroste + Stahltüren) nach DIN 18111, 18065, 18360, 24537-1 - 1466/2026 Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben ['DE300', 'DEU', 'DE300', 'DEU']",
-      "original_title": "Umweltbundesamt - Bismarckplatz - Metallbauarbeiten (Gitterroste + Stahltüren) nach DIN 18111, 18065, 18360, 24537-1 - 1466/2026",
-      "original_description": "Umweltbundesamt - Bismarckplatz - Metallbauarbeiten (Gitterroste + Stahltüren) nach DIN 18111, 18065, 18360, 24537-1 - 1466/2026 Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben ['DE300', 'DEU', 'DE300', 'DEU']",
+      "notice_id": "775266-2026",
+      "title": "Fassadensanieung / Stützensanierung Bad 36",
+      "description": "Fassadensanieung / Stützensanierung Bad 36 Berliner Bäder-Betriebe AöR ['DE300', 'DEU', 'DE300', 'DEU']",
+      "original_title": "Fassadensanieung / Stützensanierung Bad 36",
+      "original_description": "Fassadensanieung / Stützensanierung Bad 36 Berliner Bäder-Betriebe AöR ['DE300', 'DEU', 'DE300', 'DEU']",
       "cpv": [
-        "45000000",
-        "45262670"
+        "45262100",
+        "45262100"
       ],
       "project_type_predicted": "",
       "trades_predicted": [
-        "windows_doors",
+        "facade",
         "structural"
       ],
       "confidence": 0.35,
@@ -1408,108 +1497,31 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Bundesamt für Bauwesen und Raumordnung, in Vertretung der Bundesanstalt für Immobilienaufgaben",
-      "published": "2026-12-01+01:00",
+      "authority": "Berliner Bäder-Betriebe AöR",
+      "published": "2026-11-09+01:00",
       "city": "Berlin",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/831943-2026",
-      "phase": "award"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/775266-2026",
+      "phase": "tender"
     },
     {
       "audit_id": 40,
-      "notice_id": "766133-2026",
-      "title": "GK Wände",
-      "description": "GK Wände Klinikum Schloß Winnenden ['DE116', 'DEU', 'DE116', 'DEU']",
-      "original_title": "GK Wände",
-      "original_description": "GK Wände Klinikum Schloß Winnenden ['DE116', 'DEU', 'DE116', 'DEU']",
+      "notice_id": "776811-2026",
+      "title": "Neubau eines KV-Terminals im Hafen Riesa, Alter Hafen - Los 3 - Hauptbaulos",
+      "description": "Neubau eines KV-Terminals im Hafen Riesa, Alter Hafen - Los 3 - Hauptbaulos Sächsische Binnenhäfen Oberelbe GmbH ['DED2E', 'DEU', 'DED2E', 'DEU']",
+      "original_title": "Neubau eines KV-Terminals im Hafen Riesa, Alter Hafen - Los 3 - Hauptbaulos",
+      "original_description": "Neubau eines KV-Terminals im Hafen Riesa, Alter Hafen - Los 3 - Hauptbaulos Sächsische Binnenhäfen Oberelbe GmbH ['DED2E', 'DEU', 'DED2E', 'DEU']",
       "cpv": [
-        "45324000",
-        "45324000"
+        "45241000",
+        "45200000",
+        "45234116",
+        "45241000",
+        "45200000",
+        "45234116"
       ],
-      "project_type_predicted": "",
+      "project_type_predicted": "rail",
       "trades_predicted": [
-        "insulation"
-      ],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": false,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 0,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Klinikum Schloß Winnenden",
-      "published": "2026-11-04+01:00",
-      "city": "Winnenden",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/766133-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 41,
-      "notice_id": "795098-2026",
-      "title": "Gerüstbauarbeiten - Neubau CPC, Geb. 9997, Hermann-Blenk-Straße, 38108 Braunschweig",
-      "description": "Gerüstbauarbeiten - Neubau CPC, Geb. 9997, Hermann-Blenk-Straße, 38108 Braunschweig Technische Universität Braunschweig, Geschäftsbereich 3 - Gebäudemanagement ['DE911', 'DEU', 'DE911', 'DEU']",
-      "original_title": "Auftragsänderung 1: Gerüstbauarbeiten - Neubau CPC, Geb. 9997, Hermann-Blenk-Straße, 38108 Braunschweig",
-      "original_description": "Auftragsänderung 1: Gerüstbauarbeiten - Neubau CPC, Geb. 9997, Hermann-Blenk-Straße, 38108 Braunschweig Technische Universität Braunschweig, Geschäftsbereich 3 - Gebäudemanagement ['DE911', 'DEU', 'DE911', 'DEU']",
-      "cpv": [
-        "45262100",
-        "45262110",
-        "45262120",
-        "45262100",
-        "45262110",
-        "45262120"
-      ],
-      "project_type_predicted": "",
-      "trades_predicted": [
-        "structural"
-      ],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": false,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Technische Universität Braunschweig, Geschäftsbereich 3 - Gebäudemanagement",
-      "published": "2026-11-16+01:00",
-      "city": "Braunschweig",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/795098-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 42,
-      "notice_id": "731682-2026",
-      "title": "2026-1004851_Flughafen München_Neubau/Umverlegung Regenüberlaufbauwerk R009",
-      "description": "2026-1004851_Flughafen München_Neubau/Umverlegung Regenüberlaufbauwerk R009 Flughafen München GmbH ['DE21B', 'DEU', 'DE21B', 'DEU']",
-      "original_title": "2026-1004851_Flughafen München_Neubau/Umverlegung Regenüberlaufbauwerk R009",
-      "original_description": "2026-1004851_Flughafen München_Neubau/Umverlegung Regenüberlaufbauwerk R009 Flughafen München GmbH ['DE21B', 'DEU', 'DE21B', 'DEU']",
-      "cpv": [
-        "45221200",
-        "45232450",
-        "45262212",
-        "45112100",
-        "45262310",
-        "45221200",
-        "45232450",
-        "45262212",
-        "45112100",
-        "45262310"
-      ],
-      "project_type_predicted": "bridge",
-      "trades_predicted": [
-        "structural",
-        "earthworks"
+        "railworks"
       ],
       "confidence": 0.55,
       "quality_status": "REVIEW",
@@ -1523,25 +1535,61 @@
         "confidence": 0.55,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Flughafen München GmbH",
-      "published": "2026-10-22+02:00",
-      "city": "München",
+      "authority": "Sächsische Binnenhäfen Oberelbe GmbH",
+      "published": "2026-11-09+01:00",
+      "city": "Riesa",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/731682-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/776811-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 41,
+      "notice_id": "834973-2026",
+      "title": "EU_VB_26_Saarlouis-Dillingen",
+      "description": "EU_VB_26_Saarlouis-Dillingen DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DEC04', 'DEU', 'DEC04', 'DEU']",
+      "original_title": "EU_VB_26_Saarlouis-Dillingen",
+      "original_description": "EU_VB_26_Saarlouis-Dillingen DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DEC04', 'DEU', 'DEC04', 'DEU']",
+      "cpv": [
+        "45234116",
+        "45234116"
+      ],
+      "project_type_predicted": "rail",
+      "trades_predicted": [
+        "railworks"
+      ],
+      "confidence": 0.55,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.55,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "published": "2026-12-01+01:00",
+      "city": "Saarlouis",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/834973-2026",
       "phase": "award"
     },
     {
-      "audit_id": 43,
-      "notice_id": "823225-2026",
-      "title": "Ern EÜ km 126,965 Deffernikbrücke, Strecke 5634 Landshut - Bayer. Eisenstein",
-      "description": "Ern EÜ km 126,965 Deffernikbrücke, Strecke 5634 Landshut - Bayer. Eisenstein DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE229', 'DEU', 'DE229', 'DEU']",
-      "original_title": "Ern EÜ km 126,965 Deffernikbrücke, Strecke 5634 Landshut - Bayer. Eisenstein",
-      "original_description": "Ern EÜ km 126,965 Deffernikbrücke, Strecke 5634 Landshut - Bayer. Eisenstein DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE229', 'DEU', 'DE229', 'DEU']",
+      "audit_id": 42,
+      "notice_id": "769743-2026",
+      "title": "Sanierung Rathaus Arnsberg, Rathausplatz 1, 59759 Arnsberg - Erdwärmesondenanlage",
+      "description": "Sanierung Rathaus Arnsberg, Rathausplatz 1, 59759 Arnsberg - Erdwärmesondenanlage Stadt Arnsberg ['DEA57', 'DEU', 'DEA57', 'DEU']",
+      "original_title": "Sanierung Rathaus Arnsberg, Rathausplatz 1, 59759 Arnsberg - Erdwärmesondenanlage",
+      "original_description": "Sanierung Rathaus Arnsberg, Rathausplatz 1, 59759 Arnsberg - Erdwärmesondenanlage Stadt Arnsberg ['DEA57', 'DEU', 'DEA57', 'DEU']",
       "cpv": [
-        "45221112",
-        "45221112"
+        "45210000",
+        "45251141",
+        "45210000",
+        "45251141"
       ],
-      "project_type_predicted": "bridge",
+      "project_type_predicted": "administration",
       "trades_predicted": [],
       "confidence": 0.35,
       "quality_status": "REVIEW",
@@ -1555,30 +1603,29 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "published": "2026-11-26+01:00",
-      "city": "Lindberg",
+      "authority": "Stadt Arnsberg",
+      "published": "2026-11-05+01:00",
+      "city": "",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/823225-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/769743-2026",
       "phase": "award"
     },
     {
-      "audit_id": 44,
-      "notice_id": "766168-2026",
-      "title": "Eißendorfer Straße 26 - Metallbau Türen",
-      "description": "Eißendorfer Straße 26 - Metallbau Türen GMH | Gebäudemanagement Hamburg GmbH ['DE600', 'DEU', 'DE600', 'DEU']",
-      "original_title": "Eißendorfer Straße 26 - Metallbau Türen",
-      "original_description": "Eißendorfer Straße 26 - Metallbau Türen GMH | Gebäudemanagement Hamburg GmbH ['DE600', 'DEU', 'DE600', 'DEU']",
+      "audit_id": 43,
+      "notice_id": "804321-2026",
+      "title": "NBHL_312_Innenputzarbeiten",
+      "description": "NBHL_312_Innenputzarbeiten Stadt Lohne ['DE94F', 'DEU', 'DE94F', 'DEU']",
+      "original_title": "NBHL_312_Innenputzarbeiten",
+      "original_description": "NBHL_312_Innenputzarbeiten Stadt Lohne ['DE94F', 'DEU', 'DE94F', 'DEU']",
       "cpv": [
-        "45421131",
-        "45262670",
-        "45421131",
-        "45262670"
+        "45000000",
+        "45410000",
+        "45000000",
+        "45410000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [
-        "windows_doors",
-        "structural"
+        "plastering"
       ],
       "confidence": 0.35,
       "quality_status": "REVIEW",
@@ -1592,31 +1639,69 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "GMH | Gebäudemanagement Hamburg GmbH",
-      "published": "2026-11-04+01:00",
-      "city": "Hamburg",
+      "authority": "Stadt Lohne",
+      "published": "2026-11-19+01:00",
+      "city": "Lohne",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/766168-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/804321-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 44,
+      "notice_id": "776359-2026",
+      "title": "ZV - Wohnbau Stadt Coburg GmbH - Heiligkreuzstraße 24+26 - Heizungstechnik",
+      "description": "ZV - Wohnbau Stadt Coburg GmbH - Heiligkreuzstraße 24+26 - Heizungstechnik Wohnbau Stadt Coburg GmbH ['DE243', 'DEU', 'DE243', 'DEU']",
+      "original_title": "ZV - Wohnbau Stadt Coburg GmbH - Heiligkreuzstraße 24+26 - Heizungstechnik",
+      "original_description": "ZV - Wohnbau Stadt Coburg GmbH - Heiligkreuzstraße 24+26 - Heizungstechnik Wohnbau Stadt Coburg GmbH ['DE243', 'DEU', 'DE243', 'DEU']",
+      "cpv": [
+        "45331100",
+        "45331100"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [
+        "hvac"
+      ],
+      "confidence": 0.35,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": false,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.35,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Wohnbau Stadt Coburg GmbH",
+      "published": "2026-11-09+01:00",
+      "city": "Coburg",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/776359-2026",
       "phase": "tender"
     },
     {
       "audit_id": 45,
-      "notice_id": "772789-2026",
-      "title": "WDVS einschl. Malerarbeiten",
-      "description": "WDVS einschl. Malerarbeiten Staatliches Bauamt Bamberg ['DE241', 'DEU', 'DE241', 'DEU']",
-      "original_title": "WDVS einschl. Malerarbeiten",
-      "original_description": "WDVS einschl. Malerarbeiten Staatliches Bauamt Bamberg ['DE241', 'DEU', 'DE241', 'DEU']",
+      "notice_id": "802667-2026",
+      "title": "Auftragsänderung 1: Kreativareal Stadtlagerhaus - 3380 Dachdeckung II",
+      "description": "Auftragsänderung 1: Kreativareal Stadtlagerhaus - 3380 Dachdeckung II das Stadtwerk Regensburg GmbH ['DE232', 'DEU', 'DE232', 'DEU']",
+      "original_title": "Auftragsänderung 1: Kreativareal Stadtlagerhaus - 3380 Dachdeckung II",
+      "original_description": "Auftragsänderung 1: Kreativareal Stadtlagerhaus - 3380 Dachdeckung II das Stadtwerk Regensburg GmbH ['DE232', 'DEU', 'DE232', 'DEU']",
       "cpv": [
-        "45321000",
-        "45442100",
-        "45321000",
-        "45442100"
+        "45260000",
+        "45261000",
+        "45261100",
+        "45261210",
+        "45261910",
+        "45260000",
+        "45261000",
+        "45261100",
+        "45261210",
+        "45261910"
       ],
       "project_type_predicted": "",
       "trades_predicted": [
-        "painting",
-        "facade",
-        "insulation"
+        "roof"
       ],
       "confidence": 0.35,
       "quality_status": "REVIEW",
@@ -1630,75 +1715,27 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Staatliches Bauamt Bamberg",
-      "published": "2026-11-06+01:00",
-      "city": "Bamberg",
+      "authority": "das Stadtwerk Regensburg GmbH",
+      "published": "2026-11-18+01:00",
+      "city": "",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/772789-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/802667-2026",
       "phase": "award"
     },
     {
       "audit_id": 46,
-      "notice_id": "806633-2026",
-      "title": "Starkstrom",
-      "description": "Starkstrom Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe ['DE731', 'DEU', 'DE731', 'DE731', 'DEU', 'DEU']",
-      "original_title": "Starkstrom",
-      "original_description": "Starkstrom Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe ['DE731', 'DEU', 'DE731', 'DE731', 'DEU', 'DEU']",
+      "notice_id": "849274-2026",
+      "title": "B 38 OU Mörlenbach - Tunnel Berkersklamm",
+      "description": "B 38 OU Mörlenbach - Tunnel Berkersklamm Hessen Mobil Straßen- und Verkehrsmanagement Heppenheim ['DE715', 'DEU', 'DE715', 'DEU']",
+      "original_title": "B 38 OU Mörlenbach - Tunnel Berkersklamm",
+      "original_description": "B 38 OU Mörlenbach - Tunnel Berkersklamm Hessen Mobil Straßen- und Verkehrsmanagement Heppenheim ['DE715', 'DEU', 'DE715', 'DEU']",
       "cpv": [
-        "45310000",
-        "45311000",
-        "45311100",
-        "45311200",
-        "45316100",
-        "45310000",
-        "45311000",
-        "45311100",
-        "45311200",
-        "45316100"
+        "45233124",
+        "45233124"
       ],
-      "project_type_predicted": "",
+      "project_type_predicted": "road",
       "trades_predicted": [
-        "electrical"
-      ],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": false,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Land Hessen, vertreten durch den Landesbetrieb Bau und Immobilien Hessen, Zentrale Vergabe",
-      "published": "2026-11-19+01:00",
-      "city": "Kassel",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/806633-2026",
-      "phase": "award"
-    },
-    {
-      "audit_id": 47,
-      "notice_id": "848384-2026",
-      "title": "Elektrotechnische Arbeiten im Beleuchtungsnetz",
-      "description": "Elektrotechnische Arbeiten im Beleuchtungsnetz Landeshauptstadt Kiel - Der Oberbürgermeister ['DEF02', 'DEU', 'DEF02', 'DEU']",
-      "original_title": "Elektrotechnische Arbeiten im Beleuchtungsnetz",
-      "original_description": "Elektrotechnische Arbeiten im Beleuchtungsnetz Landeshauptstadt Kiel - Der Oberbürgermeister ['DEF02', 'DEU', 'DEF02', 'DEU']",
-      "cpv": [
-        "45316110",
-        "50232100",
-        "45231400",
-        "45310000",
-        "45316110",
-        "50232100",
-        "45231400",
-        "45310000"
-      ],
-      "project_type_predicted": "water_wastewater",
-      "trades_predicted": [
-        "electrical"
+        "roadworks"
       ],
       "confidence": 0.55,
       "quality_status": "REVIEW",
@@ -1712,23 +1749,136 @@
         "confidence": 0.55,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Landeshauptstadt Kiel - Der Oberbürgermeister",
+      "authority": "Hessen Mobil Straßen- und Verkehrsmanagement Heppenheim",
       "published": "2026-12-07+01:00",
-      "city": "",
+      "city": "Mörlenbach",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/848384-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/849274-2026",
+      "phase": "award"
+    },
+    {
+      "audit_id": 47,
+      "notice_id": "852188-2026",
+      "title": "Verkehrrsicherung 2027",
+      "description": "Verkehrrsicherung 2027 Die Autobahn GmbH des Bundes - NL Südbayern ['DE228', 'DEU', 'DE228', 'DEU']",
+      "original_title": "Verkehrrsicherung 2027",
+      "original_description": "Verkehrrsicherung 2027 Die Autobahn GmbH des Bundes - NL Südbayern ['DE228', 'DEU', 'DE228', 'DEU']",
+      "cpv": [
+        "45233110",
+        "45233100",
+        "45233141",
+        "45233110",
+        "45233100",
+        "45233141"
+      ],
+      "project_type_predicted": "road",
+      "trades_predicted": [
+        "roadworks"
+      ],
+      "confidence": 0.55,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.55,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Die Autobahn GmbH des Bundes - NL Südbayern",
+      "published": "2026-12-08+01:00",
+      "city": "Hofkirchen",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/852188-2026",
       "phase": "award"
     },
     {
       "audit_id": 48,
-      "notice_id": "860865-2026",
-      "title": "Umbau und Erweiterung der Nationalparkschule Grundschule \"Ostseeblick\" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser",
-      "description": "Umbau und Erweiterung der Nationalparkschule Grundschule \"Ostseeblick\" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser BIG Städtebau GmbH ['DE80L', 'DEU', 'DE80L', 'DEU']",
-      "original_title": "Umbau und Erweiterung der Nationalparkschule Grundschule \"Ostseeblick\" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser",
-      "original_description": "Umbau und Erweiterung der Nationalparkschule Grundschule \"Ostseeblick\" Schulstraße 5 18545 Sassnitz Los 14 Metallbau / Schlosser BIG Städtebau GmbH ['DE80L', 'DEU', 'DE80L', 'DEU']",
+      "notice_id": "860676-2026",
+      "title": "Erw. Rohbau Haltestelle Fuhlsbüttler Str., Projekt FS",
+      "description": "Erw. Rohbau Haltestelle Fuhlsbüttler Str., Projekt FS Hamburger Hochbahn AG ['DE600', 'DEU', 'DE600', 'DEU']",
+      "original_title": "Erw. Rohbau Haltestelle Fuhlsbüttler Str., Projekt FS",
+      "original_description": "Erw. Rohbau Haltestelle Fuhlsbüttler Str., Projekt FS Hamburger Hochbahn AG ['DE600', 'DEU', 'DE600', 'DEU']",
       "cpv": [
-        "45210000",
-        "45210000"
+        "45223500",
+        "45213321",
+        "45223500",
+        "45213321"
+      ],
+      "project_type_predicted": "civil_engineering",
+      "trades_predicted": [
+        "hvac",
+        "structural"
+      ],
+      "confidence": 0.55,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": true,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.55,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Hamburger Hochbahn AG",
+      "published": "2026-12-10+01:00",
+      "city": "Hamburg",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/860676-2026",
+      "phase": "award"
+    },
+    {
+      "audit_id": 49,
+      "notice_id": "764876-2026",
+      "title": "SCS-ERT-BAII-Elektroinstallationsarbeiten",
+      "description": "SCS-ERT-BAII-Elektroinstallationsarbeiten Stadt Augsburg ['DE271', 'DEU', 'DE271', 'DEU']",
+      "original_title": "SCS-ERT-BAII-Elektroinstallationsarbeiten",
+      "original_description": "SCS-ERT-BAII-Elektroinstallationsarbeiten Stadt Augsburg ['DE271', 'DEU', 'DE271', 'DEU']",
+      "cpv": [
+        "45000000",
+        "45311200",
+        "45000000",
+        "45311200"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [
+        "electrical"
+      ],
+      "confidence": 0.35,
+      "quality_status": "REVIEW",
+      "evidence": {
+        "project_type": false,
+        "trade": true,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0.35,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Stadt Augsburg",
+      "published": "2026-11-04+01:00",
+      "city": "Augsburg",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/764876-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 50,
+      "notice_id": "874602-2026",
+      "title": "507 - Neubau Einfeldturnhalle und Ganztagsbetreuung an der Grund- und Mittelschule Winzer - 2019.001 Sportgeräte für Turnhalle",
+      "description": "507 - Neubau Einfeldturnhalle und Ganztagsbetreuung an der Grund- und Mittelschule Winzer - 2019.001 Sportgeräte für Turnhalle Markt Winzer ['DE224', 'DEU', 'DE224', 'DEU']",
+      "original_title": "507 - Neubau Einfeldturnhalle und Ganztagsbetreuung an der Grund- und Mittelschule Winzer - 2019.001 Sportgeräte für Turnhalle",
+      "original_description": "507 - Neubau Einfeldturnhalle und Ganztagsbetreuung an der Grund- und Mittelschule Winzer - 2019.001 Sportgeräte für Turnhalle Markt Winzer ['DE224', 'DEU', 'DE224', 'DEU']",
+      "cpv": [
+        "45212222",
+        "37400000",
+        "45212222",
+        "37400000"
       ],
       "project_type_predicted": "school",
       "trades_predicted": [],
@@ -1744,91 +1894,23 @@
         "confidence": 0.35,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "BIG Städtebau GmbH",
-      "published": "2026-12-11+01:00",
-      "city": "Sassnitz",
+      "authority": "Markt Winzer",
+      "published": "2026-12-16+01:00",
+      "city": "Winzer",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/860865-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/874602-2026",
       "phase": "tender"
-    },
-    {
-      "audit_id": 49,
-      "notice_id": "731933-2026",
-      "title": "Parkettarbeiten Haus 3",
-      "description": "Parkettarbeiten Haus 3 Handwerkskammer Dortmund ['DEA52', 'DEU', 'DEA52', 'DEU']",
-      "original_title": "Parkettarbeiten Haus 3",
-      "original_description": "Parkettarbeiten Haus 3 Handwerkskammer Dortmund ['DEA52', 'DEU', 'DEA52', 'DEU']",
-      "cpv": [
-        "45432113",
-        "45432113"
-      ],
-      "project_type_predicted": "",
-      "trades_predicted": [
-        "flooring"
-      ],
-      "confidence": 0.35,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": false,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.35,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Handwerkskammer Dortmund",
-      "published": "2026-10-22+02:00",
-      "city": "Dortmund",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/731933-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 50,
-      "notice_id": "841812-2026",
-      "title": "Stahlbauarbeiten BA 2",
-      "description": "Stahlbauarbeiten BA 2 Vergabestelle Landeshauptstadt Stuttgart ['DE111', 'DEU', 'DE111', 'DEU']",
-      "original_title": "Stahlbauarbeiten BA 2",
-      "original_description": "Stahlbauarbeiten BA 2 Vergabestelle Landeshauptstadt Stuttgart ['DE111', 'DEU', 'DE111', 'DEU']",
-      "cpv": [
-        "45223210",
-        "45223210"
-      ],
-      "project_type_predicted": "civil_engineering",
-      "trades_predicted": [
-        "structural"
-      ],
-      "confidence": 0.55,
-      "quality_status": "REVIEW",
-      "evidence": {
-        "project_type": true,
-        "trade": true,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0.55,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Vergabestelle Landeshauptstadt Stuttgart",
-      "published": "2026-12-03+01:00",
-      "city": "Stuttgart Stuttgart-Nord",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/841812-2026",
-      "phase": "award"
     },
     {
       "audit_id": 51,
-      "notice_id": "822588-2026",
-      "title": "Bauleistungen - (Kat. 4 - Eignungsvoraussetzungen: §25 StrlSchG, Strahlenpass B, G26.2)",
-      "description": "Bauleistungen - (Kat. 4 - Eignungsvoraussetzungen: §25 StrlSchG, Strahlenpass B, G26.2) JEN Jülicher Entsorgungsgesellschaft für Nuklearanlagen mbH ['DEU', 'DEU']",
-      "original_title": "Dynamisches Beschaffungssystem: Bauleistungen - (Kat. 4 - Eignungsvoraussetzungen: §25 StrlSchG, Strahlenpass B, G26.2)",
-      "original_description": "Dynamisches Beschaffungssystem: Bauleistungen - (Kat. 4 - Eignungsvoraussetzungen: §25 StrlSchG, Strahlenpass B, G26.2) JEN Jülicher Entsorgungsgesellschaft für Nuklearanlagen mbH ['DEU', 'DEU']",
+      "notice_id": "868793-2026",
+      "title": "65_Neubau_Stadtteilhaus_Leuben_Generalübernehmer",
+      "description": "65_Neubau_Stadtteilhaus_Leuben_Generalübernehmer Landeshauptstadt Dresden, GB Stadtentwicklung, Bau, Verkehr und Liegenschaften, Amt f. Hochbau u. Immobilienverwaltung ['DED21', 'DEU', 'DED21', 'DEU']",
+      "original_title": "65_Neubau_Stadtteilhaus_Leuben_Generalübernehmer",
+      "original_description": "65_Neubau_Stadtteilhaus_Leuben_Generalübernehmer Landeshauptstadt Dresden, GB Stadtentwicklung, Bau, Verkehr und Liegenschaften, Amt f. Hochbau u. Immobilienverwaltung ['DED21', 'DEU', 'DED21', 'DEU']",
       "cpv": [
-        "45300000",
-        "45300000"
+        "45200000",
+        "45200000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -1844,23 +1926,27 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "JEN Jülicher Entsorgungsgesellschaft für Nuklearanlagen mbH",
-      "published": "2026-11-26+01:00",
-      "city": "",
+      "authority": "Landeshauptstadt Dresden, GB Stadtentwicklung, Bau, Verkehr und Liegenschaften, Amt f. Hochbau u. Immobilienverwaltung",
+      "published": "2026-12-15+01:00",
+      "city": "Dresden",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/822588-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/868793-2026",
       "phase": "tender"
     },
     {
       "audit_id": 52,
-      "notice_id": "730287-2026",
-      "title": "BE-Fläche Utterser Landstr., Wilhelmshaven",
-      "description": "BE-Fläche Utterser Landstr., Wilhelmshaven DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE945', 'DEU', 'DE945', 'DEU']",
-      "original_title": "BE-Fläche Utterser Landstr., Wilhelmshaven",
-      "original_description": "BE-Fläche Utterser Landstr., Wilhelmshaven DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16) ['DE945', 'DEU', 'DE945', 'DEU']",
+      "notice_id": "826823-2026",
+      "title": "Kurparkterrassen Bad Neuenahr-Ahrweiler / Büro- und Veranstaltungsgebäude: Küche",
+      "description": "Kurparkterrassen Bad Neuenahr-Ahrweiler / Büro- und Veranstaltungsgebäude: Küche Ahrtal Marketing GmbH ['DEB12', 'DEU', 'DEB12', 'DEU']",
+      "original_title": "Kurparkterrassen Bad Neuenahr-Ahrweiler / Büro- und Veranstaltungsgebäude: Küche",
+      "original_description": "Kurparkterrassen Bad Neuenahr-Ahrweiler / Büro- und Veranstaltungsgebäude: Küche Ahrtal Marketing GmbH ['DEB12', 'DEU', 'DEB12', 'DEU']",
       "cpv": [
         "45000000",
-        "45000000"
+        "39221000",
+        "39314000",
+        "45000000",
+        "39221000",
+        "39314000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -1876,29 +1962,27 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "published": "2026-10-22+02:00",
-      "city": "Wilhelmshaven",
+      "authority": "Ahrtal Marketing GmbH",
+      "published": "2026-11-27+01:00",
+      "city": "Bad Neuenahr-Ahrweiler",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/730287-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/826823-2026",
       "phase": "award"
     },
     {
       "audit_id": 53,
-      "notice_id": "835984-2026",
-      "title": "Los 1 Fällarbeiten",
-      "description": "Los 1 Fällarbeiten Stadt Lübbenau/Spreewald ['DE40B', 'DEU', 'DE40B', 'DEU']",
-      "original_title": "Los 1 Fällarbeiten",
-      "original_description": "Los 1 Fällarbeiten Stadt Lübbenau/Spreewald ['DE40B', 'DEU', 'DE40B', 'DEU']",
+      "notice_id": "837445-2026",
+      "title": "A30, Kampfmittelsondierung, AK Lotte",
+      "description": "A30, Kampfmittelsondierung, AK Lotte Die Autobahn GmbH des Bundes - NL Westfalen ['DEA37', 'DEU', 'DEA37', 'DEU']",
+      "original_title": "A30, Kampfmittelsondierung, AK Lotte",
+      "original_description": "A30, Kampfmittelsondierung, AK Lotte Die Autobahn GmbH des Bundes - NL Westfalen ['DEA37', 'DEU', 'DEA37', 'DEU']",
       "cpv": [
+        "45000000",
         "45100000",
-        "77211100",
-        "77211300",
-        "77211400",
+        "90523100",
+        "45000000",
         "45100000",
-        "77211100",
-        "77211300",
-        "77211400"
+        "90523100"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -1914,22 +1998,23 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Lübbenau/Spreewald",
+      "authority": "Die Autobahn GmbH des Bundes - NL Westfalen",
       "published": "2026-12-02+01:00",
-      "city": "Lübbenau/Spreewald",
+      "city": "Lotte",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/835984-2026",
-      "phase": "tender"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/837445-2026",
+      "phase": "award"
     },
     {
       "audit_id": 54,
-      "notice_id": "771352-2026",
-      "title": "GGS Fusternberg - Akustikarbeiten",
-      "description": "GGS Fusternberg - Akustikarbeiten Stadt Wesel Datenservice Öffentlicher Einkauf Verantwortung des Beschaffungsamtes BMI ['DEU', 'DEU']",
-      "original_title": "GGS Fusternberg - Akustikarbeiten",
-      "original_description": "GGS Fusternberg - Akustikarbeiten Stadt Wesel Datenservice Öffentlicher Einkauf Verantwortung des Beschaffungsamtes BMI ['DEU', 'DEU']",
+      "notice_id": "768799-2026",
+      "title": "70423 Wärmeversorgungsanl. - Zentrale Anlagentechnik, Reha-Zentrum Ückeritz",
+      "description": "70423 Wärmeversorgungsanl. - Zentrale Anlagentechnik, Reha-Zentrum Ückeritz DRV Bund Einkaufsmanagement Bauleistungen ['DE80N', 'DEU', 'DE80N', 'DEU']",
+      "original_title": "70423 Wärmeversorgungsanl. - Zentrale Anlagentechnik, Reha-Zentrum Ückeritz",
+      "original_description": "70423 Wärmeversorgungsanl. - Zentrale Anlagentechnik, Reha-Zentrum Ückeritz DRV Bund Einkaufsmanagement Bauleistungen ['DE80N', 'DEU', 'DE80N', 'DEU']",
       "cpv": [
-        "45400000"
+        "45000000",
+        "45000000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -1945,20 +2030,20 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Stadt Wesel Datenservice Öffentlicher Einkauf Verantwortung des Beschaffungsamtes BMI",
-      "published": "2026-11-06+01:00",
-      "city": "",
+      "authority": "DRV Bund Einkaufsmanagement Bauleistungen",
+      "published": "2026-11-05+01:00",
+      "city": "Ückeritz",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/771352-2026",
-      "phase": "award"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/768799-2026",
+      "phase": "tender"
     },
     {
       "audit_id": 55,
-      "notice_id": "748612-2026",
-      "title": "Westfalenpark, WERK, Neubau Eingang Ruhrallee und Kindermuseum, Stampflehmarbeiten",
-      "description": "Westfalenpark, WERK, Neubau Eingang Ruhrallee und Kindermuseum, Stampflehmarbeiten Vergabe und Beschaffungszentrum Dortmund ['DEA52', 'DEU', 'DEA52', 'DEU']",
-      "original_title": "Westfalenpark, WERK, Neubau Eingang Ruhrallee und Kindermuseum, Stampflehmarbeiten",
-      "original_description": "Westfalenpark, WERK, Neubau Eingang Ruhrallee und Kindermuseum, Stampflehmarbeiten Vergabe und Beschaffungszentrum Dortmund ['DEA52', 'DEU', 'DEA52', 'DEU']",
+      "notice_id": "744482-2026",
+      "title": "Ochsenhausen, Fürstenbau, Sanierung und Umnutzung Ochsenhausen, Fürstenbau, Schreinerarbeiten Innenausbau Neu",
+      "description": "Ochsenhausen, Fürstenbau, Sanierung und Umnutzung Ochsenhausen, Fürstenbau, Schreinerarbeiten Innenausbau Neu Vermögen und Bau Baden-Württemberg, Amt Ulm ['DE144', 'DEU', 'DE144', 'DEU']",
+      "original_title": "Ochsenhausen, Fürstenbau, Sanierung und Umnutzung Ochsenhausen, Fürstenbau, Schreinerarbeiten Innenausbau Neu",
+      "original_description": "Ochsenhausen, Fürstenbau, Sanierung und Umnutzung Ochsenhausen, Fürstenbau, Schreinerarbeiten Innenausbau Neu Vermögen und Bau Baden-Württemberg, Amt Ulm ['DE144', 'DEU', 'DE144', 'DEU']",
       "cpv": [
         "45000000",
         "45000000"
@@ -1977,87 +2062,24 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Vergabe und Beschaffungszentrum Dortmund",
-      "published": "2026-10-28+01:00",
-      "city": "Dortmund",
+      "authority": "Vermögen und Bau Baden-Württemberg, Amt Ulm",
+      "published": "2026-10-27+01:00",
+      "city": "Ochsenhausen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/748612-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 56,
-      "notice_id": "749742-2026",
-      "title": "1022_Sportboden Dreifeldhalle und Geräteräume, Sanierung der Walter-Kolb-Halle in Bremerhaven",
-      "description": "1022_Sportboden Dreifeldhalle und Geräteräume, Sanierung der Walter-Kolb-Halle in Bremerhaven Magistrat der Stadt Bremerhaven vertreten durch den Wirtschaftsbetrieb Seestadt Immobilien ['DE502', 'DEU', 'DE502', 'DEU']",
-      "original_title": "1022_Sportboden Dreifeldhalle und Geräteräume, Sanierung der Walter-Kolb-Halle in Bremerhaven",
-      "original_description": "1022_Sportboden Dreifeldhalle und Geräteräume, Sanierung der Walter-Kolb-Halle in Bremerhaven Magistrat der Stadt Bremerhaven vertreten durch den Wirtschaftsbetrieb Seestadt Immobilien ['DE502', 'DEU', 'DE502', 'DEU']",
-      "cpv": [
-        "45000000",
-        "45000000"
-      ],
-      "project_type_predicted": "",
-      "trades_predicted": [],
-      "confidence": 0,
-      "quality_status": "UNKNOWN",
-      "evidence": {
-        "project_type": false,
-        "trade": false,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "Magistrat der Stadt Bremerhaven vertreten durch den Wirtschaftsbetrieb Seestadt Immobilien",
-      "published": "2026-10-29+01:00",
-      "city": "Bremerhaven",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/749742-2026",
-      "phase": "tender"
-    },
-    {
-      "audit_id": 57,
-      "notice_id": "764678-2026",
-      "title": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau",
-      "description": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau DB Netz AG (Bukr 16) ['DE300', 'DEU', 'DEU']",
-      "original_title": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau",
-      "original_description": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau DB Netz AG (Bukr 16) ['DE300', 'DEU', 'DEU']",
-      "cpv": [
-        "45200000",
-        "45200000"
-      ],
-      "project_type_predicted": "",
-      "trades_predicted": [],
-      "confidence": 0,
-      "quality_status": "UNKNOWN",
-      "evidence": {
-        "project_type": false,
-        "trade": false,
-        "cpv": true,
-        "textual_evidence": 1,
-        "source": true,
-        "country": true,
-        "confidence": 0,
-        "policy_version": "2026-10-05-evidence-v1"
-      },
-      "authority": "DB Netz AG (Bukr 16)",
-      "published": "2026-11-04+01:00",
-      "city": "Strecke 6100",
-      "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/764678-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/744482-2026",
       "phase": "award"
     },
     {
-      "audit_id": 58,
-      "notice_id": "812605-2026",
-      "title": "Prallwand",
-      "description": "Prallwand Kreis Offenbach - FD Gebäudewirtschaft ['DE71B', 'DEU', 'DE71B', 'DEU']",
-      "original_title": "Prallwand",
-      "original_description": "Prallwand Kreis Offenbach - FD Gebäudewirtschaft ['DE71B', 'DEU', 'DE71B', 'DEU']",
+      "audit_id": 56,
+      "notice_id": "774529-2026",
+      "title": "Parkleitsystem - Dinkelsbühl (PLS)",
+      "description": "Parkleitsystem - Dinkelsbühl (PLS) Stadt Dinkelsbühl ['DE256', 'DEU', 'DE256', 'DE256', 'DEU', 'DEU']",
+      "original_title": "Parkleitsystem - Dinkelsbühl (PLS)",
+      "original_description": "Parkleitsystem - Dinkelsbühl (PLS) Stadt Dinkelsbühl ['DE256', 'DEU', 'DE256', 'DE256', 'DEU', 'DEU']",
       "cpv": [
-        "45000000",
-        "45000000"
+        "34996300",
+        "45200000",
+        "34996300"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -2067,31 +2089,99 @@
         "project_type": false,
         "trade": false,
         "cpv": true,
-        "textual_evidence": 0,
+        "textual_evidence": 1,
         "source": true,
         "country": true,
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Kreis Offenbach - FD Gebäudewirtschaft",
-      "published": "2026-11-23+01:00",
-      "city": "Dietzenbach",
+      "authority": "Stadt Dinkelsbühl",
+      "published": "2026-11-06+01:00",
+      "city": "",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/812605-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/774529-2026",
+      "phase": "award"
+    },
+    {
+      "audit_id": 57,
+      "notice_id": "776064-2026",
+      "title": "Modernisierung Wehr Alt-Schadow mit Schleuse und Fischaufstiegsanlage: Los 4: Stahlwasser- und Maschinenbau, Technische Ausrüstung",
+      "description": "Modernisierung Wehr Alt-Schadow mit Schleuse und Fischaufstiegsanlage: Los 4: Stahlwasser- und Maschinenbau, Technische Ausrüstung Wasser- und Bodenverband \"Nördlicher Spreewald\" ['DE406', 'DEU', 'DE406', 'DEU']",
+      "original_title": "Modernisierung Wehr Alt-Schadow mit Schleuse und Fischaufstiegsanlage: Los 4: Stahlwasser- und Maschinenbau, Technische Ausrüstung",
+      "original_description": "Modernisierung Wehr Alt-Schadow mit Schleuse und Fischaufstiegsanlage: Los 4: Stahlwasser- und Maschinenbau, Technische Ausrüstung Wasser- und Bodenverband \"Nördlicher Spreewald\" ['DE406', 'DEU', 'DE406', 'DEU']",
+      "cpv": [
+        "45000000",
+        "45240000",
+        "31730000",
+        "45000000",
+        "45240000",
+        "31730000"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [],
+      "confidence": 0,
+      "quality_status": "UNKNOWN",
+      "evidence": {
+        "project_type": false,
+        "trade": false,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Wasser- und Bodenverband \"Nördlicher Spreewald\"",
+      "published": "2026-11-09+01:00",
+      "city": "Alt-Schadow",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/776064-2026",
+      "phase": "tender"
+    },
+    {
+      "audit_id": 58,
+      "notice_id": "852927-2026",
+      "title": "Ensemble Alte Bleiche",
+      "description": "Ensemble Alte Bleiche Markt Altenstadt ['DE279', 'DEU', 'DE279', 'DEU']",
+      "original_title": "Ensemble Alte Bleiche",
+      "original_description": "Ensemble Alte Bleiche Markt Altenstadt ['DE279', 'DEU', 'DE279', 'DEU']",
+      "cpv": [
+        "45000000",
+        "39715300",
+        "45000000",
+        "39715300"
+      ],
+      "project_type_predicted": "",
+      "trades_predicted": [],
+      "confidence": 0,
+      "quality_status": "UNKNOWN",
+      "evidence": {
+        "project_type": false,
+        "trade": false,
+        "cpv": true,
+        "textual_evidence": 1,
+        "source": true,
+        "country": true,
+        "confidence": 0,
+        "policy_version": "2026-10-05-evidence-v1"
+      },
+      "authority": "Markt Altenstadt",
+      "published": "2026-12-08+01:00",
+      "city": "Altenstadt",
+      "country": "DEU",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/852927-2026",
       "phase": "award"
     },
     {
       "audit_id": 59,
-      "notice_id": "867461-2026",
-      "title": "Kaierneuerung und Ausbau des Gefahrgutliegeplatzes im Elbehafen Brunsbüttel",
-      "description": "Kaierneuerung und Ausbau des Gefahrgutliegeplatzes im Elbehafen Brunsbüttel Brunsbüttel Ports GmbH ['DEF05', 'DEU', 'DEF05', 'DEU']",
-      "original_title": "Kaierneuerung und Ausbau des Gefahrgutliegeplatzes im Elbehafen Brunsbüttel",
-      "original_description": "Kaierneuerung und Ausbau des Gefahrgutliegeplatzes im Elbehafen Brunsbüttel Brunsbüttel Ports GmbH ['DEF05', 'DEU', 'DEF05', 'DEU']",
+      "notice_id": "781071-2026",
+      "title": "Sindelfingen, Kampfmittelbeseitigungsdienst, Neuunterbringung Containeranlage",
+      "description": "Sindelfingen, Kampfmittelbeseitigungsdienst, Neuunterbringung Containeranlage Vermögen und Bau Baden-Württemberg, Amt Ludwigsburg ['DE115', 'DEU', 'DE115', 'DEU']",
+      "original_title": "Sindelfingen, Kampfmittelbeseitigungsdienst, Neuunterbringung Containeranlage",
+      "original_description": "Sindelfingen, Kampfmittelbeseitigungsdienst, Neuunterbringung Containeranlage Vermögen und Bau Baden-Württemberg, Amt Ludwigsburg ['DE115', 'DEU', 'DE115', 'DEU']",
       "cpv": [
-        "45241100",
-        "45241000",
-        "45241100",
-        "45241000"
+        "45000000",
+        "45000000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -2107,23 +2197,23 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "Brunsbüttel Ports GmbH",
-      "published": "2026-12-14+01:00",
-      "city": "Brunsbüttel",
+      "authority": "Vermögen und Bau Baden-Württemberg, Amt Ludwigsburg",
+      "published": "2026-11-10+01:00",
+      "city": "Sindelfingen",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/867461-2026",
-      "phase": "tender"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/781071-2026",
+      "phase": "award"
     },
     {
       "audit_id": 60,
-      "notice_id": "764195-2026",
-      "title": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau",
-      "description": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau DB Netz AG (Bukr 16) ['DE300', 'DEU', 'DEU']",
-      "original_title": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau",
-      "original_description": "Funkinfrastruktur Strecke 6100 von Hamburg-Rothenburg bis Berlin-Spandau DB Netz AG (Bukr 16) ['DE300', 'DEU', 'DEU']",
+      "notice_id": "854051-2026",
+      "title": "L486n BW 2 - UF der Niers",
+      "description": "L486n BW 2 - UF der Niers Landesbetrieb Straßenbau NRW - Regionalniederlassung Niederrhein ['DEA1B', 'DEU', 'DEA1B', 'DEU']",
+      "original_title": "L486n BW 2 - UF der Niers",
+      "original_description": "L486n BW 2 - UF der Niers Landesbetrieb Straßenbau NRW - Regionalniederlassung Niederrhein ['DEA1B', 'DEU', 'DEA1B', 'DEU']",
       "cpv": [
-        "45200000",
-        "45200000"
+        "45000000",
+        "45000000"
       ],
       "project_type_predicted": "",
       "trades_predicted": [],
@@ -2139,12 +2229,12 @@
         "confidence": 0,
         "policy_version": "2026-10-05-evidence-v1"
       },
-      "authority": "DB Netz AG (Bukr 16)",
-      "published": "2026-11-04+01:00",
-      "city": "Strecke 6100",
+      "authority": "Landesbetrieb Straßenbau NRW - Regionalniederlassung Niederrhein",
+      "published": "2026-12-09+01:00",
+      "city": "",
       "country": "DEU",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/764195-2026",
-      "phase": "award"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/854051-2026",
+      "phase": "tender"
     }
   ]
 }
