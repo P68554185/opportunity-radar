@@ -7,6 +7,61 @@
   "lifecycle_candidates": 0,
   "opportunities": [
     {
+      "source_id": "TED-871609-2026",
+      "notice_id": "871609-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871609-2026",
+      "published": "2026-12-16+01:00",
+      "title": "338-1 Vorgehängte Faserzementfassaden",
+      "description": "338-1 Vorgehängte Faserzementfassaden Stadt Geretsried ['DE216', 'DEU', 'DE216', 'DEU']",
+      "authority": "Stadt Geretsried",
+      "city": "Geretsried",
+      "region": "",
+      "country": "DEU",
+      "project_type": "university_research",
+      "trades": [
+        "facade",
+        "painting",
+        "structural",
+        "insulation"
+      ],
+      "cpv": [
+        "45000000",
+        "45214220",
+        "45214220",
+        "45443000",
+        "45262670",
+        "45321000"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.55,
+      "confidence": 0.55,
+      "band": "HOT",
+      "evidence": {
+        "project_text": false,
+        "project_cpv": true,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "painting",
+          "structural",
+          "insulation"
+        ],
+        "construction_cpv": [
+          "45000000",
+          "45214220",
+          "45214220",
+          "45443000",
+          "45262670",
+          "45321000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-872074-2026",
       "notice_id": "872074-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/872074-2026",
@@ -231,61 +286,6 @@
       }
     },
     {
-      "source_id": "TED-871609-2026",
-      "notice_id": "871609-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871609-2026",
-      "published": "2026-12-16+01:00",
-      "title": "338-1 Vorgehängte Faserzementfassaden",
-      "description": "338-1 Vorgehängte Faserzementfassaden Stadt Geretsried ['DE216', 'DEU', 'DE216', 'DEU']",
-      "authority": "Stadt Geretsried",
-      "city": "Geretsried",
-      "region": "",
-      "country": "DEU",
-      "project_type": "university_research",
-      "trades": [
-        "facade",
-        "painting",
-        "structural",
-        "insulation"
-      ],
-      "cpv": [
-        "45000000",
-        "45214220",
-        "45214220",
-        "45443000",
-        "45262670",
-        "45321000"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "painting",
-          "structural",
-          "insulation"
-        ],
-        "construction_cpv": [
-          "45000000",
-          "45214220",
-          "45214220",
-          "45443000",
-          "45262670",
-          "45321000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-873964-2026",
       "notice_id": "873964-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/873964-2026",
@@ -427,34 +427,48 @@
       }
     },
     {
-      "source_id": "TED-872866-2026",
-      "notice_id": "872866-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/872866-2026",
+      "source_id": "TED-872490-2026",
+      "notice_id": "872490-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/872490-2026",
       "published": "2026-12-16+01:00",
-      "title": "332-1 Pfosten-Riegel-Fassaden",
-      "description": "332-1 Pfosten-Riegel-Fassaden Stadt Geretsried ['DE216', 'DEU', 'DE216', 'DEU']",
-      "authority": "Stadt Geretsried",
-      "city": "Geretsried",
+      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
+      "description": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
+      "authority": "Landkreis Göttingen",
+      "city": "Ebergötzen",
       "region": "",
       "country": "DEU",
-      "project_type": "university_research",
+      "project_type": "road",
       "trades": [
-        "facade",
-        "structural",
-        "painting",
-        "windows_doors"
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "fencing"
       ],
       "cpv": [
+        "45112700",
         "45000000",
-        "45214220",
-        "45214220",
-        "45262670",
-        "45441000",
-        "45421160",
-        "45421132",
-        "45421131",
-        "45421130",
-        "45421100"
+        "45112500",
+        "45112700",
+        "45112710",
+        "45112730",
+        "45233222",
+        "45233250",
+        "45236000",
+        "45342000",
+        "77300000",
+        "77310000",
+        "45112700",
+        "45000000",
+        "45112500",
+        "45112700",
+        "45112710",
+        "45112730",
+        "45233222",
+        "45233250",
+        "45236000",
+        "45342000",
+        "77300000",
+        "77310000"
       ],
       "phase": "tender",
       "score": 100,
@@ -466,80 +480,34 @@
         "project_text": false,
         "project_cpv": true,
         "trade_text": [
-          "facade"
+          "landscaping"
         ],
         "trade_cpv": [
-          "structural",
-          "painting",
-          "windows_doors"
+          "earthworks",
+          "roadworks",
+          "fencing"
         ],
         "construction_cpv": [
+          "45112700",
           "45000000",
-          "45214220",
-          "45214220",
-          "45262670",
-          "45441000",
-          "45421160",
-          "45421132",
-          "45421131",
-          "45421130",
-          "45421100"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-871136-2026",
-      "notice_id": "871136-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871136-2026",
-      "published": "2026-12-16+01:00",
-      "title": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade)",
-      "description": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade) Grundschulverband Huglfing ['DE21N', 'DEU', 'DE21N', 'DEU']",
-      "authority": "Grundschulverband Huglfing",
-      "city": "Huglfing",
-      "region": "",
-      "country": "DEU",
-      "project_type": "school",
-      "trades": [
-        "roof",
-        "facade",
-        "windows_doors",
-        "painting"
-      ],
-      "cpv": [
-        "45422000",
-        "45443000",
-        "45261300",
-        "45422000",
-        "45443000",
-        "45261300"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.85,
-      "confidence": 0.85,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": false,
-        "trade_text": [
-          "roof",
-          "facade"
-        ],
-        "trade_cpv": [
-          "windows_doors",
-          "painting",
-          "roof"
-        ],
-        "construction_cpv": [
-          "45422000",
-          "45443000",
-          "45261300",
-          "45422000",
-          "45443000",
-          "45261300"
+          "45112500",
+          "45112700",
+          "45112710",
+          "45112730",
+          "45233222",
+          "45233250",
+          "45236000",
+          "45342000",
+          "45112700",
+          "45000000",
+          "45112500",
+          "45112700",
+          "45112710",
+          "45112730",
+          "45233222",
+          "45233250",
+          "45236000",
+          "45342000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -762,6 +730,125 @@
       }
     },
     {
+      "source_id": "TED-872866-2026",
+      "notice_id": "872866-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/872866-2026",
+      "published": "2026-12-16+01:00",
+      "title": "332-1 Pfosten-Riegel-Fassaden",
+      "description": "332-1 Pfosten-Riegel-Fassaden Stadt Geretsried ['DE216', 'DEU', 'DE216', 'DEU']",
+      "authority": "Stadt Geretsried",
+      "city": "Geretsried",
+      "region": "",
+      "country": "DEU",
+      "project_type": "university_research",
+      "trades": [
+        "facade",
+        "structural",
+        "painting",
+        "windows_doors"
+      ],
+      "cpv": [
+        "45000000",
+        "45214220",
+        "45214220",
+        "45262670",
+        "45441000",
+        "45421160",
+        "45421132",
+        "45421131",
+        "45421130",
+        "45421100"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.55,
+      "confidence": 0.55,
+      "band": "HOT",
+      "evidence": {
+        "project_text": false,
+        "project_cpv": true,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "structural",
+          "painting",
+          "windows_doors"
+        ],
+        "construction_cpv": [
+          "45000000",
+          "45214220",
+          "45214220",
+          "45262670",
+          "45441000",
+          "45421160",
+          "45421132",
+          "45421131",
+          "45421130",
+          "45421100"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-871136-2026",
+      "notice_id": "871136-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871136-2026",
+      "published": "2026-12-16+01:00",
+      "title": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade)",
+      "description": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade) Grundschulverband Huglfing ['DE21N', 'DEU', 'DE21N', 'DEU']",
+      "authority": "Grundschulverband Huglfing",
+      "city": "Huglfing",
+      "region": "",
+      "country": "DEU",
+      "project_type": "school",
+      "trades": [
+        "roof",
+        "facade",
+        "windows_doors",
+        "painting"
+      ],
+      "cpv": [
+        "45422000",
+        "45443000",
+        "45261300",
+        "45422000",
+        "45443000",
+        "45261300"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.85,
+      "confidence": 0.85,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": false,
+        "trade_text": [
+          "roof",
+          "facade"
+        ],
+        "trade_cpv": [
+          "windows_doors",
+          "painting",
+          "roof"
+        ],
+        "construction_cpv": [
+          "45422000",
+          "45443000",
+          "45261300",
+          "45422000",
+          "45443000",
+          "45261300"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-874283-2026",
       "notice_id": "874283-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/874283-2026",
@@ -935,83 +1022,133 @@
       }
     },
     {
-      "source_id": "TED-871727-2026",
-      "notice_id": "871727-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871727-2026",
+      "source_id": "TED-873778-2026",
+      "notice_id": "873778-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/873778-2026",
       "published": "2026-12-16+01:00",
-      "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
-      "description": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B) Deutsches Zentrum für Luft- und Raumfahrt e. V. ['DE911', 'DEU', 'DE911', 'DEU']",
-      "authority": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
-      "city": "Braunschweig",
+      "title": "338-2 Vorgehängte Metallfassaden",
+      "description": "338-2 Vorgehängte Metallfassaden Stadt Geretsried ['DE216', 'DEU', 'DE216', 'DEU']",
+      "authority": "Stadt Geretsried",
+      "city": "Geretsried",
       "region": "",
       "country": "DEU",
-      "project_type": "public_space",
+      "project_type": "university_research",
       "trades": [
-        "landscaping",
-        "earthworks",
-        "demolition",
-        "roadworks",
+        "facade",
+        "painting",
         "structural",
-        "fencing"
+        "insulation"
       ],
       "cpv": [
-        "45112400",
-        "45113000",
-        "45111100",
-        "45112700",
-        "45232453",
-        "45232450",
-        "45233222",
-        "45262620",
-        "45341000",
-        "45112400",
-        "45113000",
-        "45111100",
-        "45112700",
-        "45232453",
-        "45232450",
-        "45233222",
-        "45262620",
-        "45341000"
+        "45000000",
+        "45214220",
+        "45214220",
+        "45443000",
+        "45262670",
+        "45321000"
       ],
       "phase": "tender",
       "score": 100,
       "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
+      "classification_confidence": 0.55,
+      "confidence": 0.55,
+      "band": "HOT",
+      "evidence": {
+        "project_text": false,
+        "project_cpv": true,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "painting",
+          "structural",
+          "insulation"
+        ],
+        "construction_cpv": [
+          "45000000",
+          "45214220",
+          "45214220",
+          "45443000",
+          "45262670",
+          "45321000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-874336-2026",
+      "notice_id": "874336-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/874336-2026",
+      "published": "2026-12-16+01:00",
+      "title": "VE60+VE61_Außenanlagen (Tiefbau + Ansaat/Bepflanzung)_Generalsanierung Grundschule Rain_Frei- und Verkehrsanlagenplanung",
+      "description": "VE60+VE61_Außenanlagen (Tiefbau + Ansaat/Bepflanzung)_Generalsanierung Grundschule Rain_Frei- und Verkehrsanlagenplanung Stadt Rain für Schulverband Rain (Grundschule) ['DE27D', 'DEU', 'DE27D', 'DEU']",
+      "authority": "Stadt Rain für Schulverband Rain (Grundschule)",
+      "city": "Rain",
+      "region": "",
+      "country": "DEU",
+      "project_type": "school",
+      "trades": [
+        "earthworks",
+        "landscaping",
+        "demolition",
+        "roadworks"
+      ],
+      "cpv": [
+        "45112700",
+        "45112710",
+        "45110000",
+        "45232410",
+        "45233120",
+        "45233253",
+        "77310000",
+        "45233222",
+        "45232450",
+        "45112700",
+        "45112710",
+        "45110000",
+        "45232410",
+        "45233120",
+        "45233253",
+        "77310000",
+        "45233222",
+        "45232450"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.85,
+      "confidence": 0.85,
       "band": "HOT",
       "evidence": {
         "project_text": true,
         "project_cpv": true,
         "trade_text": [
+          "earthworks",
           "landscaping"
         ],
         "trade_cpv": [
           "earthworks",
           "demolition",
-          "roadworks",
-          "structural",
-          "fencing"
+          "roadworks"
         ],
         "construction_cpv": [
-          "45112400",
-          "45113000",
-          "45111100",
           "45112700",
-          "45232453",
-          "45232450",
+          "45112710",
+          "45110000",
+          "45232410",
+          "45233120",
+          "45233253",
           "45233222",
-          "45262620",
-          "45341000",
-          "45112400",
-          "45113000",
-          "45111100",
+          "45232450",
           "45112700",
-          "45232453",
-          "45232450",
+          "45112710",
+          "45110000",
+          "45232410",
+          "45233120",
+          "45233253",
           "45233222",
-          "45262620",
-          "45341000"
+          "45232450"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -1243,133 +1380,83 @@
       }
     },
     {
-      "source_id": "TED-873778-2026",
-      "notice_id": "873778-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/873778-2026",
+      "source_id": "TED-871727-2026",
+      "notice_id": "871727-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871727-2026",
       "published": "2026-12-16+01:00",
-      "title": "338-2 Vorgehängte Metallfassaden",
-      "description": "338-2 Vorgehängte Metallfassaden Stadt Geretsried ['DE216', 'DEU', 'DE216', 'DEU']",
-      "authority": "Stadt Geretsried",
-      "city": "Geretsried",
+      "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
+      "description": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B) Deutsches Zentrum für Luft- und Raumfahrt e. V. ['DE911', 'DEU', 'DE911', 'DEU']",
+      "authority": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
+      "city": "Braunschweig",
       "region": "",
       "country": "DEU",
-      "project_type": "university_research",
+      "project_type": "public_space",
       "trades": [
-        "facade",
-        "painting",
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks",
         "structural",
-        "insulation"
+        "fencing"
       ],
       "cpv": [
-        "45000000",
-        "45214220",
-        "45214220",
-        "45443000",
-        "45262670",
-        "45321000"
+        "45112400",
+        "45113000",
+        "45111100",
+        "45112700",
+        "45232453",
+        "45232450",
+        "45233222",
+        "45262620",
+        "45341000",
+        "45112400",
+        "45113000",
+        "45111100",
+        "45112700",
+        "45232453",
+        "45232450",
+        "45233222",
+        "45262620",
+        "45341000"
       ],
       "phase": "tender",
       "score": 100,
       "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "painting",
-          "structural",
-          "insulation"
-        ],
-        "construction_cpv": [
-          "45000000",
-          "45214220",
-          "45214220",
-          "45443000",
-          "45262670",
-          "45321000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-874336-2026",
-      "notice_id": "874336-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/874336-2026",
-      "published": "2026-12-16+01:00",
-      "title": "VE60+VE61_Außenanlagen (Tiefbau + Ansaat/Bepflanzung)_Generalsanierung Grundschule Rain_Frei- und Verkehrsanlagenplanung",
-      "description": "VE60+VE61_Außenanlagen (Tiefbau + Ansaat/Bepflanzung)_Generalsanierung Grundschule Rain_Frei- und Verkehrsanlagenplanung Stadt Rain für Schulverband Rain (Grundschule) ['DE27D', 'DEU', 'DE27D', 'DEU']",
-      "authority": "Stadt Rain für Schulverband Rain (Grundschule)",
-      "city": "Rain",
-      "region": "",
-      "country": "DEU",
-      "project_type": "school",
-      "trades": [
-        "earthworks",
-        "landscaping",
-        "demolition",
-        "roadworks"
-      ],
-      "cpv": [
-        "45112700",
-        "45112710",
-        "45110000",
-        "45232410",
-        "45233120",
-        "45233253",
-        "77310000",
-        "45233222",
-        "45232450",
-        "45112700",
-        "45112710",
-        "45110000",
-        "45232410",
-        "45233120",
-        "45233253",
-        "77310000",
-        "45233222",
-        "45232450"
-      ],
-      "phase": "award",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.85,
-      "confidence": 0.85,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
       "band": "HOT",
       "evidence": {
         "project_text": true,
         "project_cpv": true,
         "trade_text": [
-          "earthworks",
           "landscaping"
         ],
         "trade_cpv": [
           "earthworks",
           "demolition",
-          "roadworks"
+          "roadworks",
+          "structural",
+          "fencing"
         ],
         "construction_cpv": [
+          "45112400",
+          "45113000",
+          "45111100",
           "45112700",
-          "45112710",
-          "45110000",
-          "45232410",
-          "45233120",
-          "45233253",
-          "45233222",
+          "45232453",
           "45232450",
-          "45112700",
-          "45112710",
-          "45110000",
-          "45232410",
-          "45233120",
-          "45233253",
           "45233222",
-          "45232450"
+          "45262620",
+          "45341000",
+          "45112400",
+          "45113000",
+          "45111100",
+          "45112700",
+          "45232453",
+          "45232450",
+          "45233222",
+          "45262620",
+          "45341000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -2075,6 +2162,65 @@
       }
     },
     {
+      "source_id": "TED-864008-2026",
+      "notice_id": "864008-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026",
+      "published": "2026-12-11+01:00",
+      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
+      "description": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH ['DE725', 'DEU', 'DE725', 'DEU']",
+      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
+      "city": "Alsfeld",
+      "region": "",
+      "country": "DEU",
+      "project_type": "hospital",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "cpv": [
+        "45262670",
+        "45421100",
+        "45421143",
+        "45441000",
+        "45262670",
+        "45421100",
+        "45421143",
+        "45441000"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": false,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "structural",
+          "windows_doors",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45262670",
+          "45421100",
+          "45421143",
+          "45441000",
+          "45262670",
+          "45421100",
+          "45421143",
+          "45441000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-863873-2026",
       "notice_id": "863873-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/863873-2026",
@@ -2147,65 +2293,6 @@
           "45422000",
           "45262320",
           "45442100"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-864008-2026",
-      "notice_id": "864008-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026",
-      "published": "2026-12-11+01:00",
-      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
-      "description": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH ['DE725', 'DEU', 'DE725', 'DEU']",
-      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
-      "city": "Alsfeld",
-      "region": "",
-      "country": "DEU",
-      "project_type": "hospital",
-      "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "cpv": [
-        "45262670",
-        "45421100",
-        "45421143",
-        "45441000",
-        "45262670",
-        "45421100",
-        "45421143",
-        "45441000"
-      ],
-      "phase": "award",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": false,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "windows_doors",
-          "painting"
-        ],
-        "construction_cpv": [
-          "45262670",
-          "45421100",
-          "45421143",
-          "45441000",
-          "45262670",
-          "45421100",
-          "45421143",
-          "45441000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -2356,6 +2443,69 @@
       }
     },
     {
+      "source_id": "TED-858749-2026",
+      "notice_id": "858749-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026",
+      "published": "2026-12-10+01:00",
+      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
+      "description": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt Landratsamt Ilm-Kreis ['DEG0T', 'DEU', 'DEG0T', 'DEU']",
+      "authority": "Landratsamt Ilm-Kreis",
+      "city": "Arnstadt",
+      "region": "",
+      "country": "DEU",
+      "project_type": "sports_leisure",
+      "trades": [
+        "structural",
+        "electrical",
+        "roof",
+        "earthworks"
+      ],
+      "cpv": [
+        "45223220",
+        "45223000",
+        "45312310",
+        "45261420",
+        "45112420",
+        "45223220",
+        "45223000",
+        "45312310",
+        "45261420",
+        "45112420"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "structural"
+        ],
+        "trade_cpv": [
+          "electrical",
+          "roof",
+          "earthworks"
+        ],
+        "construction_cpv": [
+          "45223220",
+          "45223000",
+          "45312310",
+          "45261420",
+          "45112420",
+          "45223220",
+          "45223000",
+          "45312310",
+          "45261420",
+          "45112420"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-858640-2026",
       "notice_id": "858640-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026",
@@ -2426,69 +2576,6 @@
           "45233120",
           "45233120",
           "45233120"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-858749-2026",
-      "notice_id": "858749-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026",
-      "published": "2026-12-10+01:00",
-      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
-      "description": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt Landratsamt Ilm-Kreis ['DEG0T', 'DEU', 'DEG0T', 'DEU']",
-      "authority": "Landratsamt Ilm-Kreis",
-      "city": "Arnstadt",
-      "region": "",
-      "country": "DEU",
-      "project_type": "sports_leisure",
-      "trades": [
-        "structural",
-        "electrical",
-        "roof",
-        "earthworks"
-      ],
-      "cpv": [
-        "45223220",
-        "45223000",
-        "45312310",
-        "45261420",
-        "45112420",
-        "45223220",
-        "45223000",
-        "45312310",
-        "45261420",
-        "45112420"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "structural"
-        ],
-        "trade_cpv": [
-          "electrical",
-          "roof",
-          "earthworks"
-        ],
-        "construction_cpv": [
-          "45223220",
-          "45223000",
-          "45312310",
-          "45261420",
-          "45112420",
-          "45223220",
-          "45223000",
-          "45312310",
-          "45261420",
-          "45112420"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -3007,53 +3094,6 @@
           "45233000",
           "45112700",
           "45343100"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-851403-2026",
-      "notice_id": "851403-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/851403-2026",
-      "published": "2026-12-08+01:00",
-      "title": "Neubau S-Bahn Werk München-Langwied: Rückbau Verkehrsanlage, Hochbau, Tiefbau inkl. TGA (VE 2.2)",
-      "description": "Neubau S-Bahn Werk München-Langwied: Rückbau Verkehrsanlage, Hochbau, Tiefbau inkl. TGA (VE 2.2) DB Regio AG (Bukr 12) ['DE212', 'DEU', 'DE212', 'DEU']",
-      "authority": "DB Regio AG (Bukr 12)",
-      "city": "München",
-      "region": "",
-      "country": "DEU",
-      "project_type": "road",
-      "trades": [
-        "hvac",
-        "earthworks",
-        "demolition",
-        "finishing"
-      ],
-      "cpv": [
-        "45454000",
-        "45454000"
-      ],
-      "phase": "award",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": false,
-        "trade_text": [
-          "hvac",
-          "earthworks",
-          "demolition"
-        ],
-        "trade_cpv": [
-          "finishing"
-        ],
-        "construction_cpv": [
-          "45454000",
-          "45454000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
