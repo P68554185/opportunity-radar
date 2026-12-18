@@ -1,69 +1,74 @@
 {
-  "observed_at": "2026-12-17T11:37:40.925955+00:00",
+  "observed_at": "2026-12-18T11:13:26.546743+00:00",
   "sources": [
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26322/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26322/",
-      "content_sha256": "82310e18ceb5c472790632b789c25d9587faa7d6e4a306d92288f46439be3456",
+      "content_sha256": "25d2602e5082971b48eefadeb3e32d084a9aaf5a9c021f6924372f999594b5d0",
       "records": 13
     },
     {
       "source_url": "https://hibb.hamburg.de/2026/08/18/planungsdaten-fuer-das-neue-schuljahr-2026-27/",
       "status": "verified",
       "verified_from": "https://hibb.hamburg.de/2026/08/18/planungsdaten-fuer-das-neue-schuljahr-2026-27/",
-      "content_sha256": "8563d9f1a6991dbc09cd215ae6ffca3adc3844b6cdef8ec2a3a0f26ad6f0fc80",
+      "content_sha256": "b1d5644697b3134f0205795ccf2d457d30521c87ca0ad929e5885afeb7fb2de5",
       "records": 6
     },
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26254/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26254/",
-      "content_sha256": "bf15df1ebf9f90310d8415e45d948c4c14999a15c988ae2a0f2741e1692736f8",
+      "content_sha256": "11660b1fc3109985eec01c7bed6f484aada8e74a079a4003cf714fcae8db3b3b",
       "records": 27
     },
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26282/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26282/",
-      "content_sha256": "d2dc51c07e69bbd4a7b6fd8f00e798a9789ef19f03c804c1f9aaf1af10131f4a",
+      "content_sha256": "f1bf638dc65870579820d3125b97ef3135ff404f76d12740d701cdaba653c68b",
       "records": 2
     },
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26283/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26283/",
-      "content_sha256": "c9b0d09e83f6831978d5ff86552e92b728daa65945ff8691a3d649df10ea3666",
+      "content_sha256": "7de4de3d172005fbc871ebe90db05b7e296cbb84ce8be73f39d2f5814bafbb4e",
       "records": 1
     },
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26298/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26298/",
-      "content_sha256": "112083f418224711548a6c9d6306ee43ab9aedccbbcc368196b61ea9c1561e0f",
+      "content_sha256": "eb7f7ab0b654932767d92b63a1788f321dfeafc29700d79d1fcc766956433ab2",
       "records": 2
     },
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26297/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26297/",
-      "content_sha256": "f9469859a91e2859edbbc788c63c5206191ef725d3a4fa887d07dda92aaab6cd",
+      "content_sha256": "48fa38beac99c0ac42bad1689cccd58d6132525ee4b239309950cacb481dcb9c",
       "records": 3
     },
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26314/",
       "status": "verified",
       "verified_from": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26314/",
-      "content_sha256": "c76254b1c018afa2542ccdd669513436277775a3947e61f0f155452be86be050",
+      "content_sha256": "b1b5f7f9f8f80c3e95b38f01ffe70d31e346af6f7e66d8cf402dede0f65bdbc7",
       "records": 2
+    },
+    {
+      "source_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/pressemeldungen",
+      "status": "discovery_failed",
+      "reason": "URLError"
     }
   ],
   "review_queue": [
     {
       "source_url": "https://www.stmfh.bayern.de/aktuelles/pressemitteilungen/",
       "reason": "index_observation",
-      "links_seen": 616,
-      "construction_headlines": 28,
+      "links_seen": 617,
+      "construction_headlines": 27,
       "sample_construction_links": [
         "/kommunaler_finanzausgleich/krankenhausfoerderung/",
         "/kommunaler_finanzausgleich/hochbauten/",
@@ -93,17 +98,6 @@
     {
       "source_url": "https://www.stmfh.bayern.de/internet/stmf/aktuelles/pressemitteilungen/26305/",
       "reason": "unsupported_or_unqualified_document_layout"
-    },
-    {
-      "source_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/pressemeldungen",
-      "reason": "index_observation",
-      "links_seen": 526,
-      "construction_headlines": 15,
-      "sample_construction_links": [
-        "/politik-und-verwaltung/behoerden/bsfb",
-        "/politik-und-verwaltung/behoerden/bsfb/schulen",
-        "/politik-und-verwaltung/behoerden/bsfb/familie"
-      ]
     }
   ]
 }

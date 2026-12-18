@@ -1,56 +1,56 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9731,
-  "classification_rate_pct": 97.3,
+  "classified_opportunities": 9720,
+  "classification_rate_pct": 97.2,
   "bands": {
-    "EARLY": 2432,
-    "UPCOMING": 5638,
-    "HOT": 1661
+    "UPCOMING": 5622,
+    "EARLY": 2450,
+    "HOT": 1648
   },
   "project_types": [
     [
       "unclassified_project",
-      3628
+      3644
     ],
     [
       "school",
-      1415
+      1416
     ],
     [
       "rail",
-      766
+      762
     ],
     [
       "water_wastewater",
-      425
+      421
     ],
     [
       "bridge",
-      375
+      374
     ],
     [
       "civil_engineering",
       328
     ],
     [
-      "road",
-      309
+      "industrial",
+      306
     ],
     [
-      "industrial",
-      307
+      "road",
+      304
     ],
     [
       "administration",
-      297
+      292
     ],
     [
       "sports_leisure",
-      270
+      271
     ],
     [
       "university_research",
-      233
+      229
     ],
     [
       "hospital",
@@ -58,109 +58,109 @@
     ],
     [
       "public_building",
-      199
+      201
     ],
     [
       "kindergarten",
-      198
+      194
     ],
     [
       "fire_station",
-      163
+      164
     ],
     [
       "energy",
-      143
+      140
     ],
     [
       "public_space",
-      139
+      136
     ],
     [
       "residential",
-      101
+      98
     ],
     [
       "care_social",
-      91
+      95
     ],
     [
       "infrastructure",
-      71
+      70
     ],
     [
       "commercial",
-      50
+      52
     ]
   ],
   "trades": [
     [
       "structural",
-      1747
+      1750
     ],
     [
       "electrical",
-      1521
+      1514
     ],
     [
       "windows_doors",
-      1341
+      1344
     ],
     [
       "hvac",
-      1018
+      1022
     ],
     [
       "earthworks",
-      873
+      868
     ],
     [
       "railworks",
-      762
+      764
     ],
     [
       "flooring",
-      689
+      680
     ],
     [
       "demolition",
-      621
+      624
     ],
     [
       "painting",
-      605
+      602
     ],
     [
       "insulation",
-      524
+      523
     ],
     [
       "roof",
-      519
+      515
     ],
     [
       "roadworks",
-      486
+      481
     ],
     [
       "plumbing",
-      416
+      424
     ],
     [
       "facade",
-      359
+      363
     ],
     [
       "drywall",
-      316
+      319
     ],
     [
       "landscaping",
-      307
+      296
     ],
     [
       "fire_protection",
-      242
+      240
     ],
     [
       "plastering",
@@ -168,84 +168,156 @@
     ],
     [
       "elevator",
-      124
+      121
     ],
     [
       "finishing",
-      88
+      89
     ],
     [
       "sewer_pipe",
-      85
-    ],
-    [
-      "fencing",
       82
     ],
     [
+      "fencing",
+      80
+    ],
+    [
       "solar_energy",
-      77
+      76
     ],
     [
       "building_services",
-      43
+      42
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 230
+      "count": 235
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2384
+      "count": 2397
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2482
+      "count": 2465
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4151
+      "count": 4140
     },
     {
       "from": 90,
       "to": 99,
-      "count": 322
+      "count": 324
     },
     {
       "from": 100,
       "to": 100,
-      "count": 162
+      "count": 159
     }
   ],
   "quality_flags": {
-    "project_type_only": 1075,
-    "trade_only": 3628,
-    "project_and_trade": 5028,
-    "opportunity_score_85_plus": 1661
+    "project_type_only": 1070,
+    "trade_only": 3644,
+    "project_and_trade": 5006,
+    "opportunity_score_85_plus": 1648
   },
   "sample_top": [
     {
-      "source_id": "TED-878831-2026",
-      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
-      "authority": "Stadt Datteln",
-      "city": "Datteln",
-      "project_type": "civil_engineering",
+      "source_id": "TED-883086-2026",
+      "title": "Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121",
+      "authority": "DB Station&Service AG (Bukr 11)",
+      "city": "Lübeck",
+      "project_type": "rail",
       "trades": [
-        "windows_doors",
-        "facade",
+        "railworks",
+        "earthworks",
+        "roof",
         "structural",
-        "painting"
+        "electrical",
+        "plumbing",
+        "finishing"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/883086-2026"
+    },
+    {
+      "source_id": "TED-883905-2026",
+      "title": "26S80166, FlPl Wunstorf, Tower und Flugsicherungsgebäude, Erweiterte Fassadenarbeiten",
+      "authority": "Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen",
+      "city": "Wunstorf",
+      "project_type": "civil_engineering",
+      "trades": [
+        "facade",
+        "painting",
+        "windows_doors",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/883905-2026"
+    },
+    {
+      "source_id": "TED-882962-2026",
+      "title": "TO 1.2 / TO 1.5 Rückbau Bestandsdeiche / Aushub Sekundäraue TO 3.2 HWSA Ringleben-Ost, Abschnitt Süd",
+      "authority": "Freistaat Thüringen c/o Thüringer Landgesellschaft mbH",
+      "city": "Ringleben",
+      "project_type": "road",
+      "trades": [
+        "earthworks",
+        "demolition",
+        "structural",
+        "roadworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/882962-2026"
+    },
+    {
+      "source_id": "TED-880951-2026",
+      "title": "Bauleistung Komplex Eilenburg; ESTW Eilenburg, Spurplananpassung und Vst Eilenburg",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Eilenburg",
+      "project_type": "rail",
+      "trades": [
+        "railworks",
+        "roof",
+        "electrical",
+        "finishing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/880951-2026"
+    },
+    {
+      "source_id": "TED-878734-2026",
+      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
+      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
+      "city": "Kaiserslautern",
+      "project_type": "water_wastewater",
+      "trades": [
+        "earthworks",
+        "plumbing",
+        "roadworks",
+        "sewer_pipe",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
     },
     {
       "source_id": "TED-879687-2026",
@@ -265,22 +337,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026"
     },
     {
-      "source_id": "TED-878734-2026",
-      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
-      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
-      "city": "Kaiserslautern",
-      "project_type": "water_wastewater",
+      "source_id": "TED-878831-2026",
+      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
+      "authority": "Stadt Datteln",
+      "city": "Datteln",
+      "project_type": "civil_engineering",
       "trades": [
-        "earthworks",
-        "plumbing",
-        "roadworks",
-        "sewer_pipe",
-        "electrical"
+        "windows_doors",
+        "facade",
+        "structural",
+        "painting"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026"
     },
     {
       "source_id": "TED-871609-2026",
@@ -367,76 +438,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/873964-2026"
-    },
-    {
-      "source_id": "TED-874588-2026",
-      "title": "Will: KA Merzhausen",
-      "authority": "Gemeinde Willingshausen",
-      "city": "Willingshausen OT Merzhausen",
-      "project_type": "energy",
-      "trades": [
-        "building_services",
-        "electrical",
-        "hvac",
-        "structural",
-        "plumbing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/874588-2026"
-    },
-    {
-      "source_id": "TED-872866-2026",
-      "title": "332-1 Pfosten-Riegel-Fassaden",
-      "authority": "Stadt Geretsried",
-      "city": "Geretsried",
-      "project_type": "university_research",
-      "trades": [
-        "facade",
-        "structural",
-        "painting",
-        "windows_doors"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/872866-2026"
-    },
-    {
-      "source_id": "TED-871136-2026",
-      "title": "Neubau Grund- und Mittelschule Huglfing,Zimmer- und Spenglerarbeiten (Fassade)",
-      "authority": "Grundschulverband Huglfing",
-      "city": "Huglfing",
-      "project_type": "school",
-      "trades": [
-        "roof",
-        "facade",
-        "windows_doors",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871136-2026"
-    },
-    {
-      "source_id": "TED-871432-2026",
-      "title": "Neubau Feuerwehr Obernwöhren - Gebäudearbeiten",
-      "authority": "Stadt Stadthagen",
-      "city": "Stadthagen",
-      "project_type": "industrial",
-      "trades": [
-        "roof",
-        "electrical",
-        "hvac",
-        "plumbing",
-        "windows_doors"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871432-2026"
     }
   ]
 }
