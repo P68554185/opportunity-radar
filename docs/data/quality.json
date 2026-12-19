@@ -1,11 +1,11 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9720,
+  "classified_opportunities": 9722,
   "classification_rate_pct": 97.2,
   "bands": {
-    "UPCOMING": 5622,
-    "EARLY": 2450,
-    "HOT": 1648
+    "UPCOMING": 5615,
+    "HOT": 1653,
+    "EARLY": 2454
   },
   "project_types": [
     [
@@ -14,15 +14,15 @@
     ],
     [
       "school",
-      1416
+      1413
     ],
     [
       "rail",
-      762
+      759
     ],
     [
       "water_wastewater",
-      421
+      414
     ],
     [
       "bridge",
@@ -30,15 +30,15 @@
     ],
     [
       "civil_engineering",
-      328
-    ],
-    [
-      "industrial",
-      306
+      334
     ],
     [
       "road",
-      304
+      309
+    ],
+    [
+      "industrial",
+      305
     ],
     [
       "administration",
@@ -46,11 +46,11 @@
     ],
     [
       "sports_leisure",
-      271
+      270
     ],
     [
       "university_research",
-      229
+      231
     ],
     [
       "hospital",
@@ -62,89 +62,89 @@
     ],
     [
       "kindergarten",
-      194
+      197
     ],
     [
       "fire_station",
-      164
+      168
     ],
     [
       "energy",
-      140
+      143
     ],
     [
       "public_space",
-      136
+      128
     ],
     [
       "residential",
-      98
+      101
     ],
     [
       "care_social",
-      95
+      94
     ],
     [
       "infrastructure",
-      70
+      71
     ],
     [
       "commercial",
-      52
+      51
     ]
   ],
   "trades": [
     [
       "structural",
-      1750
+      1748
     ],
     [
       "electrical",
-      1514
+      1517
     ],
     [
       "windows_doors",
-      1344
+      1342
     ],
     [
       "hvac",
-      1022
+      1018
     ],
     [
       "earthworks",
-      868
+      867
     ],
     [
       "railworks",
-      764
+      760
     ],
     [
       "flooring",
-      680
+      678
     ],
     [
       "demolition",
-      624
+      627
     ],
     [
       "painting",
-      602
+      606
     ],
     [
       "insulation",
-      523
+      525
     ],
     [
       "roof",
-      515
+      514
     ],
     [
       "roadworks",
-      481
+      484
     ],
     [
       "plumbing",
-      424
+      421
     ],
     [
       "facade",
@@ -152,39 +152,39 @@
     ],
     [
       "drywall",
-      319
+      321
     ],
     [
       "landscaping",
-      296
+      291
     ],
     [
       "fire_protection",
-      240
+      241
     ],
     [
       "plastering",
-      200
+      199
     ],
     [
       "elevator",
-      121
+      119
     ],
     [
       "finishing",
-      89
-    ],
-    [
-      "sewer_pipe",
-      82
+      87
     ],
     [
       "fencing",
-      80
+      82
+    ],
+    [
+      "sewer_pipe",
+      81
     ],
     [
       "solar_energy",
-      76
+      77
     ],
     [
       "building_services",
@@ -195,22 +195,22 @@
     {
       "from": 50,
       "to": 59,
-      "count": 235
+      "count": 232
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2397
+      "count": 2402
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2465
+      "count": 2472
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4140
+      "count": 4132
     },
     {
       "from": 90,
@@ -220,14 +220,14 @@
     {
       "from": 100,
       "to": 100,
-      "count": 159
+      "count": 160
     }
   ],
   "quality_flags": {
-    "project_type_only": 1070,
+    "project_type_only": 1079,
     "trade_only": 3644,
-    "project_and_trade": 5006,
-    "opportunity_score_85_plus": 1648
+    "project_and_trade": 4999,
+    "opportunity_score_85_plus": 1653
   },
   "sample_top": [
     {
@@ -302,22 +302,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/880951-2026"
     },
     {
-      "source_id": "TED-878734-2026",
-      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
-      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
-      "city": "Kaiserslautern",
-      "project_type": "water_wastewater",
+      "source_id": "TED-878831-2026",
+      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
+      "authority": "Stadt Datteln",
+      "city": "Datteln",
+      "project_type": "civil_engineering",
       "trades": [
-        "earthworks",
-        "plumbing",
-        "roadworks",
-        "sewer_pipe",
-        "electrical"
+        "windows_doors",
+        "facade",
+        "structural",
+        "painting"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026"
     },
     {
       "source_id": "TED-879687-2026",
@@ -337,21 +336,22 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026"
     },
     {
-      "source_id": "TED-878831-2026",
-      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
-      "authority": "Stadt Datteln",
-      "city": "Datteln",
-      "project_type": "civil_engineering",
+      "source_id": "TED-878734-2026",
+      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
+      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
+      "city": "Kaiserslautern",
+      "project_type": "water_wastewater",
       "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
+        "earthworks",
+        "plumbing",
+        "roadworks",
+        "sewer_pipe",
+        "electrical"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
     },
     {
       "source_id": "TED-871609-2026",
