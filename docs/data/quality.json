@@ -1,36 +1,36 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9722,
+  "classified_opportunities": 9725,
   "classification_rate_pct": 97.2,
   "bands": {
-    "UPCOMING": 5615,
-    "HOT": 1653,
-    "EARLY": 2454
+    "UPCOMING": 5619,
+    "HOT": 1664,
+    "EARLY": 2442
   },
   "project_types": [
     [
       "unclassified_project",
-      3644
+      3630
     ],
     [
       "school",
-      1413
+      1412
     ],
     [
       "rail",
-      759
+      766
     ],
     [
       "water_wastewater",
-      414
+      417
     ],
     [
       "bridge",
-      374
+      381
     ],
     [
       "civil_engineering",
-      334
+      335
     ],
     [
       "road",
@@ -38,15 +38,15 @@
     ],
     [
       "industrial",
-      305
+      307
     ],
     [
       "administration",
-      292
+      293
     ],
     [
       "sports_leisure",
-      270
+      268
     ],
     [
       "university_research",
@@ -54,27 +54,27 @@
     ],
     [
       "hospital",
-      223
+      229
     ],
     [
       "public_building",
-      201
+      198
     ],
     [
       "kindergarten",
-      197
+      194
     ],
     [
       "fire_station",
-      168
+      165
     ],
     [
       "energy",
-      143
+      141
     ],
     [
       "public_space",
-      128
+      133
     ],
     [
       "residential",
@@ -82,25 +82,25 @@
     ],
     [
       "care_social",
-      94
+      95
     ],
     [
       "infrastructure",
-      71
+      70
     ],
     [
       "commercial",
-      51
+      50
     ]
   ],
   "trades": [
     [
       "structural",
-      1748
+      1755
     ],
     [
       "electrical",
-      1517
+      1508
     ],
     [
       "windows_doors",
@@ -108,27 +108,27 @@
     ],
     [
       "hvac",
-      1018
+      1017
     ],
     [
       "earthworks",
-      867
+      876
     ],
     [
       "railworks",
-      760
+      768
     ],
     [
       "flooring",
-      678
+      681
     ],
     [
       "demolition",
-      627
+      632
     ],
     [
       "painting",
-      606
+      607
     ],
     [
       "insulation",
@@ -136,43 +136,43 @@
     ],
     [
       "roof",
-      514
+      511
     ],
     [
       "roadworks",
-      484
+      486
     ],
     [
       "plumbing",
-      421
+      416
     ],
     [
       "facade",
-      363
+      360
     ],
     [
       "drywall",
-      321
+      323
     ],
     [
       "landscaping",
-      291
+      298
     ],
     [
       "fire_protection",
-      241
+      239
     ],
     [
       "plastering",
-      199
+      200
     ],
     [
       "elevator",
-      119
+      123
     ],
     [
       "finishing",
-      87
+      89
     ],
     [
       "fencing",
@@ -180,54 +180,54 @@
     ],
     [
       "sewer_pipe",
-      81
+      80
     ],
     [
       "solar_energy",
-      77
+      79
     ],
     [
       "building_services",
-      42
+      41
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 232
+      "count": 234
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2402
+      "count": 2383
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2472
+      "count": 2476
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4132
+      "count": 4142
     },
     {
       "from": 90,
       "to": 99,
-      "count": 324
+      "count": 325
     },
     {
       "from": 100,
       "to": 100,
-      "count": 160
+      "count": 165
     }
   ],
   "quality_flags": {
-    "project_type_only": 1079,
-    "trade_only": 3644,
-    "project_and_trade": 4999,
-    "opportunity_score_85_plus": 1653
+    "project_type_only": 1077,
+    "trade_only": 3630,
+    "project_and_trade": 5018,
+    "opportunity_score_85_plus": 1664
   },
   "sample_top": [
     {
@@ -302,6 +302,24 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/880951-2026"
     },
     {
+      "source_id": "TED-878734-2026",
+      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
+      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
+      "city": "Kaiserslautern",
+      "project_type": "water_wastewater",
+      "trades": [
+        "earthworks",
+        "plumbing",
+        "roadworks",
+        "sewer_pipe",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
+    },
+    {
       "source_id": "TED-878831-2026",
       "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
       "authority": "Stadt Datteln",
@@ -334,24 +352,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026"
-    },
-    {
-      "source_id": "TED-878734-2026",
-      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
-      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
-      "city": "Kaiserslautern",
-      "project_type": "water_wastewater",
-      "trades": [
-        "earthworks",
-        "plumbing",
-        "roadworks",
-        "sewer_pipe",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
     },
     {
       "source_id": "TED-871609-2026",

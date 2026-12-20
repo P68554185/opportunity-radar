@@ -3,7 +3,7 @@
   "live_records": 10000,
   "enriched_records": 10000,
   "duplicate_source_records": 0,
-  "classified_opportunities": 9722,
+  "classified_opportunities": 9725,
   "lifecycle_candidates": 0,
   "opportunities": [
     {
@@ -320,6 +320,79 @@
       }
     },
     {
+      "source_id": "TED-878734-2026",
+      "notice_id": "878734-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026",
+      "published": "2026-12-17+01:00",
+      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
+      "description": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG ['DEB32', 'DEU', 'DEB32', 'DEU']",
+      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
+      "city": "Kaiserslautern",
+      "region": "",
+      "country": "DEU",
+      "project_type": "water_wastewater",
+      "trades": [
+        "earthworks",
+        "plumbing",
+        "roadworks",
+        "sewer_pipe",
+        "electrical"
+      ],
+      "cpv": [
+        "45112360",
+        "45232410",
+        "45233120",
+        "45232150",
+        "09323000",
+        "45314310",
+        "45112000",
+        "45112360",
+        "45232410",
+        "45233120",
+        "45232150",
+        "09323000",
+        "45314310",
+        "45112000"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.85,
+      "confidence": 0.85,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "earthworks",
+          "plumbing",
+          "roadworks",
+          "sewer_pipe"
+        ],
+        "trade_cpv": [
+          "earthworks",
+          "roadworks",
+          "electrical"
+        ],
+        "construction_cpv": [
+          "45112360",
+          "45232410",
+          "45233120",
+          "45232150",
+          "45314310",
+          "45112000",
+          "45112360",
+          "45232410",
+          "45233120",
+          "45232150",
+          "45314310",
+          "45112000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-878831-2026",
       "notice_id": "878831-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026",
@@ -446,79 +519,6 @@
           "45443000",
           "45261410",
           "45111100"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-878734-2026",
-      "notice_id": "878734-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026",
-      "published": "2026-12-17+01:00",
-      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
-      "description": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG ['DEB32', 'DEU', 'DEB32', 'DEU']",
-      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
-      "city": "Kaiserslautern",
-      "region": "",
-      "country": "DEU",
-      "project_type": "water_wastewater",
-      "trades": [
-        "earthworks",
-        "plumbing",
-        "roadworks",
-        "sewer_pipe",
-        "electrical"
-      ],
-      "cpv": [
-        "45112360",
-        "45232410",
-        "45233120",
-        "45232150",
-        "09323000",
-        "45314310",
-        "45112000",
-        "45112360",
-        "45232410",
-        "45233120",
-        "45232150",
-        "09323000",
-        "45314310",
-        "45112000"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.85,
-      "confidence": 0.85,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "earthworks",
-          "plumbing",
-          "roadworks",
-          "sewer_pipe"
-        ],
-        "trade_cpv": [
-          "earthworks",
-          "roadworks",
-          "electrical"
-        ],
-        "construction_cpv": [
-          "45112360",
-          "45232410",
-          "45233120",
-          "45232150",
-          "45314310",
-          "45112000",
-          "45112360",
-          "45232410",
-          "45233120",
-          "45232150",
-          "45314310",
-          "45112000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -1595,6 +1595,89 @@
       }
     },
     {
+      "source_id": "TED-871727-2026",
+      "notice_id": "871727-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/871727-2026",
+      "published": "2026-12-16+01:00",
+      "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
+      "description": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B) Deutsches Zentrum für Luft- und Raumfahrt e. V. ['DE911', 'DEU', 'DE911', 'DEU']",
+      "authority": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
+      "city": "Braunschweig",
+      "region": "",
+      "country": "DEU",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks",
+        "structural",
+        "fencing"
+      ],
+      "cpv": [
+        "45112400",
+        "45113000",
+        "45111100",
+        "45112700",
+        "45232453",
+        "45232450",
+        "45233222",
+        "45262620",
+        "45341000",
+        "45112400",
+        "45113000",
+        "45111100",
+        "45112700",
+        "45232453",
+        "45232450",
+        "45233222",
+        "45262620",
+        "45341000"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "landscaping"
+        ],
+        "trade_cpv": [
+          "earthworks",
+          "demolition",
+          "roadworks",
+          "structural",
+          "fencing"
+        ],
+        "construction_cpv": [
+          "45112400",
+          "45113000",
+          "45111100",
+          "45112700",
+          "45232453",
+          "45232450",
+          "45233222",
+          "45262620",
+          "45341000",
+          "45112400",
+          "45113000",
+          "45111100",
+          "45112700",
+          "45232453",
+          "45232450",
+          "45233222",
+          "45262620",
+          "45341000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-872627-2026",
       "notice_id": "872627-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/872627-2026",
@@ -2309,73 +2392,6 @@
       }
     },
     {
-      "source_id": "TED-866034-2026",
-      "notice_id": "866034-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/866034-2026",
-      "published": "2026-12-14+01:00",
-      "title": "PR Innenfassade",
-      "description": "PR Innenfassade Handwerkskammer Niederbayern-Oberpfalz ['DE221', 'DEU', 'DE221', 'DEU']",
-      "authority": "Handwerkskammer Niederbayern-Oberpfalz",
-      "city": "Landshut",
-      "region": "",
-      "country": "DEU",
-      "project_type": "civil_engineering",
-      "trades": [
-        "facade",
-        "structural",
-        "painting",
-        "windows_doors"
-      ],
-      "cpv": [
-        "45000000",
-        "45262670",
-        "45441000",
-        "45443000",
-        "45223210",
-        "45421131",
-        "45000000",
-        "45262670",
-        "45441000",
-        "45443000",
-        "45223210",
-        "45421131"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "painting",
-          "windows_doors"
-        ],
-        "construction_cpv": [
-          "45000000",
-          "45262670",
-          "45441000",
-          "45443000",
-          "45223210",
-          "45421131",
-          "45000000",
-          "45262670",
-          "45441000",
-          "45443000",
-          "45223210",
-          "45421131"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-866796-2026",
       "notice_id": "866796-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/866796-2026",
@@ -2878,69 +2894,6 @@
       }
     },
     {
-      "source_id": "TED-858749-2026",
-      "notice_id": "858749-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026",
-      "published": "2026-12-10+01:00",
-      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
-      "description": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt Landratsamt Ilm-Kreis ['DEG0T', 'DEU', 'DEG0T', 'DEU']",
-      "authority": "Landratsamt Ilm-Kreis",
-      "city": "Arnstadt",
-      "region": "",
-      "country": "DEU",
-      "project_type": "sports_leisure",
-      "trades": [
-        "structural",
-        "electrical",
-        "roof",
-        "earthworks"
-      ],
-      "cpv": [
-        "45223220",
-        "45223000",
-        "45312310",
-        "45261420",
-        "45112420",
-        "45223220",
-        "45223000",
-        "45312310",
-        "45261420",
-        "45112420"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "structural"
-        ],
-        "trade_cpv": [
-          "electrical",
-          "roof",
-          "earthworks"
-        ],
-        "construction_cpv": [
-          "45223220",
-          "45223000",
-          "45312310",
-          "45261420",
-          "45112420",
-          "45223220",
-          "45223000",
-          "45312310",
-          "45261420",
-          "45112420"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-858640-2026",
       "notice_id": "858640-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/858640-2026",
@@ -3017,6 +2970,69 @@
       }
     },
     {
+      "source_id": "TED-858749-2026",
+      "notice_id": "858749-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/858749-2026",
+      "published": "2026-12-10+01:00",
+      "title": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt",
+      "description": "Los 06 Rohbau - Ersatzneubau Dreifeldersporthalle Arnstadt Landratsamt Ilm-Kreis ['DEG0T', 'DEU', 'DEG0T', 'DEU']",
+      "authority": "Landratsamt Ilm-Kreis",
+      "city": "Arnstadt",
+      "region": "",
+      "country": "DEU",
+      "project_type": "sports_leisure",
+      "trades": [
+        "structural",
+        "electrical",
+        "roof",
+        "earthworks"
+      ],
+      "cpv": [
+        "45223220",
+        "45223000",
+        "45312310",
+        "45261420",
+        "45112420",
+        "45223220",
+        "45223000",
+        "45312310",
+        "45261420",
+        "45112420"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "structural"
+        ],
+        "trade_cpv": [
+          "electrical",
+          "roof",
+          "earthworks"
+        ],
+        "construction_cpv": [
+          "45223220",
+          "45223000",
+          "45312310",
+          "45261420",
+          "45112420",
+          "45223220",
+          "45223000",
+          "45312310",
+          "45261420",
+          "45112420"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-856263-2026",
       "notice_id": "856263-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/856263-2026",
@@ -3073,6 +3089,61 @@
           "45212190",
           "45320000",
           "45421132",
+          "45443000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-854737-2026",
+      "notice_id": "854737-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/854737-2026",
+      "published": "2026-12-09+01:00",
+      "title": "Generalsanierung Höhenfreibad Wartberg - Holzbau und Fassade",
+      "description": "Generalsanierung Höhenfreibad Wartberg - Holzbau und Fassade Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb ['DE129', 'DEU', 'DE129', 'DEU']",
+      "authority": "Stadt Pforzheim - Zentrale Vergabestelle/Zentraleinkauf_epvb",
+      "city": "Pforzheim",
+      "region": "",
+      "country": "DEU",
+      "project_type": "sports_leisure",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "cpv": [
+        "45422000",
+        "45223800",
+        "45443000",
+        "45422000",
+        "45223800",
+        "45443000"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "facade",
+          "structural"
+        ],
+        "trade_cpv": [
+          "windows_doors",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45422000",
+          "45223800",
+          "45443000",
+          "45422000",
+          "45223800",
           "45443000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
@@ -3376,6 +3447,93 @@
       }
     },
     {
+      "source_id": "TED-851136-2026",
+      "notice_id": "851136-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/851136-2026",
+      "published": "2026-12-08+01:00",
+      "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
+      "description": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B) Deutsches Zentrum für Luft- und Raumfahrt e. V. ['DE911', 'DEU', 'DE911', 'DEU']",
+      "authority": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
+      "city": "Braunschweig",
+      "region": "",
+      "country": "DEU",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks",
+        "structural",
+        "fencing"
+      ],
+      "cpv": [
+        "45112400",
+        "45112410",
+        "45113000",
+        "45111100",
+        "45112700",
+        "45232453",
+        "45232450",
+        "45233222",
+        "45262620",
+        "45341000",
+        "45112400",
+        "45112410",
+        "45113000",
+        "45111100",
+        "45112700",
+        "45232453",
+        "45232450",
+        "45233222",
+        "45262620",
+        "45341000"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "landscaping"
+        ],
+        "trade_cpv": [
+          "earthworks",
+          "demolition",
+          "roadworks",
+          "structural",
+          "fencing"
+        ],
+        "construction_cpv": [
+          "45112400",
+          "45112410",
+          "45113000",
+          "45111100",
+          "45112700",
+          "45232453",
+          "45232450",
+          "45233222",
+          "45262620",
+          "45341000",
+          "45112400",
+          "45112410",
+          "45113000",
+          "45111100",
+          "45112700",
+          "45232453",
+          "45232450",
+          "45233222",
+          "45262620",
+          "45341000"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-853470-2026",
       "notice_id": "853470-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/853470-2026",
@@ -3527,148 +3685,6 @@
       }
     },
     {
-      "source_id": "TED-851136-2026",
-      "notice_id": "851136-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/851136-2026",
-      "published": "2026-12-08+01:00",
-      "title": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B)",
-      "description": "DLR Standort Braunschweig, Sanierung Geb. 106, Außenanlagen (26-0350_B) Deutsches Zentrum für Luft- und Raumfahrt e. V. ['DE911', 'DEU', 'DE911', 'DEU']",
-      "authority": "Deutsches Zentrum für Luft- und Raumfahrt e. V.",
-      "city": "Braunschweig",
-      "region": "",
-      "country": "DEU",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "demolition",
-        "roadworks",
-        "structural",
-        "fencing"
-      ],
-      "cpv": [
-        "45112400",
-        "45112410",
-        "45113000",
-        "45111100",
-        "45112700",
-        "45232453",
-        "45232450",
-        "45233222",
-        "45262620",
-        "45341000",
-        "45112400",
-        "45112410",
-        "45113000",
-        "45111100",
-        "45112700",
-        "45232453",
-        "45232450",
-        "45233222",
-        "45262620",
-        "45341000"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "landscaping"
-        ],
-        "trade_cpv": [
-          "earthworks",
-          "demolition",
-          "roadworks",
-          "structural",
-          "fencing"
-        ],
-        "construction_cpv": [
-          "45112400",
-          "45112410",
-          "45113000",
-          "45111100",
-          "45112700",
-          "45232453",
-          "45232450",
-          "45233222",
-          "45262620",
-          "45341000",
-          "45112400",
-          "45112410",
-          "45113000",
-          "45111100",
-          "45112700",
-          "45232453",
-          "45232450",
-          "45233222",
-          "45262620",
-          "45341000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-847933-2026",
-      "notice_id": "847933-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/847933-2026",
-      "published": "2026-12-07+01:00",
-      "title": "Sanierung 3-fach Sporthalle Gescher - Metallbauarbeiten - Fassaden,- Fenster- und Sonnenschutzelemente",
-      "description": "Sanierung 3-fach Sporthalle Gescher - Metallbauarbeiten - Fassaden,- Fenster- und Sonnenschutzelemente Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher ['DEA34', 'DEU', 'DEA34', 'DEU']",
-      "authority": "Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher",
-      "city": "Gescher",
-      "region": "",
-      "country": "DEU",
-      "project_type": "sports_leisure",
-      "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
-      ],
-      "cpv": [
-        "45262670",
-        "45441000",
-        "45212190",
-        "45262670",
-        "45441000",
-        "45212190"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "windows_doors",
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "painting"
-        ],
-        "construction_cpv": [
-          "45262670",
-          "45441000",
-          "45212190",
-          "45262670",
-          "45441000",
-          "45212190"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-847977-2026",
       "notice_id": "847977-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/847977-2026",
@@ -3756,6 +3772,61 @@
       }
     },
     {
+      "source_id": "TED-847933-2026",
+      "notice_id": "847933-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/847933-2026",
+      "published": "2026-12-07+01:00",
+      "title": "Sanierung 3-fach Sporthalle Gescher - Metallbauarbeiten - Fassaden,- Fenster- und Sonnenschutzelemente",
+      "description": "Sanierung 3-fach Sporthalle Gescher - Metallbauarbeiten - Fassaden,- Fenster- und Sonnenschutzelemente Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher ['DEA34', 'DEU', 'DEA34', 'DEU']",
+      "authority": "Kommunale Dienstleistungsgesellschaft mbH (KDG) im Namen und für Rechnung der Stadt Gescher",
+      "city": "Gescher",
+      "region": "",
+      "country": "DEU",
+      "project_type": "sports_leisure",
+      "trades": [
+        "windows_doors",
+        "facade",
+        "structural",
+        "painting"
+      ],
+      "cpv": [
+        "45262670",
+        "45441000",
+        "45212190",
+        "45262670",
+        "45441000",
+        "45212190"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "windows_doors",
+          "facade"
+        ],
+        "trade_cpv": [
+          "structural",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45262670",
+          "45441000",
+          "45212190",
+          "45262670",
+          "45441000",
+          "45212190"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
       "source_id": "TED-848132-2026",
       "notice_id": "848132-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/848132-2026",
@@ -3821,93 +3892,6 @@
           "45262620",
           "45232410",
           "45112500"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
-      "source_id": "TED-843714-2026",
-      "notice_id": "843714-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/843714-2026",
-      "published": "2026-12-04+01:00",
-      "title": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten",
-      "description": "Feuerwehrtechnische Zentrale Ebergötzen, Neubau - VE 502 Landschaftsbau und Pflasterarbeiten Landkreis Göttingen ['DE91C', 'DEU', 'DE91C', 'DEU']",
-      "authority": "Landkreis Göttingen",
-      "city": "Ebergötzen",
-      "region": "",
-      "country": "DEU",
-      "project_type": "road",
-      "trades": [
-        "landscaping",
-        "earthworks",
-        "roadworks",
-        "fencing"
-      ],
-      "cpv": [
-        "45112700",
-        "45000000",
-        "45112500",
-        "45112700",
-        "45112710",
-        "45112730",
-        "45233222",
-        "45233250",
-        "45236000",
-        "45342000",
-        "77300000",
-        "77310000",
-        "45112700",
-        "45000000",
-        "45112500",
-        "45112700",
-        "45112710",
-        "45112730",
-        "45233222",
-        "45233250",
-        "45236000",
-        "45342000",
-        "77300000",
-        "77310000"
-      ],
-      "phase": "tender",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
-      "band": "HOT",
-      "evidence": {
-        "project_text": false,
-        "project_cpv": true,
-        "trade_text": [
-          "landscaping"
-        ],
-        "trade_cpv": [
-          "earthworks",
-          "roadworks",
-          "fencing"
-        ],
-        "construction_cpv": [
-          "45112700",
-          "45000000",
-          "45112500",
-          "45112700",
-          "45112710",
-          "45112730",
-          "45233222",
-          "45233250",
-          "45236000",
-          "45342000",
-          "45112700",
-          "45000000",
-          "45112500",
-          "45112700",
-          "45112710",
-          "45112730",
-          "45233222",
-          "45233250",
-          "45236000",
-          "45342000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
