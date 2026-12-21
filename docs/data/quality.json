@@ -1,110 +1,110 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9725,
+  "classified_opportunities": 9724,
   "classification_rate_pct": 97.2,
   "bands": {
-    "UPCOMING": 5619,
-    "HOT": 1664,
-    "EARLY": 2442
+    "HOT": 1675,
+    "UPCOMING": 5639,
+    "EARLY": 2410
   },
   "project_types": [
     [
       "unclassified_project",
-      3630
+      3605
     ],
     [
       "school",
-      1412
+      1423
     ],
     [
       "rail",
-      766
+      757
     ],
     [
       "water_wastewater",
-      417
+      412
     ],
     [
       "bridge",
-      381
+      383
     ],
     [
       "civil_engineering",
-      335
+      341
     ],
     [
       "road",
-      309
+      319
     ],
     [
       "industrial",
-      307
+      311
     ],
     [
       "administration",
-      293
+      285
     ],
     [
       "sports_leisure",
-      268
-    ],
-    [
-      "university_research",
-      231
+      281
     ],
     [
       "hospital",
       229
     ],
     [
-      "public_building",
-      198
+      "university_research",
+      221
     ],
     [
       "kindergarten",
-      194
+      195
+    ],
+    [
+      "public_building",
+      192
     ],
     [
       "fire_station",
-      165
-    ],
-    [
-      "energy",
-      141
+      169
     ],
     [
       "public_space",
-      133
+      145
+    ],
+    [
+      "energy",
+      139
     ],
     [
       "residential",
-      101
+      103
     ],
     [
       "care_social",
-      95
+      89
     ],
     [
       "infrastructure",
-      70
+      72
     ],
     [
       "commercial",
-      50
+      53
     ]
   ],
   "trades": [
     [
       "structural",
-      1755
+      1740
     ],
     [
       "electrical",
-      1508
+      1525
     ],
     [
       "windows_doors",
-      1342
+      1353
     ],
     [
       "hvac",
@@ -112,23 +112,23 @@
     ],
     [
       "earthworks",
-      876
+      877
     ],
     [
       "railworks",
-      768
+      762
     ],
     [
       "flooring",
-      681
+      683
     ],
     [
       "demolition",
-      632
+      637
     ],
     [
       "painting",
-      607
+      612
     ],
     [
       "insulation",
@@ -136,100 +136,189 @@
     ],
     [
       "roof",
-      511
+      508
     ],
     [
       "roadworks",
-      486
+      504
     ],
     [
       "plumbing",
-      416
+      423
     ],
     [
       "facade",
-      360
+      355
     ],
     [
       "drywall",
-      323
+      315
     ],
     [
       "landscaping",
-      298
+      309
     ],
     [
       "fire_protection",
-      239
+      240
     ],
     [
       "plastering",
-      200
+      198
     ],
     [
       "elevator",
-      123
+      119
     ],
     [
       "finishing",
-      89
-    ],
-    [
-      "fencing",
-      82
+      88
     ],
     [
       "sewer_pipe",
-      80
+      87
+    ],
+    [
+      "fencing",
+      78
     ],
     [
       "solar_energy",
-      79
+      75
     ],
     [
       "building_services",
-      41
+      43
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 234
+      "count": 227
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2383
+      "count": 2362
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2476
+      "count": 2475
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4142
+      "count": 4162
     },
     {
       "from": 90,
       "to": 99,
-      "count": 325
+      "count": 339
     },
     {
       "from": 100,
       "to": 100,
-      "count": 165
+      "count": 159
     }
   ],
   "quality_flags": {
-    "project_type_only": 1077,
-    "trade_only": 3630,
-    "project_and_trade": 5018,
-    "opportunity_score_85_plus": 1664
+    "project_type_only": 1075,
+    "trade_only": 3605,
+    "project_and_trade": 5044,
+    "opportunity_score_85_plus": 1675
   },
   "sample_top": [
+    {
+      "source_id": "TED-888656-2026",
+      "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
+      "authority": "Magistrat der Stadt Kassel",
+      "city": "Kassel",
+      "project_type": "public_space",
+      "trades": [
+        "landscaping",
+        "sewer_pipe",
+        "roadworks",
+        "earthworks",
+        "fencing",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/888656-2026"
+    },
+    {
+      "source_id": "TED-885039-2026",
+      "title": "Holzbau BA2",
+      "authority": "Stadt Miltenberg",
+      "city": "Miltenberg",
+      "project_type": "civil_engineering",
+      "trades": [
+        "structural",
+        "windows_doors",
+        "roof",
+        "painting",
+        "flooring",
+        "insulation"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/885039-2026"
+    },
+    {
+      "source_id": "TED-885219-2026",
+      "title": "Modernisierung Freibad mit Neubau Technik-Sanitärgebäude-hier LV 06 Fensterbauarbeiten",
+      "authority": "Stadt Mellrichstadt",
+      "city": "Mellrichstadt",
+      "project_type": "sports_leisure",
+      "trades": [
+        "windows_doors",
+        "plumbing",
+        "earthworks",
+        "demolition"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/885219-2026"
+    },
+    {
+      "source_id": "TED-887826-2026",
+      "title": "WarnowQuartier - Gründung Verkehrsanlagen",
+      "authority": "Rostocker Gesellschaft für Stadterneuerung, Stadtentwicklung und Wohnungsbau mbH - Treuhänderische Projektsteuerin der Hanse- und Universitätsstadt Rostock",
+      "city": "Rostock",
+      "project_type": "road",
+      "trades": [
+        "roadworks",
+        "structural",
+        "demolition",
+        "earthworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/887826-2026"
+    },
+    {
+      "source_id": "TED-889689-2026",
+      "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
+      "authority": "Stadt Grafenwöhr",
+      "city": "Grafenwöhr",
+      "project_type": "administration",
+      "trades": [
+        "flooring",
+        "painting",
+        "windows_doors",
+        "earthworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/889689-2026"
+    },
     {
       "source_id": "TED-883086-2026",
       "title": "Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121",
@@ -352,92 +441,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026"
-    },
-    {
-      "source_id": "TED-871609-2026",
-      "title": "338-1 Vorgehängte Faserzementfassaden",
-      "authority": "Stadt Geretsried",
-      "city": "Geretsried",
-      "project_type": "university_research",
-      "trades": [
-        "facade",
-        "painting",
-        "structural",
-        "insulation"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871609-2026"
-    },
-    {
-      "source_id": "TED-872074-2026",
-      "title": "Dachdeckungs u Dachabdichtungsarbeiten 2",
-      "authority": "Staatliches Bauamt München 2",
-      "city": "München, Schillerstrasse 42",
-      "project_type": "industrial",
-      "trades": [
-        "roof",
-        "insulation",
-        "earthworks",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/872074-2026"
-    },
-    {
-      "source_id": "TED-870951-2026",
-      "title": "Neubau Zentralbau II, Pflasterarbeiten und Beläge",
-      "authority": "Klinikum St. Georg gGmbH",
-      "city": "Leipzig",
-      "project_type": "road",
-      "trades": [
-        "landscaping",
-        "roof",
-        "insulation",
-        "structural",
-        "roadworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/870951-2026"
-    },
-    {
-      "source_id": "TED-871221-2026",
-      "title": "Ersatzneubau Hallenbad Heißen - Vorhangfassade NT01+02",
-      "authority": "Mülheim an der Ruhr - ImmobilienService",
-      "city": "Mülheim an der Ruhr",
-      "project_type": "sports_leisure",
-      "trades": [
-        "facade",
-        "finishing",
-        "painting",
-        "insulation"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/871221-2026"
-    },
-    {
-      "source_id": "TED-873964-2026",
-      "title": "Sanierung Stadtbahnhof Tuttlingen - Putz- und Stuckarbeiten sowie WDVS",
-      "authority": "Stadt Tuttlingen",
-      "city": "Tuttlingen",
-      "project_type": "rail",
-      "trades": [
-        "facade",
-        "finishing",
-        "plastering",
-        "insulation"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/873964-2026"
     }
   ]
 }
