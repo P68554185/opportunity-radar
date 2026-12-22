@@ -1,28 +1,28 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9724,
+  "classified_opportunities": 9723,
   "classification_rate_pct": 97.2,
   "bands": {
-    "HOT": 1675,
-    "UPCOMING": 5639,
-    "EARLY": 2410
+    "EARLY": 2411,
+    "HOT": 1678,
+    "UPCOMING": 5634
   },
   "project_types": [
     [
       "unclassified_project",
-      3605
+      3606
     ],
     [
       "school",
-      1423
+      1429
     ],
     [
       "rail",
-      757
+      762
     ],
     [
       "water_wastewater",
-      412
+      417
     ],
     [
       "bridge",
@@ -30,137 +30,137 @@
     ],
     [
       "civil_engineering",
-      341
+      334
     ],
     [
       "road",
-      319
+      328
     ],
     [
       "industrial",
-      311
+      312
     ],
     [
       "administration",
-      285
+      283
     ],
     [
       "sports_leisure",
-      281
+      277
     ],
     [
       "hospital",
-      229
+      228
     ],
     [
       "university_research",
-      221
-    ],
-    [
-      "kindergarten",
-      195
+      223
     ],
     [
       "public_building",
-      192
+      194
+    ],
+    [
+      "kindergarten",
+      190
     ],
     [
       "fire_station",
-      169
+      166
     ],
     [
       "public_space",
-      145
+      143
     ],
     [
       "energy",
-      139
+      138
     ],
     [
       "residential",
-      103
+      100
     ],
     [
       "care_social",
-      89
+      88
     ],
     [
       "infrastructure",
-      72
+      71
     ],
     [
       "commercial",
-      53
+      51
     ]
   ],
   "trades": [
     [
       "structural",
-      1740
+      1733
     ],
     [
       "electrical",
-      1525
+      1505
     ],
     [
       "windows_doors",
-      1353
+      1341
     ],
     [
       "hvac",
-      1017
+      1019
     ],
     [
       "earthworks",
-      877
+      875
     ],
     [
       "railworks",
-      762
+      761
     ],
     [
       "flooring",
-      683
+      686
     ],
     [
       "demolition",
-      637
+      647
     ],
     [
       "painting",
-      612
+      617
     ],
     [
       "insulation",
-      525
-    ],
-    [
-      "roof",
-      508
+      521
     ],
     [
       "roadworks",
-      504
+      514
+    ],
+    [
+      "roof",
+      507
     ],
     [
       "plumbing",
-      423
+      428
     ],
     [
       "facade",
-      355
+      362
     ],
     [
       "drywall",
-      315
+      316
     ],
     [
       "landscaping",
-      309
+      305
     ],
     [
       "fire_protection",
-      240
+      239
     ],
     [
       "plastering",
@@ -168,23 +168,23 @@
     ],
     [
       "elevator",
-      119
-    ],
-    [
-      "finishing",
-      88
+      117
     ],
     [
       "sewer_pipe",
-      87
+      91
+    ],
+    [
+      "finishing",
+      90
     ],
     [
       "fencing",
-      78
+      79
     ],
     [
       "solar_energy",
-      75
+      74
     ],
     [
       "building_services",
@@ -195,41 +195,75 @@
     {
       "from": 50,
       "to": 59,
-      "count": 227
+      "count": 221
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2362
+      "count": 2365
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2475
+      "count": 2489
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4162
+      "count": 4153
     },
     {
       "from": 90,
       "to": 99,
-      "count": 339
+      "count": 341
     },
     {
       "from": 100,
       "to": 100,
-      "count": 159
+      "count": 154
     }
   ],
   "quality_flags": {
-    "project_type_only": 1075,
-    "trade_only": 3605,
-    "project_and_trade": 5044,
-    "opportunity_score_85_plus": 1675
+    "project_type_only": 1079,
+    "trade_only": 3606,
+    "project_and_trade": 5038,
+    "opportunity_score_85_plus": 1678
   },
   "sample_top": [
+    {
+      "source_id": "TED-891664-2026",
+      "title": "BLB NRW Münster / Universität Münster - OC/BC II Hauptgebäude / Metallbau, Fenster und Fassade",
+      "authority": "Bau- und Liegenschaftsbetrieb NRW Münster",
+      "city": "Münster",
+      "project_type": "university_research",
+      "trades": [
+        "windows_doors",
+        "facade",
+        "structural",
+        "painting"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/891664-2026"
+    },
+    {
+      "source_id": "TED-890169-2026",
+      "title": "VE01 Baustelleneinrichtung - Sanierung und energetische Ertüchtigung Schkola ergodia Zittau",
+      "authority": "Freier Schulträger e. V. SCHKOLA",
+      "city": "Zittau",
+      "project_type": "road",
+      "trades": [
+        "demolition",
+        "roadworks",
+        "electrical",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/890169-2026"
+    },
     {
       "source_id": "TED-888656-2026",
       "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
@@ -357,23 +391,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/883905-2026"
     },
     {
-      "source_id": "TED-882962-2026",
-      "title": "TO 1.2 / TO 1.5 Rückbau Bestandsdeiche / Aushub Sekundäraue TO 3.2 HWSA Ringleben-Ost, Abschnitt Süd",
-      "authority": "Freistaat Thüringen c/o Thüringer Landgesellschaft mbH",
-      "city": "Ringleben",
-      "project_type": "road",
-      "trades": [
-        "earthworks",
-        "demolition",
-        "structural",
-        "roadworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/882962-2026"
-    },
-    {
       "source_id": "TED-880951-2026",
       "title": "Bauleistung Komplex Eilenburg; ESTW Eilenburg, Spurplananpassung und Vst Eilenburg",
       "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
@@ -424,23 +441,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026"
-    },
-    {
-      "source_id": "TED-879687-2026",
-      "title": "RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A)",
-      "authority": "Deutsche Rentenversicherung Braunschweig-Hannover",
-      "city": "Bad Eilsen",
-      "project_type": "civil_engineering",
-      "trades": [
-        "structural",
-        "painting",
-        "roof",
-        "demolition"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026"
     }
   ]
 }
