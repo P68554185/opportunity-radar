@@ -1,32 +1,32 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9723,
+  "classified_opportunities": 9720,
   "classification_rate_pct": 97.2,
   "bands": {
-    "EARLY": 2411,
-    "HOT": 1678,
-    "UPCOMING": 5634
+    "UPCOMING": 5630,
+    "HOT": 1670,
+    "EARLY": 2420
   },
   "project_types": [
     [
       "unclassified_project",
-      3606
+      3608
     ],
     [
       "school",
-      1429
+      1431
     ],
     [
       "rail",
-      762
+      757
     ],
     [
       "water_wastewater",
-      417
+      420
     ],
     [
       "bridge",
-      383
+      388
     ],
     [
       "civil_engineering",
@@ -34,19 +34,19 @@
     ],
     [
       "road",
-      328
+      323
     ],
     [
       "industrial",
-      312
-    ],
-    [
-      "administration",
-      283
+      319
     ],
     [
       "sports_leisure",
-      277
+      286
+    ],
+    [
+      "administration",
+      274
     ],
     [
       "hospital",
@@ -54,15 +54,15 @@
     ],
     [
       "university_research",
-      223
+      226
     ],
     [
       "public_building",
-      194
+      188
     ],
     [
       "kindergarten",
-      190
+      186
     ],
     [
       "fire_station",
@@ -70,7 +70,7 @@
     ],
     [
       "public_space",
-      143
+      141
     ],
     [
       "energy",
@@ -78,61 +78,61 @@
     ],
     [
       "residential",
-      100
+      102
     ],
     [
       "care_social",
-      88
+      82
     ],
     [
       "infrastructure",
-      71
+      70
     ],
     [
       "commercial",
-      51
+      53
     ]
   ],
   "trades": [
     [
       "structural",
-      1733
+      1740
     ],
     [
       "electrical",
-      1505
+      1515
     ],
     [
       "windows_doors",
-      1341
+      1342
     ],
     [
       "hvac",
-      1019
+      1020
     ],
     [
       "earthworks",
-      875
+      863
     ],
     [
       "railworks",
-      761
+      763
     ],
     [
       "flooring",
-      686
+      685
     ],
     [
       "demolition",
-      647
+      649
     ],
     [
       "painting",
-      617
+      606
     ],
     [
       "insulation",
-      521
+      525
     ],
     [
       "roadworks",
@@ -140,51 +140,51 @@
     ],
     [
       "roof",
-      507
+      503
     ],
     [
       "plumbing",
-      428
+      424
     ],
     [
       "facade",
-      362
+      356
     ],
     [
       "drywall",
-      316
+      324
     ],
     [
       "landscaping",
-      305
+      302
     ],
     [
       "fire_protection",
-      239
+      242
     ],
     [
       "plastering",
-      198
+      193
     ],
     [
       "elevator",
-      117
+      114
     ],
     [
       "sewer_pipe",
-      91
+      93
     ],
     [
       "finishing",
-      90
-    ],
-    [
-      "fencing",
-      79
+      92
     ],
     [
       "solar_energy",
-      74
+      78
+    ],
+    [
+      "fencing",
+      78
     ],
     [
       "building_services",
@@ -195,41 +195,130 @@
     {
       "from": 50,
       "to": 59,
-      "count": 221
+      "count": 224
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2365
+      "count": 2377
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2489
+      "count": 2488
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4153
+      "count": 4127
     },
     {
       "from": 90,
       "to": 99,
-      "count": 341
+      "count": 343
     },
     {
       "from": 100,
       "to": 100,
-      "count": 154
+      "count": 161
     }
   ],
   "quality_flags": {
-    "project_type_only": 1079,
-    "trade_only": 3606,
-    "project_and_trade": 5038,
-    "opportunity_score_85_plus": 1678
+    "project_type_only": 1085,
+    "trade_only": 3608,
+    "project_and_trade": 5027,
+    "opportunity_score_85_plus": 1670
   },
   "sample_top": [
+    {
+      "source_id": "TED-896818-2026",
+      "title": "Busbeschleunigung Metrobuslinie 3, Haltestellen Rothenburgsort Hst. Zollvereinsstraße, Hamburg",
+      "authority": "Landesbetrieb Straßen, Brücken und Gewässer",
+      "city": "Hamburg",
+      "project_type": "water_wastewater",
+      "trades": [
+        "demolition",
+        "earthworks",
+        "roadworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/896818-2026"
+    },
+    {
+      "source_id": "TED-898699-2026",
+      "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
+      "authority": "BG Klinikum Hamburg gGmbH",
+      "city": "Hamburg",
+      "project_type": "hospital",
+      "trades": [
+        "earthworks",
+        "landscaping",
+        "demolition",
+        "structural",
+        "painting",
+        "roof",
+        "roadworks",
+        "fire_protection"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/898699-2026"
+    },
+    {
+      "source_id": "TED-897280-2026",
+      "title": "VDE 8.1 Güterzugstrecke: Vergabepaket 2.2 - Vorabmaßnahmen BE-Fläche Nord (PFA 13)",
+      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
+      "city": "Fürth",
+      "project_type": "bridge",
+      "trades": [
+        "demolition",
+        "earthworks",
+        "railworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/897280-2026"
+    },
+    {
+      "source_id": "TED-896546-2026",
+      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
+      "authority": "SWE Energie GmbH",
+      "city": "Erfurt",
+      "project_type": "energy",
+      "trades": [
+        "insulation",
+        "fire_protection",
+        "solar_energy",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026"
+    },
+    {
+      "source_id": "TED-898439-2026",
+      "title": "Grundinstandsetzung der Straße inkl. Nebenflächen und Umbau der Haltestellen",
+      "authority": "Landesbetrieb Straßen, Brücken und Gewässer",
+      "city": "Hamburg",
+      "project_type": "water_wastewater",
+      "trades": [
+        "demolition",
+        "earthworks",
+        "roadworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/898439-2026"
+    },
     {
       "source_id": "TED-891664-2026",
       "title": "BLB NRW Münster / Universität Münster - OC/BC II Hauptgebäude / Metallbau, Fenster und Fassade",
@@ -246,23 +335,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/891664-2026"
-    },
-    {
-      "source_id": "TED-890169-2026",
-      "title": "VE01 Baustelleneinrichtung - Sanierung und energetische Ertüchtigung Schkola ergodia Zittau",
-      "authority": "Freier Schulträger e. V. SCHKOLA",
-      "city": "Zittau",
-      "project_type": "road",
-      "trades": [
-        "demolition",
-        "roadworks",
-        "electrical",
-        "plumbing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/890169-2026"
     },
     {
       "source_id": "TED-888656-2026",
@@ -282,6 +354,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/888656-2026"
+    },
+    {
+      "source_id": "TED-887826-2026",
+      "title": "WarnowQuartier - Gründung Verkehrsanlagen",
+      "authority": "Rostocker Gesellschaft für Stadterneuerung, Stadtentwicklung und Wohnungsbau mbH - Treuhänderische Projektsteuerin der Hanse- und Universitätsstadt Rostock",
+      "city": "Rostock",
+      "project_type": "road",
+      "trades": [
+        "roadworks",
+        "structural",
+        "demolition",
+        "earthworks"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/887826-2026"
     },
     {
       "source_id": "TED-885039-2026",
@@ -320,23 +409,6 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/885219-2026"
     },
     {
-      "source_id": "TED-887826-2026",
-      "title": "WarnowQuartier - Gründung Verkehrsanlagen",
-      "authority": "Rostocker Gesellschaft für Stadterneuerung, Stadtentwicklung und Wohnungsbau mbH - Treuhänderische Projektsteuerin der Hanse- und Universitätsstadt Rostock",
-      "city": "Rostock",
-      "project_type": "road",
-      "trades": [
-        "roadworks",
-        "structural",
-        "demolition",
-        "earthworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/887826-2026"
-    },
-    {
       "source_id": "TED-889689-2026",
       "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
       "authority": "Stadt Grafenwöhr",
@@ -372,75 +444,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/883086-2026"
-    },
-    {
-      "source_id": "TED-883905-2026",
-      "title": "26S80166, FlPl Wunstorf, Tower und Flugsicherungsgebäude, Erweiterte Fassadenarbeiten",
-      "authority": "Bundesrepublik Deutschland vertreten durch das Staatliche Baumanagement Niedersachsen",
-      "city": "Wunstorf",
-      "project_type": "civil_engineering",
-      "trades": [
-        "facade",
-        "painting",
-        "windows_doors",
-        "structural"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/883905-2026"
-    },
-    {
-      "source_id": "TED-880951-2026",
-      "title": "Bauleistung Komplex Eilenburg; ESTW Eilenburg, Spurplananpassung und Vst Eilenburg",
-      "authority": "DB InfraGO AG – Geschäftsbereich Fahrweg (Bukr 16)",
-      "city": "Eilenburg",
-      "project_type": "rail",
-      "trades": [
-        "railworks",
-        "roof",
-        "electrical",
-        "finishing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/880951-2026"
-    },
-    {
-      "source_id": "TED-878734-2026",
-      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
-      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
-      "city": "Kaiserslautern",
-      "project_type": "water_wastewater",
-      "trades": [
-        "earthworks",
-        "plumbing",
-        "roadworks",
-        "sewer_pipe",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026"
-    },
-    {
-      "source_id": "TED-878831-2026",
-      "title": "Haus der Familie, hier Gerüstbauarbeiten (Los 6), Systemaußenwand (Los 7), Vorgehängte Hinterlüftete Fassade (Los 8) und Metallbau -Türen und Fenster- (Los 9)",
-      "authority": "Stadt Datteln",
-      "city": "Datteln",
-      "project_type": "civil_engineering",
-      "trades": [
-        "windows_doors",
-        "facade",
-        "structural",
-        "painting"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/878831-2026"
     }
   ]
 }
