@@ -3,46 +3,46 @@
   "classified_opportunities": 9720,
   "classification_rate_pct": 97.2,
   "bands": {
-    "UPCOMING": 5630,
-    "HOT": 1670,
-    "EARLY": 2420
+    "UPCOMING": 5653,
+    "HOT": 1672,
+    "EARLY": 2395
   },
   "project_types": [
     [
       "unclassified_project",
-      3608
+      3578
     ],
     [
       "school",
-      1431
+      1443
     ],
     [
       "rail",
-      757
+      744
     ],
     [
       "water_wastewater",
-      420
+      424
     ],
     [
       "bridge",
-      388
-    ],
-    [
-      "civil_engineering",
-      334
+      383
     ],
     [
       "road",
-      323
+      327
     ],
     [
       "industrial",
-      319
+      324
+    ],
+    [
+      "civil_engineering",
+      324
     ],
     [
       "sports_leisure",
-      286
+      289
     ],
     [
       "administration",
@@ -50,125 +50,125 @@
     ],
     [
       "hospital",
-      228
+      236
     ],
     [
       "university_research",
-      226
+      229
     ],
     [
       "public_building",
-      188
+      195
     ],
     [
       "kindergarten",
-      186
+      189
     ],
     [
       "fire_station",
-      166
+      162
     ],
     [
       "public_space",
-      141
+      146
     ],
     [
       "energy",
-      138
+      136
     ],
     [
       "residential",
-      102
+      106
     ],
     [
       "care_social",
-      82
+      86
     ],
     [
       "infrastructure",
-      70
+      73
     ],
     [
       "commercial",
-      53
+      52
     ]
   ],
   "trades": [
     [
       "structural",
-      1740
+      1743
     ],
     [
       "electrical",
-      1515
+      1504
     ],
     [
       "windows_doors",
-      1342
+      1360
     ],
     [
       "hvac",
-      1020
+      1021
     ],
     [
       "earthworks",
-      863
+      868
     ],
     [
       "railworks",
-      763
+      747
     ],
     [
       "flooring",
-      685
+      674
     ],
     [
       "demolition",
-      649
+      652
     ],
     [
       "painting",
-      606
+      609
     ],
     [
       "insulation",
-      525
+      527
     ],
     [
       "roadworks",
-      514
+      516
     ],
     [
       "roof",
-      503
+      493
     ],
     [
       "plumbing",
-      424
+      415
     ],
     [
       "facade",
-      356
+      349
     ],
     [
       "drywall",
-      324
+      330
     ],
     [
       "landscaping",
-      302
+      306
     ],
     [
       "fire_protection",
-      242
+      240
     ],
     [
       "plastering",
-      193
+      192
     ],
     [
       "elevator",
-      114
+      115
     ],
     [
       "sewer_pipe",
@@ -176,60 +176,112 @@
     ],
     [
       "finishing",
-      92
-    ],
-    [
-      "solar_energy",
-      78
+      90
     ],
     [
       "fencing",
-      78
+      81
+    ],
+    [
+      "solar_energy",
+      77
     ],
     [
       "building_services",
-      43
+      46
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 224
+      "count": 218
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2377
+      "count": 2358
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2488
+      "count": 2498
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4127
+      "count": 4146
     },
     {
       "from": 90,
       "to": 99,
-      "count": 343
+      "count": 341
     },
     {
       "from": 100,
       "to": 100,
-      "count": 161
+      "count": 159
     }
   ],
   "quality_flags": {
-    "project_type_only": 1085,
-    "trade_only": 3608,
-    "project_and_trade": 5027,
-    "opportunity_score_85_plus": 1670
+    "project_type_only": 1096,
+    "trade_only": 3578,
+    "project_and_trade": 5046,
+    "opportunity_score_85_plus": 1672
   },
   "sample_top": [
+    {
+      "source_id": "TED-899721-2026",
+      "title": "ESTW Köln HBF - Vergabelos 4 - Fachlose 1 bis 4 (Kabeltiefbau + Tiefbau; Stahlbau; Hochbau; Oberbau)",
+      "authority": "DB Netz AG (Bukr 16)",
+      "city": "Köln HBF",
+      "project_type": "industrial",
+      "trades": [
+        "earthworks",
+        "structural",
+        "railworks",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/899721-2026"
+    },
+    {
+      "source_id": "TED-900325-2026",
+      "title": "Baufeldfreimachung für das Projekt Neubau des Besucher- und Informationszentrums des Deutschen Bundestags (BIZ) und der Unterirdischen Kältezentrale (UKZ) vor dem Reichstagsgebäude („Projekt BIZ/UKZ“) in Berlin Vergabenummer: O9611-e-003/26-058",
+      "authority": "Bundesanstalt für Immobilienaufgaben",
+      "city": "Berlin",
+      "project_type": "civil_engineering",
+      "trades": [
+        "hvac",
+        "earthworks",
+        "structural",
+        "demolition",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/900325-2026"
+    },
+    {
+      "source_id": "TED-902001-2026",
+      "title": "Generalsanierung Gartenschule Ettlingen, Außenanlagen",
+      "authority": "Landratsamt Karlsruhe, Amt für Gebäudemanagement, Bauverwaltung",
+      "city": "Ettlingen",
+      "project_type": "school",
+      "trades": [
+        "landscaping",
+        "earthworks",
+        "roadworks",
+        "structural"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/902001-2026"
+    },
     {
       "source_id": "TED-896818-2026",
       "title": "Busbeschleunigung Metrobuslinie 3, Haltestellen Rothenburgsort Hst. Zollvereinsstraße, Hamburg",
@@ -246,27 +298,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/896818-2026"
-    },
-    {
-      "source_id": "TED-898699-2026",
-      "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
-      "authority": "BG Klinikum Hamburg gGmbH",
-      "city": "Hamburg",
-      "project_type": "hospital",
-      "trades": [
-        "earthworks",
-        "landscaping",
-        "demolition",
-        "structural",
-        "painting",
-        "roof",
-        "roadworks",
-        "fire_protection"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/898699-2026"
     },
     {
       "source_id": "TED-897280-2026",
@@ -303,6 +334,27 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026"
     },
     {
+      "source_id": "TED-898699-2026",
+      "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
+      "authority": "BG Klinikum Hamburg gGmbH",
+      "city": "Hamburg",
+      "project_type": "hospital",
+      "trades": [
+        "earthworks",
+        "landscaping",
+        "demolition",
+        "structural",
+        "painting",
+        "roof",
+        "roadworks",
+        "fire_protection"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/898699-2026"
+    },
+    {
       "source_id": "TED-898439-2026",
       "title": "Grundinstandsetzung der Straße inkl. Nebenflächen und Umbau der Haltestellen",
       "authority": "Landesbetrieb Straßen, Brücken und Gewässer",
@@ -335,6 +387,23 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/891664-2026"
+    },
+    {
+      "source_id": "TED-890169-2026",
+      "title": "VE01 Baustelleneinrichtung - Sanierung und energetische Ertüchtigung Schkola ergodia Zittau",
+      "authority": "Freier Schulträger e. V. SCHKOLA",
+      "city": "Zittau",
+      "project_type": "road",
+      "trades": [
+        "demolition",
+        "roadworks",
+        "electrical",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/890169-2026"
     },
     {
       "source_id": "TED-888656-2026",
@@ -371,79 +440,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/887826-2026"
-    },
-    {
-      "source_id": "TED-885039-2026",
-      "title": "Holzbau BA2",
-      "authority": "Stadt Miltenberg",
-      "city": "Miltenberg",
-      "project_type": "civil_engineering",
-      "trades": [
-        "structural",
-        "windows_doors",
-        "roof",
-        "painting",
-        "flooring",
-        "insulation"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/885039-2026"
-    },
-    {
-      "source_id": "TED-885219-2026",
-      "title": "Modernisierung Freibad mit Neubau Technik-Sanitärgebäude-hier LV 06 Fensterbauarbeiten",
-      "authority": "Stadt Mellrichstadt",
-      "city": "Mellrichstadt",
-      "project_type": "sports_leisure",
-      "trades": [
-        "windows_doors",
-        "plumbing",
-        "earthworks",
-        "demolition"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/885219-2026"
-    },
-    {
-      "source_id": "TED-889689-2026",
-      "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
-      "authority": "Stadt Grafenwöhr",
-      "city": "Grafenwöhr",
-      "project_type": "administration",
-      "trades": [
-        "flooring",
-        "painting",
-        "windows_doors",
-        "earthworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/889689-2026"
-    },
-    {
-      "source_id": "TED-883086-2026",
-      "title": "Umleiter Lübeck-Büchen - Bahnsteigverlängerung Bahnhof Mölln und Ratzeburg, Str. 1121",
-      "authority": "DB Station&Service AG (Bukr 11)",
-      "city": "Lübeck",
-      "project_type": "rail",
-      "trades": [
-        "railworks",
-        "earthworks",
-        "roof",
-        "structural",
-        "electrical",
-        "plumbing",
-        "finishing"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/883086-2026"
     }
   ]
 }
