@@ -3,7 +3,7 @@
   "live_records": 10000,
   "enriched_records": 10000,
   "duplicate_source_records": 0,
-  "classified_opportunities": 9720,
+  "classified_opportunities": 9717,
   "lifecycle_candidates": 0,
   "opportunities": [
     {
@@ -401,61 +401,6 @@
       }
     },
     {
-      "source_id": "TED-896546-2026",
-      "notice_id": "896546-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026",
-      "published": "2026-12-23+01:00",
-      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
-      "description": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation SWE Energie GmbH ['DEG01', 'DEU', 'DEG01', 'DEU']",
-      "authority": "SWE Energie GmbH",
-      "city": "Erfurt",
-      "region": "",
-      "country": "DEU",
-      "project_type": "energy",
-      "trades": [
-        "insulation",
-        "fire_protection",
-        "solar_energy",
-        "electrical"
-      ],
-      "cpv": [
-        "45213250",
-        "31158100",
-        "45310000",
-        "31430000",
-        "45213250",
-        "31430000",
-        "45310000",
-        "31158100"
-      ],
-      "phase": "award",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [
-          "insulation",
-          "fire_protection",
-          "solar_energy"
-        ],
-        "trade_cpv": [
-          "electrical"
-        ],
-        "construction_cpv": [
-          "45213250",
-          "45310000",
-          "45213250",
-          "45310000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-898699-2026",
       "notice_id": "898699-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/898699-2026",
@@ -554,6 +499,61 @@
           "45233000",
           "45112700",
           "45343100"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-896546-2026",
+      "notice_id": "896546-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026",
+      "published": "2026-12-23+01:00",
+      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
+      "description": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation SWE Energie GmbH ['DEG01', 'DEU', 'DEG01', 'DEU']",
+      "authority": "SWE Energie GmbH",
+      "city": "Erfurt",
+      "region": "",
+      "country": "DEU",
+      "project_type": "energy",
+      "trades": [
+        "insulation",
+        "fire_protection",
+        "solar_energy",
+        "electrical"
+      ],
+      "cpv": [
+        "45213250",
+        "31158100",
+        "45310000",
+        "31430000",
+        "45213250",
+        "31430000",
+        "45310000",
+        "31158100"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [
+          "insulation",
+          "fire_protection",
+          "solar_energy"
+        ],
+        "trade_cpv": [
+          "electrical"
+        ],
+        "construction_cpv": [
+          "45213250",
+          "45310000",
+          "45213250",
+          "45310000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -1074,66 +1074,6 @@
       }
     },
     {
-      "source_id": "TED-889689-2026",
-      "notice_id": "889689-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/889689-2026",
-      "published": "2026-12-21+01:00",
-      "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
-      "description": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr Stadt Grafenwöhr ['DE237', 'DEU', 'anyw']",
-      "authority": "Stadt Grafenwöhr",
-      "city": "Grafenwöhr",
-      "region": "",
-      "country": "DEU",
-      "project_type": "administration",
-      "trades": [
-        "flooring",
-        "painting",
-        "windows_doors",
-        "earthworks"
-      ],
-      "cpv": [
-        "45210000",
-        "45000000",
-        "45432000",
-        "45442100",
-        "45223210",
-        "44221000",
-        "45420000",
-        "45112700",
-        "90911200",
-        "45431000"
-      ],
-      "phase": "prior_information",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [],
-        "trade_cpv": [
-          "flooring",
-          "painting",
-          "windows_doors",
-          "earthworks"
-        ],
-        "construction_cpv": [
-          "45210000",
-          "45000000",
-          "45432000",
-          "45442100",
-          "45223210",
-          "45420000",
-          "45112700",
-          "45431000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-883086-2026",
       "notice_id": "883086-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/883086-2026",
@@ -1447,64 +1387,73 @@
       }
     },
     {
-      "source_id": "TED-879687-2026",
-      "notice_id": "879687-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026",
+      "source_id": "TED-878734-2026",
+      "notice_id": "878734-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/878734-2026",
       "published": "2026-12-17+01:00",
-      "title": "RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A)",
-      "description": "RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A) Deutsche Rentenversicherung Braunschweig-Hannover ['DE928', 'DEU', 'DE928', 'DEU']",
-      "authority": "Deutsche Rentenversicherung Braunschweig-Hannover",
-      "city": "Bad Eilsen",
+      "title": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau",
+      "description": "Revitalisierung Pfaff Areal Kaiserslautern, Ordnungsmaßnahmen und Erschließungsmaßnahmen im Bauabschnitt 3a, Susanne-Ihsen-Straße, Bodensanierung, Kampfmitteluntersuchung und -räumung, Erdarbeiten, Kanalbau, Rohrleitungsbau, Kabeltiefbau, Verkehrswegebau Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG ['DEB32', 'DEU', 'DEB32', 'DEU']",
+      "authority": "Stadtentwässerung Kaiserslautern AöR Pfaff-Areal-Entwicklungsgesellschaft Kaiserslautern mbH SWK Stadtwerke Kaiserslautern Versorgungs-AG",
+      "city": "Kaiserslautern",
       "region": "",
       "country": "DEU",
-      "project_type": "civil_engineering",
+      "project_type": "water_wastewater",
       "trades": [
-        "structural",
-        "painting",
-        "roof",
-        "demolition"
+        "earthworks",
+        "plumbing",
+        "roadworks",
+        "sewer_pipe",
+        "electrical"
       ],
       "cpv": [
-        "45223220",
-        "45262311",
-        "45443000",
-        "45261410",
-        "45111100",
-        "45223220",
-        "45262311",
-        "45443000",
-        "45261410",
-        "45111100"
+        "45112360",
+        "45232410",
+        "45233120",
+        "45232150",
+        "09323000",
+        "45314310",
+        "45112000",
+        "45112360",
+        "45232410",
+        "45233120",
+        "45232150",
+        "09323000",
+        "45314310",
+        "45112000"
       ],
       "phase": "tender",
       "score": 100,
       "opportunity_score": 100,
-      "classification_confidence": 0.55,
-      "confidence": 0.55,
+      "classification_confidence": 0.85,
+      "confidence": 0.85,
       "band": "HOT",
       "evidence": {
-        "project_text": false,
+        "project_text": true,
         "project_cpv": true,
         "trade_text": [
-          "structural"
+          "earthworks",
+          "plumbing",
+          "roadworks",
+          "sewer_pipe"
         ],
         "trade_cpv": [
-          "structural",
-          "painting",
-          "roof",
-          "demolition"
+          "earthworks",
+          "roadworks",
+          "electrical"
         ],
         "construction_cpv": [
-          "45223220",
-          "45262311",
-          "45443000",
-          "45261410",
-          "45111100",
-          "45223220",
-          "45262311",
-          "45443000",
-          "45261410",
-          "45111100"
+          "45112360",
+          "45232410",
+          "45233120",
+          "45232150",
+          "45314310",
+          "45112000",
+          "45112360",
+          "45232410",
+          "45233120",
+          "45232150",
+          "45314310",
+          "45112000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -1573,6 +1522,70 @@
           "45262670",
           "45421131",
           "45421132"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-879687-2026",
+      "notice_id": "879687-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/879687-2026",
+      "published": "2026-12-17+01:00",
+      "title": "RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A)",
+      "description": "RZ Bad Eilsen - BE2060 Umbau Therapiezentrum - Erweiterter Rohbau und Gebäudehülle (2A) Deutsche Rentenversicherung Braunschweig-Hannover ['DE928', 'DEU', 'DE928', 'DEU']",
+      "authority": "Deutsche Rentenversicherung Braunschweig-Hannover",
+      "city": "Bad Eilsen",
+      "region": "",
+      "country": "DEU",
+      "project_type": "civil_engineering",
+      "trades": [
+        "structural",
+        "painting",
+        "roof",
+        "demolition"
+      ],
+      "cpv": [
+        "45223220",
+        "45262311",
+        "45443000",
+        "45261410",
+        "45111100",
+        "45223220",
+        "45262311",
+        "45443000",
+        "45261410",
+        "45111100"
+      ],
+      "phase": "tender",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.55,
+      "confidence": 0.55,
+      "band": "HOT",
+      "evidence": {
+        "project_text": false,
+        "project_cpv": true,
+        "trade_text": [
+          "structural"
+        ],
+        "trade_cpv": [
+          "structural",
+          "painting",
+          "roof",
+          "demolition"
+        ],
+        "construction_cpv": [
+          "45223220",
+          "45262311",
+          "45443000",
+          "45261410",
+          "45111100",
+          "45223220",
+          "45262311",
+          "45443000",
+          "45261410",
+          "45111100"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -3665,65 +3678,6 @@
       }
     },
     {
-      "source_id": "TED-864008-2026",
-      "notice_id": "864008-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026",
-      "published": "2026-12-11+01:00",
-      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
-      "description": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH ['DE725', 'DEU', 'DE725', 'DEU']",
-      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
-      "city": "Alsfeld",
-      "region": "",
-      "country": "DEU",
-      "project_type": "hospital",
-      "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
-      ],
-      "cpv": [
-        "45262670",
-        "45421100",
-        "45421143",
-        "45441000",
-        "45262670",
-        "45421100",
-        "45421143",
-        "45441000"
-      ],
-      "phase": "award",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": false,
-        "trade_text": [
-          "facade"
-        ],
-        "trade_cpv": [
-          "structural",
-          "windows_doors",
-          "painting"
-        ],
-        "construction_cpv": [
-          "45262670",
-          "45421100",
-          "45421143",
-          "45441000",
-          "45262670",
-          "45421100",
-          "45421143",
-          "45441000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-863873-2026",
       "notice_id": "863873-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/863873-2026",
@@ -3796,6 +3750,65 @@
           "45422000",
           "45262320",
           "45442100"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-864008-2026",
+      "notice_id": "864008-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026",
+      "published": "2026-12-11+01:00",
+      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
+      "description": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH ['DE725', 'DEU', 'DE725', 'DEU']",
+      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
+      "city": "Alsfeld",
+      "region": "",
+      "country": "DEU",
+      "project_type": "hospital",
+      "trades": [
+        "facade",
+        "structural",
+        "windows_doors",
+        "painting"
+      ],
+      "cpv": [
+        "45262670",
+        "45421100",
+        "45421143",
+        "45441000",
+        "45262670",
+        "45421100",
+        "45421143",
+        "45441000"
+      ],
+      "phase": "award",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": false,
+        "trade_text": [
+          "facade"
+        ],
+        "trade_cpv": [
+          "structural",
+          "windows_doors",
+          "painting"
+        ],
+        "construction_cpv": [
+          "45262670",
+          "45421100",
+          "45421143",
+          "45441000",
+          "45262670",
+          "45421100",
+          "45421143",
+          "45441000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
