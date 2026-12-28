@@ -1,24 +1,24 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9726,
-  "classification_rate_pct": 97.3,
+  "classified_opportunities": 9720,
+  "classification_rate_pct": 97.2,
   "bands": {
-    "UPCOMING": 5662,
-    "HOT": 1671,
-    "EARLY": 2393
+    "EARLY": 2387,
+    "UPCOMING": 5663,
+    "HOT": 1670
   },
   "project_types": [
     [
       "unclassified_project",
-      3598
+      3572
     ],
     [
       "school",
-      1440
+      1448
     ],
     [
       "rail",
-      750
+      748
     ],
     [
       "water_wastewater",
@@ -26,7 +26,11 @@
     ],
     [
       "bridge",
-      385
+      384
+    ],
+    [
+      "road",
+      331
     ],
     [
       "civil_engineering",
@@ -34,19 +38,15 @@
     ],
     [
       "industrial",
-      324
-    ],
-    [
-      "road",
-      323
+      320
     ],
     [
       "sports_leisure",
-      282
+      287
     ],
     [
       "administration",
-      272
+      274
     ],
     [
       "hospital",
@@ -58,19 +58,19 @@
     ],
     [
       "public_building",
-      191
+      197
     ],
     [
       "kindergarten",
-      190
+      191
     ],
     [
       "fire_station",
-      157
+      151
     ],
     [
       "public_space",
-      147
+      146
     ],
     [
       "energy",
@@ -78,49 +78,49 @@
     ],
     [
       "residential",
-      106
+      107
     ],
     [
       "care_social",
-      85
+      87
     ],
     [
       "infrastructure",
-      74
+      76
     ],
     [
       "commercial",
-      52
+      51
     ]
   ],
   "trades": [
     [
       "structural",
-      1744
+      1740
     ],
     [
       "electrical",
-      1511
+      1510
     ],
     [
       "windows_doors",
-      1350
+      1345
     ],
     [
       "hvac",
-      1020
+      1021
     ],
     [
       "earthworks",
-      874
+      868
     ],
     [
       "railworks",
-      753
+      752
     ],
     [
       "flooring",
-      680
+      666
     ],
     [
       "demolition",
@@ -128,59 +128,59 @@
     ],
     [
       "painting",
-      609
+      605
     ],
     [
       "insulation",
-      529
+      531
     ],
     [
       "roadworks",
-      517
+      521
     ],
     [
       "roof",
-      506
+      501
     ],
     [
       "plumbing",
-      420
+      425
     ],
     [
       "facade",
-      357
+      346
     ],
     [
       "drywall",
-      331
+      330
     ],
     [
       "landscaping",
-      307
+      304
     ],
     [
       "fire_protection",
-      238
+      236
     ],
     [
       "plastering",
-      194
+      195
     ],
     [
       "elevator",
-      114
+      115
     ],
     [
       "sewer_pipe",
-      96
+      98
     ],
     [
       "finishing",
-      92
+      91
     ],
     [
       "solar_energy",
-      79
+      80
     ],
     [
       "fencing",
@@ -188,19 +188,19 @@
     ],
     [
       "building_services",
-      44
+      46
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 221
+      "count": 222
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2354
+      "count": 2349
     },
     {
       "from": 70,
@@ -210,24 +210,24 @@
     {
       "from": 80,
       "to": 89,
-      "count": 4159
+      "count": 4158
     },
     {
       "from": 90,
       "to": 99,
-      "count": 343
+      "count": 340
     },
     {
       "from": 100,
       "to": 100,
-      "count": 158
+      "count": 160
     }
   ],
   "quality_flags": {
-    "project_type_only": 1082,
-    "trade_only": 3598,
-    "project_and_trade": 5046,
-    "opportunity_score_85_plus": 1671
+    "project_type_only": 1095,
+    "trade_only": 3572,
+    "project_and_trade": 5053,
+    "opportunity_score_85_plus": 1670
   },
   "sample_top": [
     {
@@ -317,6 +317,23 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/897280-2026"
     },
     {
+      "source_id": "TED-896546-2026",
+      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
+      "authority": "SWE Energie GmbH",
+      "city": "Erfurt",
+      "project_type": "energy",
+      "trades": [
+        "insulation",
+        "fire_protection",
+        "solar_energy",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026"
+    },
+    {
       "source_id": "TED-898699-2026",
       "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
       "authority": "BG Klinikum Hamburg gGmbH",
@@ -338,21 +355,21 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/898699-2026"
     },
     {
-      "source_id": "TED-896546-2026",
-      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
-      "authority": "SWE Energie GmbH",
-      "city": "Erfurt",
-      "project_type": "energy",
+      "source_id": "TED-898439-2026",
+      "title": "Grundinstandsetzung der Straße inkl. Nebenflächen und Umbau der Haltestellen",
+      "authority": "Landesbetrieb Straßen, Brücken und Gewässer",
+      "city": "Hamburg",
+      "project_type": "water_wastewater",
       "trades": [
-        "insulation",
-        "fire_protection",
-        "solar_energy",
-        "electrical"
+        "demolition",
+        "earthworks",
+        "roadworks",
+        "structural"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/898439-2026"
     },
     {
       "source_id": "TED-891664-2026",
@@ -423,25 +440,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/887826-2026"
-    },
-    {
-      "source_id": "TED-885039-2026",
-      "title": "Holzbau BA2",
-      "authority": "Stadt Miltenberg",
-      "city": "Miltenberg",
-      "project_type": "civil_engineering",
-      "trades": [
-        "structural",
-        "windows_doors",
-        "roof",
-        "painting",
-        "flooring",
-        "insulation"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/885039-2026"
     }
   ]
 }
