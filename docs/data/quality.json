@@ -1,88 +1,88 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9721,
-  "classification_rate_pct": 97.2,
+  "classified_opportunities": 9732,
+  "classification_rate_pct": 97.3,
   "bands": {
-    "EARLY": 2411,
-    "HOT": 1684,
-    "UPCOMING": 5626
+    "UPCOMING": 5642,
+    "HOT": 1665,
+    "EARLY": 2425
   },
   "project_types": [
     [
       "unclassified_project",
-      3599
+      3607
     ],
     [
       "school",
-      1452
+      1454
     ],
     [
       "rail",
-      735
+      732
     ],
     [
       "water_wastewater",
-      423
+      425
     ],
     [
       "bridge",
-      375
-    ],
-    [
-      "road",
-      331
+      383
     ],
     [
       "civil_engineering",
-      326
+      332
     ],
     [
       "industrial",
-      319
+      324
+    ],
+    [
+      "road",
+      322
     ],
     [
       "sports_leisure",
-      285
+      286
     ],
     [
       "administration",
-      270
+      267
     ],
     [
       "university_research",
-      235
+      239
     ],
     [
       "hospital",
-      228
-    ],
-    [
-      "kindergarten",
-      194
+      229
     ],
     [
       "public_building",
+      195
+    ],
+    [
+      "kindergarten",
       191
     ],
     [
       "fire_station",
-      158
+      153
     ],
     [
       "public_space",
-      146
+      143
     ],
     [
       "energy",
-      138
+      131
     ],
     [
       "residential",
-      101
+      106
     ],
     [
       "care_social",
-      88
+      84
     ],
     [
       "infrastructure",
@@ -90,77 +90,77 @@
     ],
     [
       "commercial",
-      51
+      53
     ]
   ],
   "trades": [
     [
       "structural",
-      1759
+      1747
     ],
     [
       "electrical",
-      1517
+      1510
     ],
     [
       "windows_doors",
-      1350
+      1348
     ],
     [
       "hvac",
-      1008
+      1027
     ],
     [
       "earthworks",
-      877
+      867
     ],
     [
       "railworks",
-      742
+      732
     ],
     [
       "flooring",
-      674
+      681
     ],
     [
       "demolition",
-      659
+      652
     ],
     [
       "painting",
-      609
+      606
     ],
     [
       "insulation",
-      522
+      523
     ],
     [
       "roadworks",
-      517
+      513
     ],
     [
       "roof",
-      502
+      491
     ],
     [
       "plumbing",
-      413
+      428
     ],
     [
       "facade",
-      354
+      348
     ],
     [
       "drywall",
-      323
+      334
     ],
     [
       "landscaping",
-      309
+      299
     ],
     [
       "fire_protection",
-      238
+      241
     ],
     [
       "plastering",
@@ -168,22 +168,22 @@
     ],
     [
       "elevator",
-      116
-    ],
-    [
-      "sewer_pipe",
-      98
+      112
     ],
     [
       "finishing",
-      94
+      96
     ],
     [
-      "solar_energy",
-      79
+      "sewer_pipe",
+      95
     ],
     [
       "fencing",
+      78
+    ],
+    [
+      "solar_energy",
       76
     ],
     [
@@ -195,39 +195,39 @@
     {
       "from": 50,
       "to": 59,
-      "count": 229
+      "count": 230
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2360
+      "count": 2376
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2489
+      "count": 2488
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4144
+      "count": 4140
     },
     {
       "from": 90,
       "to": 99,
-      "count": 341
+      "count": 343
     },
     {
       "from": 100,
       "to": 100,
-      "count": 158
+      "count": 155
     }
   ],
   "quality_flags": {
-    "project_type_only": 1083,
-    "trade_only": 3599,
-    "project_and_trade": 5039,
-    "opportunity_score_85_plus": 1684
+    "project_type_only": 1095,
+    "trade_only": 3607,
+    "project_and_trade": 5030,
+    "opportunity_score_85_plus": 1665
   },
   "sample_top": [
     {
@@ -263,6 +263,24 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/899721-2026"
+    },
+    {
+      "source_id": "TED-900325-2026",
+      "title": "Baufeldfreimachung für das Projekt Neubau des Besucher- und Informationszentrums des Deutschen Bundestags (BIZ) und der Unterirdischen Kältezentrale (UKZ) vor dem Reichstagsgebäude („Projekt BIZ/UKZ“) in Berlin Vergabenummer: O9611-e-003/26-058",
+      "authority": "Bundesanstalt für Immobilienaufgaben",
+      "city": "Berlin",
+      "project_type": "civil_engineering",
+      "trades": [
+        "hvac",
+        "earthworks",
+        "structural",
+        "demolition",
+        "plumbing"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/900325-2026"
     },
     {
       "source_id": "TED-902001-2026",
@@ -316,6 +334,23 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/897280-2026"
     },
     {
+      "source_id": "TED-896546-2026",
+      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
+      "authority": "SWE Energie GmbH",
+      "city": "Erfurt",
+      "project_type": "energy",
+      "trades": [
+        "insulation",
+        "fire_protection",
+        "solar_energy",
+        "electrical"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026"
+    },
+    {
       "source_id": "TED-898699-2026",
       "title": "BG Klinikum Hamburg - Neubau Bergedorf - Allianzpartner 4 - BAUMEISTER | Bauliche Ausführung Hoch- und Innenausbau, Tiefbau und Außenanlagen",
       "authority": "BG Klinikum Hamburg gGmbH",
@@ -335,23 +370,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/898699-2026"
-    },
-    {
-      "source_id": "TED-896546-2026",
-      "title": "Errichtung Batteriespeicher, Los 2: Planung, Lieferung, Errichtung, Inbetriebnahme und Abnahme eines Battery Energy Storage System (BESS) mit einer Leistung von bevorzugt 20 MW und einer Kapazität von mindestens 40MWh als 2-Std.-Speicher, einschließlich Energiemanagementsystem, Brandschutz, Schallschutz, Leittechnische-Anbindung, EZA-Regler, Wartungs- und Servicevertrag, Schulung und Dokumentation",
-      "authority": "SWE Energie GmbH",
-      "city": "Erfurt",
-      "project_type": "energy",
-      "trades": [
-        "insulation",
-        "fire_protection",
-        "solar_energy",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/896546-2026"
     },
     {
       "source_id": "TED-898439-2026",
@@ -405,38 +423,23 @@
       "source_url": "https://ted.europa.eu/en/notice/-/detail/890169-2026"
     },
     {
-      "source_id": "TED-887826-2026",
-      "title": "WarnowQuartier - Gründung Verkehrsanlagen",
-      "authority": "Rostocker Gesellschaft für Stadterneuerung, Stadtentwicklung und Wohnungsbau mbH - Treuhänderische Projektsteuerin der Hanse- und Universitätsstadt Rostock",
-      "city": "Rostock",
-      "project_type": "road",
+      "source_id": "TED-888656-2026",
+      "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
+      "authority": "Magistrat der Stadt Kassel",
+      "city": "Kassel",
+      "project_type": "public_space",
       "trades": [
+        "landscaping",
+        "sewer_pipe",
         "roadworks",
-        "structural",
-        "demolition",
-        "earthworks"
+        "earthworks",
+        "fencing",
+        "electrical"
       ],
       "score": 100,
       "band": "HOT",
       "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/887826-2026"
-    },
-    {
-      "source_id": "TED-889689-2026",
-      "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
-      "authority": "Stadt Grafenwöhr",
-      "city": "Grafenwöhr",
-      "project_type": "administration",
-      "trades": [
-        "flooring",
-        "painting",
-        "windows_doors",
-        "earthworks"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/889689-2026"
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/888656-2026"
     }
   ]
 }
