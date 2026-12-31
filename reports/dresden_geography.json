@@ -1,22 +1,24 @@
 {
-  "observed_at": "2026-12-30T12:48:39.993549+00:00",
+  "observed_at": "2026-12-31T13:02:55.799297+00:00",
   "attribution": "Landeshauptstadt Dresden / Quelle: Geodaten Sachsen",
   "license": "https://www.govdata.de/dl-de/by-2-0",
   "sources": [
     {
       "node": 489,
-      "status": "refresh_failed_retained",
-      "detail": "HTTP Error 503: Service Temporarily Unavailable"
+      "status": "verified",
+      "records": 377,
+      "number_matched": "unknown"
     },
     {
       "node": 759,
-      "status": "refresh_failed_retained",
-      "detail": "HTTP Error 503: Service Temporarily Unavailable"
+      "status": "verified",
+      "records": 159,
+      "number_matched": "unknown"
     },
     {
       "node": 184,
       "status": "refresh_failed_retained",
-      "detail": "HTTP Error 503: Service Temporarily Unavailable"
+      "detail": "junk after document element: line 1, column 79159619"
     }
   ]
 }

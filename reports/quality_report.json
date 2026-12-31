@@ -1,36 +1,36 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9732,
+  "classified_opportunities": 9729,
   "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5642,
-    "HOT": 1665,
-    "EARLY": 2425
+    "UPCOMING": 5628,
+    "HOT": 1672,
+    "EARLY": 2429
   },
   "project_types": [
     [
       "unclassified_project",
-      3607
+      3610
     ],
     [
       "school",
-      1454
+      1468
     ],
     [
       "rail",
-      732
+      724
     ],
     [
       "water_wastewater",
-      425
+      419
     ],
     [
       "bridge",
-      383
+      385
     ],
     [
       "civil_engineering",
-      332
+      329
     ],
     [
       "industrial",
@@ -38,113 +38,113 @@
     ],
     [
       "road",
-      322
+      320
     ],
     [
       "sports_leisure",
-      286
+      290
     ],
     [
       "administration",
-      267
+      261
     ],
     [
       "university_research",
-      239
+      236
     ],
     [
       "hospital",
-      229
+      231
     ],
     [
       "public_building",
-      195
+      194
     ],
     [
       "kindergarten",
-      191
+      189
     ],
     [
       "fire_station",
-      153
+      154
     ],
     [
       "public_space",
-      143
+      142
     ],
     [
       "energy",
-      131
+      133
     ],
     [
       "residential",
-      106
+      105
     ],
     [
       "care_social",
-      84
+      83
     ],
     [
       "infrastructure",
-      76
+      77
     ],
     [
       "commercial",
-      53
+      55
     ]
   ],
   "trades": [
     [
       "structural",
-      1747
+      1750
     ],
     [
       "electrical",
-      1510
+      1513
     ],
     [
       "windows_doors",
-      1348
+      1351
     ],
     [
       "hvac",
-      1027
+      1022
     ],
     [
       "earthworks",
-      867
+      877
     ],
     [
       "railworks",
-      732
+      730
     ],
     [
       "flooring",
-      681
+      672
     ],
     [
       "demolition",
-      652
+      655
     ],
     [
       "painting",
-      606
+      611
     ],
     [
       "insulation",
-      523
+      525
     ],
     [
       "roadworks",
-      513
+      509
     ],
     [
       "roof",
-      491
+      499
     ],
     [
       "plumbing",
-      428
+      424
     ],
     [
       "facade",
@@ -152,84 +152,101 @@
     ],
     [
       "drywall",
-      334
+      332
     ],
     [
       "landscaping",
-      299
+      300
     ],
     [
       "fire_protection",
-      241
+      240
     ],
     [
       "plastering",
-      193
+      190
     ],
     [
       "elevator",
-      112
-    ],
-    [
-      "finishing",
-      96
+      116
     ],
     [
       "sewer_pipe",
-      95
+      98
     ],
     [
-      "fencing",
-      78
+      "finishing",
+      97
     ],
     [
       "solar_energy",
-      76
+      79
+    ],
+    [
+      "fencing",
+      79
     ],
     [
       "building_services",
-      45
+      43
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 230
+      "count": 238
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2376
+      "count": 2371
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2488
+      "count": 2480
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4140
+      "count": 4139
     },
     {
       "from": 90,
       "to": 99,
-      "count": 343
+      "count": 345
     },
     {
       "from": 100,
       "to": 100,
-      "count": 155
+      "count": 156
     }
   ],
   "quality_flags": {
-    "project_type_only": 1095,
-    "trade_only": 3607,
+    "project_type_only": 1089,
+    "trade_only": 3610,
     "project_and_trade": 5030,
-    "opportunity_score_85_plus": 1665
+    "opportunity_score_85_plus": 1672
   },
   "sample_top": [
+    {
+      "source_id": "TED-911557-2026",
+      "title": "Gymnasium Füssen - Hinterlüftete Fassadenarbeiten BA 1-2",
+      "authority": "Landkreis Ostallgäu",
+      "city": "Füssen",
+      "project_type": "school",
+      "trades": [
+        "facade",
+        "painting",
+        "insulation",
+        "plastering"
+      ],
+      "score": 100,
+      "band": "HOT",
+      "reason": "Projektart + Gewerke",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/911557-2026"
+    },
     {
       "source_id": "TED-906166-2026",
       "title": "Neubau Berufskolleg Dinslaken - VE 008 - Ausbau",
@@ -421,25 +438,6 @@
       "band": "HOT",
       "reason": "Projektart + Gewerke",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/890169-2026"
-    },
-    {
-      "source_id": "TED-888656-2026",
-      "title": "Verkehrs-, Entwässerungs- und Außenanlagen",
-      "authority": "Magistrat der Stadt Kassel",
-      "city": "Kassel",
-      "project_type": "public_space",
-      "trades": [
-        "landscaping",
-        "sewer_pipe",
-        "roadworks",
-        "earthworks",
-        "fencing",
-        "electrical"
-      ],
-      "score": 100,
-      "band": "HOT",
-      "reason": "Projektart + Gewerke",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/888656-2026"
     }
   ]
 }
