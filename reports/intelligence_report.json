@@ -3,7 +3,7 @@
   "live_records": 10000,
   "enriched_records": 10000,
   "duplicate_source_records": 0,
-  "classified_opportunities": 9729,
+  "classified_opportunities": 9727,
   "lifecycle_candidates": 0,
   "opportunities": [
     {
@@ -1048,66 +1048,6 @@
       }
     },
     {
-      "source_id": "TED-889689-2026",
-      "notice_id": "889689-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/889689-2026",
-      "published": "2026-12-21+01:00",
-      "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
-      "description": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr Stadt Grafenwöhr ['DE237', 'DEU', 'anyw']",
-      "authority": "Stadt Grafenwöhr",
-      "city": "Grafenwöhr",
-      "region": "",
-      "country": "DEU",
-      "project_type": "administration",
-      "trades": [
-        "flooring",
-        "painting",
-        "windows_doors",
-        "earthworks"
-      ],
-      "cpv": [
-        "45210000",
-        "45000000",
-        "45432000",
-        "45442100",
-        "45223210",
-        "44221000",
-        "45420000",
-        "45112700",
-        "90911200",
-        "45431000"
-      ],
-      "phase": "prior_information",
-      "score": 100,
-      "opportunity_score": 100,
-      "classification_confidence": 0.75,
-      "confidence": 0.75,
-      "band": "HOT",
-      "evidence": {
-        "project_text": true,
-        "project_cpv": true,
-        "trade_text": [],
-        "trade_cpv": [
-          "flooring",
-          "painting",
-          "windows_doors",
-          "earthworks"
-        ],
-        "construction_cpv": [
-          "45210000",
-          "45000000",
-          "45432000",
-          "45442100",
-          "45223210",
-          "45420000",
-          "45112700",
-          "45431000"
-        ],
-        "policy_version": "2026-10-05-evidence-v1",
-        "confidence_note": "Rule-based evidence strength; not measured accuracy."
-      }
-    },
-    {
       "source_id": "TED-885039-2026",
       "notice_id": "885039-2026",
       "source_url": "https://ted.europa.eu/en/notice/-/detail/885039-2026",
@@ -1245,6 +1185,66 @@
           "45110000",
           "45112000",
           "45112420"
+        ],
+        "policy_version": "2026-10-05-evidence-v1",
+        "confidence_note": "Rule-based evidence strength; not measured accuracy."
+      }
+    },
+    {
+      "source_id": "TED-889689-2026",
+      "notice_id": "889689-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/889689-2026",
+      "published": "2026-12-21+01:00",
+      "title": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr",
+      "description": "Sanierung Erweiterung Verwaltungsgebäude Stadt Grafenwöhr Stadt Grafenwöhr ['DE237', 'DEU', 'anyw']",
+      "authority": "Stadt Grafenwöhr",
+      "city": "Grafenwöhr",
+      "region": "",
+      "country": "DEU",
+      "project_type": "administration",
+      "trades": [
+        "flooring",
+        "painting",
+        "windows_doors",
+        "earthworks"
+      ],
+      "cpv": [
+        "45210000",
+        "45000000",
+        "45432000",
+        "45442100",
+        "45223210",
+        "44221000",
+        "45420000",
+        "45112700",
+        "90911200",
+        "45431000"
+      ],
+      "phase": "prior_information",
+      "score": 100,
+      "opportunity_score": 100,
+      "classification_confidence": 0.75,
+      "confidence": 0.75,
+      "band": "HOT",
+      "evidence": {
+        "project_text": true,
+        "project_cpv": true,
+        "trade_text": [],
+        "trade_cpv": [
+          "flooring",
+          "painting",
+          "windows_doors",
+          "earthworks"
+        ],
+        "construction_cpv": [
+          "45210000",
+          "45000000",
+          "45432000",
+          "45442100",
+          "45223210",
+          "45420000",
+          "45112700",
+          "45431000"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."
@@ -3784,32 +3784,36 @@
       }
     },
     {
-      "source_id": "TED-864008-2026",
-      "notice_id": "864008-2026",
-      "source_url": "https://ted.europa.eu/en/notice/-/detail/864008-2026",
+      "source_id": "TED-861137-2026",
+      "notice_id": "861137-2026",
+      "source_url": "https://ted.europa.eu/en/notice/-/detail/861137-2026",
       "published": "2026-12-11+01:00",
-      "title": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA",
-      "description": "Neubau Kreiskrankenhaus Alsfeld, Metallbauarbeiten 1 (Aluminium Glasfassadenelemente), KKA Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH ['DE725', 'DEU', 'DE725', 'DEU']",
-      "authority": "Kreiskrankenhaus des Vogelsbergkreises in Alsfeld GmbH",
-      "city": "Alsfeld",
+      "title": "VE504 Herstellung der Freianlagen",
+      "description": "VE504 Herstellung der Freianlagen Kreishandwerkschaft Hellweg-Lippe ['DEA5B', 'DEU', 'DEA5B', 'DEU']",
+      "authority": "Kreishandwerkschaft Hellweg-Lippe",
+      "city": "Soest",
       "region": "",
       "country": "DEU",
-      "project_type": "hospital",
+      "project_type": "public_space",
       "trades": [
-        "facade",
-        "structural",
-        "windows_doors",
-        "painting"
+        "landscaping",
+        "earthworks",
+        "demolition",
+        "roadworks"
       ],
       "cpv": [
-        "45262670",
-        "45421100",
-        "45421143",
-        "45441000",
-        "45262670",
-        "45421100",
-        "45421143",
-        "45441000"
+        "45112700",
+        "45111200",
+        "45112200",
+        "45112400",
+        "45112410",
+        "45233222",
+        "45112700",
+        "45111200",
+        "45112200",
+        "45112400",
+        "45112410",
+        "45233222"
       ],
       "phase": "award",
       "score": 100,
@@ -3819,24 +3823,28 @@
       "band": "HOT",
       "evidence": {
         "project_text": true,
-        "project_cpv": false,
+        "project_cpv": true,
         "trade_text": [
-          "facade"
+          "landscaping"
         ],
         "trade_cpv": [
-          "structural",
-          "windows_doors",
-          "painting"
+          "earthworks",
+          "demolition",
+          "roadworks"
         ],
         "construction_cpv": [
-          "45262670",
-          "45421100",
-          "45421143",
-          "45441000",
-          "45262670",
-          "45421100",
-          "45421143",
-          "45441000"
+          "45112700",
+          "45111200",
+          "45112200",
+          "45112400",
+          "45112410",
+          "45233222",
+          "45112700",
+          "45111200",
+          "45112200",
+          "45112400",
+          "45112410",
+          "45233222"
         ],
         "policy_version": "2026-10-05-evidence-v1",
         "confidence_note": "Rule-based evidence strength; not measured accuracy."

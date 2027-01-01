@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-31T13:02:55.799297+00:00",
+  "observed_at": "2027-01-01T13:37:49.047684+00:00",
   "attribution": "Landeshauptstadt Dresden / Quelle: Geodaten Sachsen",
   "license": "https://www.govdata.de/dl-de/by-2-0",
   "sources": [
@@ -17,8 +17,10 @@
     },
     {
       "node": 184,
-      "status": "refresh_failed_retained",
-      "detail": "junk after document element: line 1, column 79159619"
+      "status": "verified",
+      "records": 67621,
+      "number_matched": "unknown",
+      "coverage": "Returned licensed municipal addresses; unknown numberMatched does not establish completeness"
     }
   ]
 }

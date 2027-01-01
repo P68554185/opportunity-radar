@@ -1,28 +1,28 @@
 {
   "live_records": 10000,
-  "classified_opportunities": 9729,
+  "classified_opportunities": 9727,
   "classification_rate_pct": 97.3,
   "bands": {
-    "UPCOMING": 5628,
-    "HOT": 1672,
-    "EARLY": 2429
+    "HOT": 1673,
+    "UPCOMING": 5631,
+    "EARLY": 2423
   },
   "project_types": [
     [
       "unclassified_project",
-      3610
+      3604
     ],
     [
       "school",
-      1468
+      1464
     ],
     [
       "rail",
-      724
+      727
     ],
     [
       "water_wastewater",
-      419
+      420
     ],
     [
       "bridge",
@@ -30,7 +30,7 @@
     ],
     [
       "civil_engineering",
-      329
+      326
     ],
     [
       "industrial",
@@ -38,31 +38,31 @@
     ],
     [
       "road",
-      320
+      324
     ],
     [
       "sports_leisure",
-      290
+      289
     ],
     [
       "administration",
-      261
+      265
     ],
     [
       "university_research",
-      236
+      240
     ],
     [
       "hospital",
-      231
+      223
     ],
     [
       "public_building",
-      194
+      196
     ],
     [
       "kindergarten",
-      189
+      188
     ],
     [
       "fire_station",
@@ -70,7 +70,7 @@
     ],
     [
       "public_space",
-      142
+      146
     ],
     [
       "energy",
@@ -86,7 +86,7 @@
     ],
     [
       "infrastructure",
-      77
+      76
     ],
     [
       "commercial",
@@ -96,11 +96,11 @@
   "trades": [
     [
       "structural",
-      1750
+      1747
     ],
     [
       "electrical",
-      1513
+      1517
     ],
     [
       "windows_doors",
@@ -108,39 +108,39 @@
     ],
     [
       "hvac",
-      1022
+      1032
     ],
     [
       "earthworks",
-      877
+      874
     ],
     [
       "railworks",
-      730
+      733
     ],
     [
       "flooring",
-      672
+      674
     ],
     [
       "demolition",
-      655
+      660
     ],
     [
       "painting",
-      611
+      609
     ],
     [
       "insulation",
-      525
+      524
     ],
     [
       "roadworks",
-      509
+      512
     ],
     [
       "roof",
-      499
+      486
     ],
     [
       "plumbing",
@@ -148,19 +148,19 @@
     ],
     [
       "facade",
-      348
+      347
     ],
     [
       "drywall",
-      332
+      329
     ],
     [
       "landscaping",
-      300
+      302
     ],
     [
       "fire_protection",
-      240
+      238
     ],
     [
       "plastering",
@@ -168,66 +168,66 @@
     ],
     [
       "elevator",
-      116
+      115
     ],
     [
       "sewer_pipe",
-      98
-    ],
-    [
-      "finishing",
       97
     ],
     [
+      "finishing",
+      93
+    ],
+    [
       "solar_energy",
-      79
+      78
     ],
     [
       "fencing",
-      79
+      78
     ],
     [
       "building_services",
-      43
+      45
     ]
   ],
   "score_buckets": [
     {
       "from": 50,
       "to": 59,
-      "count": 238
+      "count": 232
     },
     {
       "from": 60,
       "to": 69,
-      "count": 2371
+      "count": 2375
     },
     {
       "from": 70,
       "to": 79,
-      "count": 2480
+      "count": 2477
     },
     {
       "from": 80,
       "to": 89,
-      "count": 4139
+      "count": 4142
     },
     {
       "from": 90,
       "to": 99,
-      "count": 345
+      "count": 344
     },
     {
       "from": 100,
       "to": 100,
-      "count": 156
+      "count": 157
     }
   ],
   "quality_flags": {
     "project_type_only": 1089,
-    "trade_only": 3610,
-    "project_and_trade": 5030,
-    "opportunity_score_85_plus": 1672
+    "trade_only": 3604,
+    "project_and_trade": 5034,
+    "opportunity_score_85_plus": 1673
   },
   "sample_top": [
     {
